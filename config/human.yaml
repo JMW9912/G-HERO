@@ -1,0 +1,61 @@
+# human.yaml — joint mapping tables per human data format (smpl / bvh (CMU) / lafan) + hand axis convention
+bvh_drop_first_frame: true   # drop BVH frame 0 (CMU cgspeed calibration T-pose) — for other BVH sources set false or pass --bvh-keep-first
+bvh_root_rot_zero: true          # normalize CMU to the pelvis frame (same definition as SMPL global_orient=0 and LAFAN C(t))
+bvh_zero_rot_joints: []          # no joints zeroed: cgspeed FingerBase (21, 28) carries the actual wrist bend (mechanism kept)
+smpl:
+  joint_index: {Pelvis: 0, Spine1: 3, Spine2: 6, Spine3: 9, Neck: 12, Head: 15, LeftShoulderBase: null, RightShoulderBase: null,
+    LeftCollar: 13, RightCollar: 14, LeftShoulder: 16, RightShoulder: 17, LeftElbow: 18, RightElbow: 19, LeftWrist: 20, RightWrist: 21,
+    LeftHand: 22, RightHand: 23}
+  kinematic_chain:
+  - [0, 1, 4, 7, 10]
+  - [0, 2, 5, 8, 11]
+  - [0, 3, 6, 9]
+  - [9, 12, 15]
+  - [9, 13, 16, 18, 20, 22]
+  - [9, 14, 17, 19, 21, 23]
+bvh:
+  joint_index: {Pelvis: 0, Spine1: 0, Spine2: 12, Spine3: 13, Neck: 15, Head: 16, LeftShoulderBase: null, RightShoulderBase: null,
+    LeftCollar: null, RightCollar: null, LeftShoulder: 18, RightShoulder: 25, LeftElbow: 19, RightElbow: 26, LeftWrist: 20,
+    RightWrist: 27, LeftHand: 22, RightHand: 29}
+  ee_joint: {head: 16, l_forearm: 19, l_hand: 21, r_forearm: 26, r_hand: 28}   # joints whose FK world rotation gives the EE rotation: hand = FingerBase 21, 28 (actual wrist bend; Hand 20, 27 only twists about the forearm axis), forearm 19, 26
+  kinematic_chain:
+  - [0, 1, 2, 3, 4, 5]
+  - [0, 6, 7, 8, 9, 10]
+  - [0, 11, 12, 13]
+  - [13, 14, 15, 16]
+  - [13, 17, 18, 19, 20, 21, 22]
+  - [13, 24, 25, 26, 27, 28, 29]
+lafan:
+  joint_names: {Pelvis: Hips, Spine1: Spine, Spine2: Spine1, Spine3: Spine2, Neck: Neck, Head: Head, LeftShoulderBase: null,
+    RightShoulderBase: null, LeftCollar: LeftShoulder, RightCollar: RightShoulder, LeftShoulder: LeftArm, RightShoulder: RightArm,
+    LeftElbow: LeftForeArm, RightElbow: RightForeArm, LeftWrist: LeftHand, RightWrist: RightHand, LeftHand: null, RightHand: null}
+  rest_axes:
+    Hips: [+y, +z, +x]
+    Spine: [+y, +z, +x]
+    Spine1: [+y, +z, +x]
+    Spine2: [+y, +z, +x]
+    Neck: [+y, +z, +x]
+    Head: [+y, +z, +x]
+    LeftShoulder: [+x, -z, +y]
+    LeftArm: [+x, -z, +y]
+    LeftForeArm: [+x, -z, +y]
+    LeftHand: [+x, -z, +y]
+    RightShoulder: [-x, -z, -y]
+    RightArm: [-x, -z, -y]
+    RightForeArm: [-x, -z, -y]
+    RightHand: [-x, -z, -y]
+    LeftUpLeg: [-y, +z, -x]
+    LeftLeg: [-y, +z, -x]
+    LeftFoot: [-y, +z, -x]
+    LeftToe: [-y, +z, -x]
+    RightUpLeg: [-y, +z, -x]
+    RightLeg: [-y, +z, -x]
+    RightFoot: [-y, +z, -x]
+    RightToe: [-y, +z, -x]
+hand_axes:
+  L:
+    fingertip: [1.0, 0.0, 0.0]
+    palm: [0.0, -1.0, 0.0]
+  R:
+    fingertip: [-1.0, 0.0, 0.0]
+    palm: [0.0, -1.0, 0.0]

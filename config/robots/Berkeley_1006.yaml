@@ -1,0 +1,190 @@
+# Berkeley robot config for G-HERO (kinematics, joint limits, representative points). Source URDF: see README.
+# robot_waist_type: one of '0DoF','1DoF','2DoF','2DoF_Ori','2DoF_Ori_Adj','3DoF','3DoF_Pos_Adj','5DoF','Pos_1DoF','Pos_2DoF','Pos_3DoF'
+# urdf_axes tokens: x|y|z with optional 'm' prefix for negative (e.g. 'mx'); joint_type A_B_C_D — see h2r/retarget/joint_ik.py
+# [A] manual tuning required / [B] extracted from the URDF automatically — see the comment next to each value
+urdf_path: "${G_HERO_URDF_ROOT}/berkeley_humanoid_lite/berkeley_humanoid_lite.urdf"
+robot_waist_type: "0DoF"    # 0DoF: no waist motor
+# ── [B] URDF world-frame axes (for the visualization camera) ──────────
+urdf_axes:
+  forward: "x"
+  up: "z"
+  lateral_left: "y"
+# ── [A] theta_assignment: URDF joint name → theta index ────────────
+# The config loader joins these with dir/limit from joint_info to build thetas_info
+theta_assignment:
+  spine:   # 0 joints
+  r_arm:   # 5 joints
+    arm_right_shoulder_pitch_joint: "theta6"
+    arm_right_shoulder_roll_joint: "theta7"
+    arm_right_shoulder_yaw_joint: "theta8"
+    arm_right_elbow_pitch_joint: "theta9"
+    arm_right_elbow_roll_joint: "theta10"
+  l_arm:   # 5 joints
+    arm_left_shoulder_pitch_joint: "theta1"
+    arm_left_shoulder_roll_joint: "theta2"
+    arm_left_shoulder_yaw_joint: "theta3"
+    arm_left_elbow_pitch_joint: "theta4"
+    arm_left_elbow_roll_joint: "theta5"
+  head:   # 0 joints
+
+# ── [A]/[B] joint_info: dir ([A] default 'p') / limit ([B] extracted from the URDF) ─
+# After visual verification, change 'p'→'m' only for the joints that need it; leave the rest.
+joint_info:
+  arm_right_shoulder_pitch_joint: {dir: "p", limit: [-45.0, 90.0]}
+  arm_right_shoulder_roll_joint: {dir: "p", limit: [-75.0, 15.0]}
+  arm_right_shoulder_yaw_joint: {dir: "p", limit: [-45.0, 45.0]}
+  arm_right_elbow_pitch_joint: {dir: "p", limit: [-90.0, -0.0]}
+  arm_right_elbow_roll_joint: {dir: "p", limit: [-45.0, 45.0]}
+  arm_left_shoulder_pitch_joint: {dir: "p", limit: [-90.0, 45.0]}
+  arm_left_shoulder_roll_joint: {dir: "p", limit: [-15.0, 75.0]}
+  arm_left_shoulder_yaw_joint: {dir: "p", limit: [-45.0, 45.0]}
+  arm_left_elbow_pitch_joint: {dir: "p", limit: [-0.0, 90.0]}
+  arm_left_elbow_roll_joint: {dir: "p", limit: [-45.0, 45.0]}
+
+# ── [A] height-calibration reference points (enable if needed) ─────────────────────
+# collar_index: null
+# human_collar_index: null
+
+
+# ── [B] EE rest frame (hand rest orientation/direction, used by retargeting) ─ AUTO ──
+ee_rest:
+  R:
+    dir: [-0.2079, -0.9478, 0.2416]
+    palm: [0.0, 0.0, -1.0]   # AUTO estimate (⟂ fingertip, max |Z|, Z<=0) — verify per robot
+    rot: [[0.96593, -0.25882, 0.0], [-0.25882, -0.96593, 1e-05], [0.0, -1e-05, -1.0]]
+  L:
+    dir: [0.2939, -0.9248, 0.2416]
+    palm: [0.0, 0.0, -1.0]   # AUTO estimate (⟂ fingertip, max |Z|, Z<=0) — verify per robot
+    rot: [[0.96593, 0.25881, 0.0], [0.25881, -0.96593, 0.0], [0.0, -0.0, -1.0]]
+# ── [B] degrees of freedom ─────────────────────────────────────────────────
+DoF: 10   # number of upper-body joints used (from the URDF)
+
+# ── [B] kinematic chain ─────────────────────────────────────────
+robot_kinematic_chain:
+- [0, 1, 2, 5]     # spine      Pelvis → Spine → Neck → Head
+- [1, 3, 6, 8, 10]     # left arm   Spine → L_Shoulder → L_Elbow → L_Wrist → L_EE
+- [1, 4, 7, 9, 11]     # right arm  Spine → R_Shoulder → R_Elbow → R_Wrist → R_EE
+- [3, 4]     # shoulder bar (visualization)  L_Shoulder → R_Shoulder
+
+# ── [B] T-pose joint positions (URDF FK + Y-up conversion) ─ AUTO-ESTIMATED ──
+robot_points:
+  # [keypoint] L_wrist: axis intersection unreliable (dof=1, resid=0.00cm, angle=180.0deg) → chose 'link' (fwd=-0.0000, parent=-0.0000)
+  # [keypoint] R_wrist: axis intersection unreliable (dof=1, resid=0.00cm, angle=180.0deg) → chose 'link' (fwd=-0.0000, parent=0.0000)
+  # [keypoint] L_wrist: distal roll wrist (shaft) — wrist=EE−0.22·upper_arm, EE=body tip (collision, 5.6cm)
+  # [keypoint] R_wrist: distal roll wrist (shaft) — wrist=EE−0.22·upper_arm, EE=body tip (collision, 5.6cm)
+- [0.0000, 0.0000, 0.0000]         # 0. Pelvis
+- [0.0000, 0.4789, 0.0000]         # 1. Spine    ([C] rule — Pelvis→Neck 57.7 %)
+- [0.0000, 0.8300, 0.0000]         # 2. Neck    ([C] manual — mesh measurement)
+- [0.1760, 0.7640, 0.0000]         # 3. L_Shoulder
+- [-0.1760, 0.7640, 0.0000]         # 4. R_Shoulder
+- [0.0000, 0.8300, 0.0000]         # 5. Head    ([C] manual — mesh measurement)
+- [0.2190, 0.6037, -0.0000]         # 6. L_Elbow
+- [-0.2190, 0.6037, 0.0000]         # 7. R_Elbow
+- [0.2574, 0.4673, 0.0047]         # 8. L_Wrist
+- [-0.2558, 0.4668, 0.0047]         # 9. R_Wrist
+- [0.2682, 0.4335, 0.0135]         # 10. L_EE
+- [-0.2634, 0.4322, 0.0135]         # 11. R_EE
+
+torso_points_source:            # [C] torso point source — urdf | manual | rule
+  Spine: rule             # Pelvis→Neck 57.7 %
+  Neck: manual            # mesh measurement
+  Head: manual            # mesh measurement
+eval_exclude_points: [Head]     # [C] points excluded from evaluation (PA metrics, numerical-IK targets) — robot has no head
+
+# ── [B] semantic joint name → robot_points index ─────────────────────
+joint_index:
+  Pelvis: 0
+  Spine1: 1
+  Spine2: 1
+  Spine3: 1
+  Neck: 2
+  Head: 5
+  LeftShoulderBase:
+  RightShoulderBase:
+  LeftCollar:
+  RightCollar:
+  LeftShoulder: 3
+  RightShoulder: 4
+  LeftElbow: 6
+  RightElbow: 7
+  LeftWrist: 8
+  RightWrist: 9
+  LeftHand: 10
+  RightHand: 11
+
+# ── [B] joint_type A_B_C_D encoding (URDF axis analysis) ─ AUTO-ESTIMATED ─
+# A: rotation-axis set, B: s/c/N (whether C is contained in A), C: link direction, D: M
+joint_type:
+  # Waist
+  waist:
+  2D_waist:
+  3D_waist:
+  waist_spine:
+  # Arm
+  R_collar:
+  R_shoulder: "mxz_c_my_M"  # AUTO-ESTIMATED, verify
+  R_elbow: "myx_s_my_A"  # AUTO-ESTIMATED, verify
+  R_wrist: "my_N_my_M"  # 1DoF wrist, AUTO-ESTIMATED, verify
+  L_collar:
+  L_shoulder: "xz_c_my_M"  # AUTO-ESTIMATED, verify
+  L_elbow: "mymx_s_my_M"  # AUTO-ESTIMATED, verify
+  L_wrist: "my_N_my_M"  # 1DoF wrist, AUTO-ESTIMATED, verify
+  # Neck
+  neck:
+
+joint_tilt:   # [A] 15° axis correction — residual θ3 tilt in the arm_tilt de-tilted frame
+  R_shoulder: {theta_idx: 2, deg: 15.0}
+  L_shoulder: {theta_idx: 2, deg: -15.0}
+
+# ── [B] whole-arm tilt arm_tilt: rotation right-multiplied onto the arm chain start frame (rotvec °, code frame) ─────────
+#   this arm's joint_type and joint_tilt are in the de-tilted frame; robot_points and ee_rest stay physical
+arm_tilt:     # [A] 15° axis correction
+  R_arm: [0.00, 0.00, -15.00]
+  L_arm: [0.00, 0.00, 15.00]
+
+# ── [B] precomputed IK formulas (generated from joint_type A_B_C) ─────────────
+ik_formula:
+  R_shoulder:
+    theta1: ['z', 1, 'y', -1]
+    r: ['z', 'y']
+    theta2: ['x', 1, 'r', 1]
+    branch: "pi_pi"
+
+  R_elbow:
+    theta1: ['x', 1, 'z', -1]
+    r: ['x', 'z']
+    theta2: ['r', 1, 'y', -1]
+    branch: "pi_m"
+
+  L_shoulder:
+    theta1: ['z', -1, 'y', -1]
+    r: ['z', 'y']
+    theta2: ['x', 1, 'r', 1]
+    branch: "pi_pi"
+
+  L_elbow:
+    theta1: ['x', -1, 'z', 1]
+    r: ['x', 'z']
+    theta2: ['r', 1, 'y', -1]
+    branch: "pi_m"
+
+# ── [C] arm/neck kinematic chains (arm_chain_config) ─────────────────────────
+#   from/to: must match joint_index keys
+#   jt_key:  must match joint_type dict keys
+#   null joints are excluded automatically (generated from URDF joint_type)
+arm_chain_config:
+
+  r_arm:
+    initial_axis: "spine"
+    chain:
+    - {from: RightShoulder, to: RightElbow, jt_key: R_shoulder}
+    - {from: RightElbow, to: RightWrist, jt_key: R_elbow}
+    - {from: RightWrist, to: RightHand, jt_key: R_wrist}
+
+  l_arm:
+    initial_axis: "spine"
+    chain:
+    - {from: LeftShoulder, to: LeftElbow, jt_key: L_shoulder}
+    - {from: LeftElbow, to: LeftWrist, jt_key: L_elbow}
+    - {from: LeftWrist, to: LeftHand, jt_key: L_wrist}
+

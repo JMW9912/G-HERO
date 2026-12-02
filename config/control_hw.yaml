@@ -1,0 +1,18 @@
+# control_hw.yaml — hardware condition: speed limits ON + URDF joint limits (joint_limit_mode hw). Retargeting control parameters shared by all robots.
+# The default (free) condition is config/control.yaml; select this file with `--control config/control_hw.yaml`.
+retarget:
+  motor_speed: 55
+  sampling_period: 33.3
+  collar_step1: {max_speed_dps: 180, reach_margin: 0.97, follow_ramp_lo: 0.85, follow_ramp_hi: 1.0}
+  waist_cap_max_dps: 180
+  elbow_bend_min: 0.12
+  elbow_cap_max_dps: 360
+  ee_len_ratio: 0.4
+  boundary_projection: {enable: true, margin_deg: 2.0}   # margin_deg is ignored; the key is kept only for compatibility
+  wrist: {w_fingertip: 1.0, w_palm: 0.5, hysteresis_deg: 5.0, continuity_deg: 45.0, jump_hysteresis_deg: 2.5}   # wrist IK weights (fingertip:palm), hysteresis, continuity/jump threshold (Σ|Δq| deg), near-tie window for the jump branch (deg)
+  arm_branch: {clamp_propagate: false}   # propagate the clamped arm angle to the following joints — default off
+  arm_pole: {shoulder_branch: false, branch_hysteresis_deg: 90.0, cone_lo_deg: 4.0, cone_hi_deg: 0.0, feasibility: arm, zone_margin_deg: 10.0, arm_return: false, track_hand_twist: false}   # shoulder 2-axis pair pole continuity: shoulder_branch = keep the branch continuous, branch_hysteresis_deg = switch hysteresis τ (switch condition ⇔ config sweep > 90 + τ/2; a smaller τ such as 30 causes flips back after entering the 105–135° sweep band), cone_lo/hi_deg = ψ range of the pole blend (hi 0 = blend off), feasibility = scope of the branch feasibility check: arm (whole arm: shoulder window + elbow rest-pair SP2 reach, roll, bend lookahead) | pair (shoulder pair θ1/θ2 limits only; roll limit contact is ignored for the branch decision), zone_margin_deg = shoulder-line zone margin m: if |θ1_cfg| < 90−m the config branch is forced (on entry and return; the opposite branch is used only above the shoulder line), negative = off, arm_return = only meaningful with feasibility pair (no-op for arm; false = pair rule + zone rule): when both branches are pair-feasible, prefer the branch that is feasible for the whole arm (roll, elbow lookahead), and allow a forced switch only if the opposite branch is whole-arm feasible; track_hand_twist is a placeholder (true → NotImplementedError). Off by default in hw mode: at limit boundaries the feasibility toggle forces branch switches and greatly increases flips; on only in free mode (control.yaml), which also uses feasibility pair. The pole blend is opt-in (cone_hi_deg > 0): in hw mode the shortest-arc blend can cross the θ1 limit gap, and boundary projection then holds a wrong pose
+  waist_branch: {hysteresis_deg: 10.0}   # hysteresis for the F1/F2 branch of two-branch waists (e.g. yx_s_y_M); gains are small beyond 10°
+  wrist_anchor_weight: 1.0   # Step1 wrist-target anchor weight w: 1 = absolute human wrist, 0 = shoulder-relative, in between W = (1−w)(S_r+v_h) + w·W_h; can be overridden by a top-level key in the robot yaml
+  joint_limit_mode: hw   # hw = joint limits from the robot config, pm180 = ±180° on every joint (free condition)
+run_defaults: {title: example, subtitle: G_HERO, scale: Arm}

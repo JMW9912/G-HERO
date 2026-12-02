@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g-hero"
+version = "1.0.0"
+description = "G-HERO: closed-form geometric retargeting of human motion to diverse humanoids"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Minwoong Jo"}, {name = "Joonbum Bae"}]
+dependencies = ["numpy>=1.22", "scipy>=1.9", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+smpl = ["torch>=1.12", "smplx", "joblib"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["h2r*"]
