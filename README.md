@@ -189,6 +189,26 @@ makers.
 - **LAFAN1**: https://github.com/ubisoft/ubisoft-laforge-animation-dataset (CC BY-NC-ND 4.0). Not bundled.
 - **AMASS**: https://amass.is.tue.mpg.de. Its license does not allow redistribution; not bundled.
 
+## Evaluation clips
+
+`clips/evaluation_clips_321.csv` lists the 321 clips used for the quantitative results in the paper
+(CMU 105, LAFAN1 22, AMASS 194; 3.1 h in total). Columns:
+
+| Column | Meaning |
+|---|---|
+| `clip_id` | `<dataset>/<name>` identifier used in the paper's data |
+| `dataset` | `cmu`, `lafan` or `amass` |
+| `rel_path` | Path inside the original dataset: CMU BVH (cgspeed conversion) `<subject>/<subject>_<trial>.bvh`, LAFAN1 `<name>.bvh`, AMASS `<subset>/<subject>/<name>_poses.npz` |
+| `duration_s` | Clip length in seconds |
+| `src_fps` | Frame rate of the original file |
+
+The clip files themselves are not distributed; obtain them from the dataset sites above. For the paper, every clip
+was retargeted at 30 fps under the default (free) condition. CMU and LAFAN1 BVH files were read directly with
+`--source bvh` / `--source lafan`, keeping every k-th frame (k = `src_fps` / 30). AMASS clips were first converted
+to the SMPL pose input read by `--source smpl_wham` (body joints only, hand joints set to zero, translation and
+shape discarded, resampled to 30 fps by per-joint spherical interpolation); that converter is not part of this
+repository.
+
 ## Reproducibility
 
 ```bash
