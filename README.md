@@ -75,7 +75,7 @@ python scripts/retarget_online.py --config poppy_1006 --source bvh --input examp
 ```
 
 The batch path smooths the input with a zero-phase Butterworth filter (turn it off with `--no-smooth`):
-4 Hz on the keypoints and, by default, 4 Hz on the input rotations (hands, forearms, head, waist; each
+4 Hz on the keypoints and, by default, 4 Hz on the input rotations (hands, forearms, head, spine; each
 filtered rotation matrix is re-orthonormalized). The rotation filter is set by `ee_ori_filter_hz` in
 `config/human.yaml` (default `4.0`, as in the paper) or `--ee-ori-filter-hz HZ` (`0` turns it off).
 The online path never applies these filters.
@@ -86,7 +86,8 @@ The online path never applies these filters.
   (taken from the URDF); velocity limits are off, except a 120°/s cap on the clavicle joint in Step 1, which
   only robots with a clavicle joint (Avatar, TOCABI) use.
 - `--control config/control_free.yaml`: the relaxed condition of the paper's supplementary table S3. Every
-  joint is limited to ±180° and all velocity limits are off.
+  joint is limited to ±180°, all velocity limits are off, and a forward-direction gate on the Step 1
+  clavicle correction is on (see the comments in the file).
 
 `--limits hw|pm180` overrides only the joint-limit mode of the chosen control file.
 
