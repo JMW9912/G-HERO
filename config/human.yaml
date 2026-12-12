@@ -2,6 +2,9 @@
 bvh_drop_first_frame: true   # drop BVH frame 0 (CMU cgspeed calibration T-pose) — for other BVH sources set false or pass --bvh-keep-first
 bvh_root_rot_zero: true          # normalize CMU to the pelvis frame (same definition as SMPL global_orient=0 and LAFAN C(t))
 bvh_zero_rot_joints: []          # no joints zeroed: cgspeed FingerBase (21, 28) carries the actual wrist bend (mechanism kept)
+ee_ori_filter_hz: 4.0           # input-rotation filter: zero-phase Butterworth low-pass (order 4) on the EE rotations (hands, forearms,
+                                 # head, spine), then projection back to rotation matrices; batch path only (with the point smoothing).
+                                 # null or 0 = off; override with --ee-ori-filter-hz
 smpl:
   joint_index: {Pelvis: 0, Spine1: 3, Spine2: 6, Spine3: 9, Neck: 12, Head: 15, LeftShoulderBase: null, RightShoulderBase: null,
     LeftCollar: 13, RightCollar: 14, LeftShoulder: 16, RightShoulder: 17, LeftElbow: 18, RightElbow: 19, LeftWrist: 20, RightWrist: 21,

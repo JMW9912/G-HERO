@@ -40,27 +40,28 @@ theta_assignment:
     joint19: "theta19"
 
 # ── [A]/[B] joint_info: dir ([A] default 'p') / limit ([B] extracted from the URDF) ─
+# limit = lab-measured limits of the Avatar simulation model
 # After visual verification, change 'p'→'m' only for the joints that need it; leave the rest.
 joint_info:
   joint21: {dir: "p", limit: [-30.0, 30.0]}
   joint20: {dir: "p", limit: [-30.0, 30.0]}
-  joint1: {dir: "p", limit: [-30.0, 60.0]}
-  joint2: {dir: "p", limit: [-45.0, 160.0]}
-  joint3: {dir: "p", limit: [0.0, 160.0]}
-  joint4: {dir: "p", limit: [-90.0, 90.0]}
+  joint1: {dir: "p", limit: [-60.0, 60.0]}
+  joint2: {dir: "p", limit: [-90.0, 170.0]}
+  joint3: {dir: "p", limit: [-20.0, 160.0]}
+  joint4: {dir: "p", limit: [-90.0, 150.0]}  # upper 150 = software yaw cap (hardware 180)
   joint5: {dir: "p", limit: [0.0, 120.0]}
-  joint6: {dir: "p", limit: [-90.0, 90.0]}
-  joint7: {dir: "p", limit: [-60.0, 60.0]}
-  joint8: {dir: "p", limit: [-90.0, 60.0]}
-  joint9: {dir: "p", limit: [-60.0, 30.0]}
-  joint10: {dir: "p", limit: [-160.0, 45.0]}
-  joint11: {dir: "p", limit: [-160.0, 0.0]}
-  joint12: {dir: "p", limit: [-90.0, 90.0]}
+  joint6: {dir: "p", limit: [-120.0, 120.0]}
+  joint7: {dir: "p", limit: [-70.0, 70.0]}
+  joint8: {dir: "p", limit: [-90.0, 90.0]}
+  joint9: {dir: "p", limit: [-60.0, 60.0]}
+  joint10: {dir: "p", limit: [-170.0, 90.0]}
+  joint11: {dir: "p", limit: [-160.0, 20.0]}
+  joint12: {dir: "p", limit: [-150.0, 90.0]}  # lower -150 = software yaw cap (hardware -180)
   joint13: {dir: "p", limit: [-120.0, 0.0]}
-  joint14: {dir: "p", limit: [-90.0, 90.0]}
-  joint15: {dir: "p", limit: [-60.0, 60.0]}
+  joint14: {dir: "p", limit: [-120.0, 120.0]}
+  joint15: {dir: "p", limit: [-70.0, 70.0]}
   joint16: {dir: "p", limit: [-90.0, 90.0]}
-  joint17: {dir: "p", limit: [-90.0, 90.0]}
+  joint17: {dir: "p", limit: [-110.0, 110.0]}
   joint18: {dir: "p", limit: [-90.0, 90.0]}
   joint19: {dir: "p", limit: [-90.0, 90.0]}
 

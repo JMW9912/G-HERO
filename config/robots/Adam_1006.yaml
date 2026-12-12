@@ -57,11 +57,11 @@ joint_info:
 ee_rest:
   R:
     dir: [0.001, -1.0, 0.0001]
-    palm: [-0.0, -0.0, -1.0]   # AUTO estimate (⟂ fingertip, max |Z|, Z<=0) — verify per robot
+    palm: [1.0, 0.001, 0.0]   # manual: body-inward (+X, ⟂ dir). The wrist link is an axisymmetric cylinder (no hand link), so the shape cannot fix it -> same rule as Hi: wrist angles ≈ 0 at the human neutral pose (arm hanging) + left/right mirror symmetry
     rot: [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
   L:
     dir: [-0.0009, -1.0, 0.0001]
-    palm: [-0.0, -0.0, -1.0]   # AUTO estimate (⟂ fingertip, max |Z|, Z<=0) — verify per robot
+    palm: [-1.0, 0.0009, 0.0]   # manual: body-inward (−X, ⟂ dir), mirror of R — see the R comment
     rot: [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
 # ── [B] degrees of freedom ─────────────────────────────────────────────────
 DoF: 13   # number of upper-body joints used (from the URDF)

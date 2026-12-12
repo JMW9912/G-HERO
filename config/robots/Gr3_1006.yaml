@@ -2,10 +2,10 @@
 # robot_waist_type: one of '0DoF','1DoF','2DoF','2DoF_Ori','2DoF_Ori_Adj','3DoF','3DoF_Pos_Adj','5DoF','Pos_1DoF','Pos_2DoF','Pos_3DoF'
 # urdf_axes tokens: x|y|z with optional 'm' prefix for negative (e.g. 'mx'); joint_type A_B_C_D — see h2r/retarget/joint_ik.py
 # [A] manual tuning required / [B] extracted from the URDF automatically — see the comment next to each value
-# Per-robot wrist hysteresis override. theta5/theta12 (yaw, [-105,105]) can swing 210° between the limit endpoints (bistable);
-# the global 5° does not suppress it, and raising the global value degrades other robots.
+# Per-robot wrist hysteresis override slot. theta5/theta12 (yaw, [-105,105]) can swing 210° between the limit endpoints (bistable).
+# The paper setting is 5 (same as the global value) with the seq1 two-free-axis step; wrist.unreachable_hysteresis_deg is off.
 # Merged item by item with `wrist` in control.yaml (h2r/config.py PER_ROBOT_TUNE_KEYS) — w_fingertip/w_palm stay global.
-wrist: {hysteresis_deg: 45}
+wrist: {hysteresis_deg: 5}
 urdf_path: "${G_HERO_URDF_ROOT}/fourier_gr3v2_1_1/basic_urdf/gr3v2_1_1_dummy_hand.urdf"
 robot_waist_type: "Pos_3DoF"    # '1DoF','2DoF_Ori_Adj','3DoF_Pos_Adj','5DoF'
 waist_pivot: [0.0000, 0.1924, 0.0000]    # [B] waist rotation center = least-squares intersection of the waist joint axes, code frame relative to Pelvis [m]; axis non-intersection residual 0.00 cm

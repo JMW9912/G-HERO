@@ -2,6 +2,10 @@
 # robot_waist_type: one of '0DoF','1DoF','2DoF','2DoF_Ori','2DoF_Ori_Adj','3DoF','3DoF_Pos_Adj','5DoF','Pos_1DoF','Pos_2DoF','Pos_3DoF'
 # urdf_axes tokens: x|y|z with optional 'm' prefix for negative (e.g. 'mx'); joint_type A_B_C_D — see h2r/retarget/joint_ik.py
 # [A] manual tuning required / [B] extracted from the URDF automatically — see the comment next to each value
+# Per-robot wrist hysteresis override 15 (global 5). The Alex wrist is a proper Euler set (yzy) whose rest (θ=0) is a gimbal
+# singularity, so the branch chatters often between the two twist axes. Merged item by item with `wrist` in control.yaml
+# (h2r/config.py PER_ROBOT_TUNE_KEYS).
+wrist: {hysteresis_deg: 15}
 urdf_path: "${G_HERO_URDF_ROOT}/alex_description/urdf/alex_nub_hands.urdf"
 robot_waist_type: "Pos_3DoF"    # '1DoF','2DoF_Ori_Adj','3DoF_Pos_Adj','5DoF'
 waist_pivot: [0.0000, 0.1748, -0.0075]    # [B] waist rotation center = least-squares intersection of the waist joint axes, code frame relative to Pelvis [m]; axis non-intersection residual 1.90 cm

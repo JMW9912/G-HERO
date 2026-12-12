@@ -1,23 +1,24 @@
-# control.yaml — default "free" condition: speed limits OFF + joint limits OFF (±180°), used for the paper's accuracy evaluation.
-# The hardware condition (speed limits ON + URDF joint limits) is config/control_hw.yaml. Differences from that file: the 4 speed limits
-# (1e9 = a value that never binds), joint_limit_mode: pm180, collar_step1.reach_dir_gate, and arm_pole shoulder_branch/feasibility.
-# All other keys and values are the same as control_hw.yaml.
+# control.yaml — default condition, used for the paper's main results: joint limits from the robot config (joint_limit_mode hw),
+# frame-to-frame speed limits OFF, except the collar joints, whose speed is capped at 120 deg/s (collar joints move the
+# inertia of the whole arm). The collar cap is read only by robots with collar joints (LeftCollar/RightCollar in joint_index).
+# The free condition (no speed limits, every joint limited to ±180°) is config/control_free.yaml.
 # 0 means "stop" and None raises TypeError, so disable a limit with a large number. The exponent sign is required:
 # PyYAML (YAML 1.1) reads `1.0e9` as a string → write `1.0e+9`.
 retarget:
-  motor_speed: 1.0e+9                   # Step2 slew-rate OFF (control_hw.yaml: 55)
+  motor_speed: 1.0e+9                   # Step2 slew-rate OFF (hardware value 55)
   sampling_period: 33.3
-  collar_step1: {max_speed_dps: 1.0e+9, reach_margin: 0.97, follow_ramp_lo: 0.85, follow_ramp_hi: 1.0,   # collar cap OFF (180)
-                 reach_dir_gate: {enable: true, lo: 0.5, hi: 0.87}}   # forward-direction gate on collar intervention (free only; absent in control_hw.yaml = off). Disable with enable: false
-  waist_cap_max_dps: 1.0e+9             # Step1 waist _so3_cap OFF (180)
+  collar_step1: {max_speed_dps: 120, reach_margin: 0.97, follow_ramp_lo: 0.85, follow_ramp_hi: 1.0}   # collar speed cap 120 deg/s
+  waist_cap_max_dps: 1.0e+9             # Step1 waist _so3_cap OFF (hardware value 180)
   elbow_bend_min: 0.12
-  elbow_cap_max_dps: 1.0e+9             # Step1 elbow-direction cap OFF (360)
+  elbow_cap_max_dps: 1.0e+9             # Step1 elbow-direction cap OFF (hardware value 360)
   ee_len_ratio: 0.4
   boundary_projection: {enable: true, margin_deg: 2.0}   # margin_deg is ignored; the key is kept only for compatibility
-  wrist: {w_fingertip: 1.0, w_palm: 0.5, hysteresis_deg: 5.0, continuity_deg: 45.0, jump_hysteresis_deg: 2.5}   # see control_hw.yaml
+  # wrist.unreachable_hysteresis_deg (optional, off when the key is absent): on unreachable frames only (both unconstrained Euler
+  # solutions outside the limits), replace the wrist candidate selection window with this value (deg). Not used in the paper.
+  wrist: {w_fingertip: 1.0, w_palm: 0.5, hysteresis_deg: 5.0, continuity_deg: 45.0, jump_hysteresis_deg: 2.5, two_axis: seq1}   # wrist IK weights (fingertip:palm), hysteresis, continuity/jump threshold (Σ|Δq| deg), near-tie window for the jump branch (deg), two-free-axis step method (see h2r/retarget/wrist_ik.py TWO_AXIS_MODES)
   arm_branch: {clamp_propagate: false}   # propagate the clamped arm angle to the following joints — default off
-  arm_pole: {shoulder_branch: true, branch_hysteresis_deg: 90.0, cone_lo_deg: 4.0, cone_hi_deg: 0.0, feasibility: pair, zone_margin_deg: 10.0, arm_return: false, track_hand_twist: false}   # shoulder 2-axis pair pole continuity (keys explained in control_hw.yaml); shoulder_branch and feasibility differ from control_hw.yaml. On in free mode: under ±180° limits a branch switch does not change the pose. feasibility pair = decide the branch from the shoulder pair θ1/θ2 limits only; zone rule zone_margin_deg 10, τ 90, arm_return false forces the config branch below the shoulder line (prevents the seam blow-up of pair alone); pole blend is opt-in (cone_hi_deg > 0)
+  arm_pole: {shoulder_branch: false, branch_hysteresis_deg: 90.0, cone_lo_deg: 4.0, cone_hi_deg: 0.0, feasibility: arm, zone_margin_deg: 10.0, arm_return: false, track_hand_twist: false}   # shoulder 2-axis pair pole continuity: shoulder_branch = keep the branch continuous, branch_hysteresis_deg = switch hysteresis τ (switch condition ⇔ config sweep > 90 + τ/2; a smaller τ such as 30 causes flips back after entering the 105–135° sweep band), cone_lo/hi_deg = ψ range of the pole blend (hi 0 = blend off), feasibility = scope of the branch feasibility check: arm (whole arm: shoulder window + elbow rest-pair SP2 reach, roll, bend lookahead) | pair (shoulder pair θ1/θ2 limits only; roll limit contact is ignored for the branch decision), zone_margin_deg = shoulder-line zone margin m: if |θ1_cfg| < 90−m the config branch is forced (on entry and return; the opposite branch is used only above the shoulder line), negative = off, arm_return = only meaningful with feasibility pair (no-op for arm; false = pair rule + zone rule): when both branches are pair-feasible, prefer the branch that is feasible for the whole arm (roll, elbow lookahead), and allow a forced switch only if the opposite branch is whole-arm feasible; track_hand_twist is a placeholder (true → NotImplementedError). Off with joint limits: at limit boundaries the feasibility toggle forces branch switches and greatly increases flips; on only in the free condition (control_free.yaml), which also uses feasibility pair. The pole blend is opt-in (cone_hi_deg > 0): with joint limits the shortest-arc blend can cross the θ1 limit gap, and boundary projection then holds a wrong pose
   waist_branch: {hysteresis_deg: 10.0}   # hysteresis for the F1/F2 branch of two-branch waists (e.g. yx_s_y_M); gains are small beyond 10°
-  wrist_anchor_weight: 1.0   # 1 = absolute human wrist, 0 = shoulder-relative (see control_hw.yaml)
-  joint_limit_mode: pm180   # hw = joint limits from the robot config, pm180 = ±180° on every joint (free condition)
+  wrist_anchor_weight: 1.0   # Step1 wrist-target anchor weight w: 1 = absolute human wrist, 0 = shoulder-relative, in between W = (1−w)(S_r+v_h) + w·W_h; can be overridden by a top-level key in the robot yaml
+  joint_limit_mode: hw   # hw = joint limits from the robot config, pm180 = ±180° on every joint (free condition)
 run_defaults: {title: example, subtitle: G_HERO, scale: Arm}
