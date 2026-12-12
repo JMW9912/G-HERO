@@ -1,0 +1,11 @@
+robot,stage,mean_ms,n_sessions,pct_of_33.3ms_budget
+Poppy,2D keypoints,3.7045,10,11.1136
+Poppy,image features,12.3375,10,37.0124
+Poppy,3D pose + SMPL,6.7408,10,20.2225
+Poppy,G-HERO,0.6073,10,1.8218
+Poppy,other,0.8531,10,2.5592
+Avatar,2D keypoints,3.338,3,10.014
+Avatar,image features,10.381,3,31.143
+Avatar,3D pose + SMPL,6.107,3,18.321
+Avatar,G-HERO,0.968,3,2.904
+Avatar,other,0.841,3,2.523

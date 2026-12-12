@@ -1,0 +1,5 @@
+robot,condition,mean_mm,sd_mm,median_mm,n_frames,latency_ms,n_sessions
+Poppy,as_measured,30.647,21.006,26.761,49980,110.0,10
+Poppy,latency_compensated,8.196,6.556,6.364,49980,110.0,10
+Avatar,as_measured,9.69,5.63,8.89,15161,77.5,3
+Avatar,latency_compensated,1.25,1.11,0.93,15161,77.5,3

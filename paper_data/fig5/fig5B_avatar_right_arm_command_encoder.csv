@@ -1,0 +1,1513 @@
+robot,motor,panel_label,series,t_s,angle_deg
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,-0.16709900001296774,20.6422
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,-0.13410300001851283,20.011
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,-0.10108200000831857,19.4035
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,-0.06713199999649078,18.5497
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,-0.03397300001233816,17.7593
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,-0.0010970000002998859,17.0696
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.03293600000324659,16.5557
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.06592999998247251,16.002
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.09892699998454191,15.6147
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.13290199998300523,15.2826
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.16589199998998083,15.0144
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.19892599998274818,14.8831
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.2329230000032112,14.8813
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.2659169999824371,14.9631
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.29891699997824617,15.1148
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.3328979999932926,15.3249
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.3659110000007786,15.6355
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.39889399998355657,16.0608
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.4329159999906551,16.63
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.46586899997782893,17.2034
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.4988809999777004,17.973
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.5329379999893717,18.611
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.5658059999987017,19.0915
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.5988929999875836,19.7281
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.6329149999946821,20.4478
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.6658989999850746,20.9409
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.698867999977665,21.8027
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.732873999979347,22.7695
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.7659089999797288,23.9318
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.7989240000024438,25.1192
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.8328650000039488,26.3708
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.8659069999994244,27.7178
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.8989749999891501,29.2527
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.9329409999772906,30.7643
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.9659429999883287,32.2594
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,0.9989300000015646,33.9108
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.0328759999829344,35.5508
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.0659839999862015,37.1068
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.098967999976594,38.7253
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.132936999987578,40.3169
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.1659379999910016,41.9766
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.1990850000001956,43.8374
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.2329889999818988,45.5972
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.2659859999839682,47.2214
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.2991069999989122,48.8538
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.3328909999981988,50.3823
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.3661520000023302,51.8078
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.398908000002848,53.1064
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.432976999989478,54.2489
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.4659169999940787,55.0386
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.498913999996148,56.0693
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.5329139999812469,57.0705
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.5659860000014305,58.1364
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.5988169999909587,58.9788
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.6328989999892656,59.7806
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.6671409999835305,60.9939
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.6989039999898523,61.6595
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.7329119999776594,62.7299
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.765903999999864,63.8714
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.7989390000002459,64.995
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.8329809999850113,66.0353
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.8660619999864139,66.9721
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.8988729999982752,67.9253
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.9328799999784678,69.0399
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.9658619999827351,70.1387
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,1.9998669999768026,71.2655
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.032872999989195,72.2323
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.065843999997014,72.8993
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.09983099999954,73.4265
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.1339049999951385,73.7733
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.1668340000032913,74.1739
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.199855999991996,74.4769
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.2328379999962635,74.6587
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.2668199999898206,74.6806
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.2998199999856297,74.7021
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.3348319999931846,74.8119
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.3678349999827333,74.866
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.400838000001386,74.8065
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.4338319999806117,74.3855
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.4668349999992643,73.8515
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.498972000001231,73.348
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.535009999992326,73.0285
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.5679509999754373,72.6096
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.5989019999979064,72.1692
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.6328169999760576,71.7571
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.665860999986762,71.2314
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.6989559999783523,70.2703
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.732951999991201,69.6287
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.7658470000023954,68.857
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.798754999996163,67.3328
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.8329589999921154,65.6197
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.8659179999958724,63.8431
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.8989000000001397,62.0869
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.9328910000040196,60.2232
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.9658979999949224,58.1977
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,2.998884000000544,56.1356
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.032880999991903,53.947
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.065864000003785,51.6744
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.0988649999781046,49.4843
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.132832999981474,47.3035
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.1658729999908246,45.1356
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.1989449999819044,43.1568
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.2327859999786597,41.3379
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.2659399999829475,39.6835
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.2988899999763817,38.3531
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.3329269999812823,37.2395
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.3658329999889247,36.2297
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.3989799999981187,35.3482
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.4328439999953844,34.4749
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.4659909999754746,33.5594
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.4999099999840837,32.6495
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.5330119999998715,31.7853
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.5661810000019614,31.0332
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.5987699999823235,30.3386
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.632824999978766,29.6077
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.66579400000046,28.8632
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.7000349999871105,28.0018
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.7327909999876283,27.1953
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.7657970000000205,26.7524
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.800384000001941,26.1919
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.8328489999985322,25.1461
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.8657919999968726,23.8924
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.899833999981638,22.4737
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.932807999983197,21.0263
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.9657859999861103,19.5868
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,3.998816999985138,18.2179
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.032830999989528,17.032
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.065780999982962,15.9744
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.099791999993613,15.0094
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.132807999994839,14.2527
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.165808999998262,13.591
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.199801999988267,12.8784
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.232871999993222,12.1849
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.265833999990718,11.5132
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.299837999977171,10.9329
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.332861999981105,10.4785
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.365838999976404,10.1586
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.399800999992294,9.8825
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.432830999983707,9.6204
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.46588299999712,9.383
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.499794999981532,9.1122
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.532807999989018,8.8027
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.5658239999902435,8.5474
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.599854999978561,8.3673
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.632732999976724,8.1923
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.665849999990314,8.0137
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.699778999987757,7.9686
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.732732999982545,7.8782
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.765756999986479,7.8355
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.79979099999764,7.8179
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.832770999986678,7.8093
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.8658029999933206,7.8215
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.899843999999575,7.819
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.93281399999978,7.7878
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.965783999999985,7.6673
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,4.999809000000823,7.6623
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.032804999995278,7.8534
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.06576599998516,8.1823
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.099812000000384,8.5025
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.132793999975547,8.7794
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.165783999982523,8.9895
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.199752999993507,9.2316
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.232743000000482,9.4794
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.265778000000864,9.6932
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.299795999977505,9.951
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.332756999996491,10.2401
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.365800999978092,10.5295
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.3998069999797735,10.8454
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.43281699999352,11.2288
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.4657960000040475,11.5903
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.499777999997605,11.8911
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.53279699999257,12.1834
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.565825999976369,12.4409
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.599776999995811,12.7257
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.6327909999818075,13.0273
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.665802000003168,13.2883
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.6998339999991,13.5225
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.732806999993045,13.5831
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.765786999982083,13.5774
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.799799999978859,13.5451
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.832769999979064,13.5179
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.865781000000425,13.4576
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.899795999983326,13.3192
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.932792999985395,13.0993
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.965802999999141,12.9164
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,5.999778999976115,12.6443
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,6.032798999978695,12.2638
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,6.0658129999937955,11.8782
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,6.09975999998278,11.5071
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,6.132759999978589,11.1771
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,6.165768999984721,10.9053
+Avatar,right_shoulder_pitch,Shoulder pitch,encoder_measured,6.199767999991309,10.7303
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,-0.19310900001437403,19.5814
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,-0.15962200000649318,18.7971
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,-0.12633100000675768,17.9289
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,-0.09182200001669116,17.2025
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,-0.05929800000740215,16.6255
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,-0.021200000017415732,16.0974
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.008678999991388991,15.7128
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.04262900000321679,15.3578
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.07587899998179637,15.0591
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.10807600000407547,14.8867
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.14162300000316463,14.8194
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.17536199997994117,14.9197
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.20862699998542666,15.0523
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.24284999998053536,15.2111
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.27512199999182485,15.4774
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.30879599999752827,15.9087
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.3421139999991283,16.4678
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.3759919999865815,17.0922
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.4097579999943264,17.7873
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.44247599999653175,18.5208
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.47626499997568317,19.2345
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.5200590000022203,19.949
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.5451939999766182,20.792
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.6101629999757279,21.6135
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.6435349999810569,22.6243
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.6768649999867193,23.7952
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.7100959999952465,25.0559
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.7442959999898449,26.2972
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.7771849999844562,27.7063
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.8109790000016801,29.2958
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.8439009999856353,30.835
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.8774489999923389,32.3185
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.911642999999458,34.0649
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.9448909999919124,35.7362
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,0.9786019999883138,37.3027
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.0130869999993593,38.8321
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.045217999984743,40.5273
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.0798329999961425,42.2013
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.1123959999822546,44.1438
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.1455619999906048,45.8641
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.178792999999132,47.4077
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.2124309999926481,49.0961
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.2465789999987464,50.5428
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.2789509999856818,51.9839
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.3125599999912083,53.1306
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.3459409999777563,54.3111
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.3793399999849498,55.1521
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.415592999983346,56.1339
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.446563999983482,57.0823
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.4808829999819864,58.097
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.5131349999865051,59.3008
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.556299999996554,60.7606
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.5818599999765866,61.7028
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.649290999979712,62.8361
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.6803990000043996,63.9069
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.7137839999923017,65.041
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.7471799999766517,66.0316
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.780557999998564,66.9763
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.8142689999949653,67.9471
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.8475169999874197,69.0687
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.881030999997165,70.1816
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.9147010000015143,71.283
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.9480079999775626,72.3248
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,1.9819560000032652,72.9624
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.015027999994345,73.5117
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.0483390000008512,73.6824
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.0822619999817107,74.1994
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.1160109999764245,74.5027
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.1494949999905657,74.683
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.1822899999970105,74.7467
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.21548799998709,74.6613
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.2497179999772925,74.8266
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.282804999995278,74.9161
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.3172429999976885,74.6735
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.3502579999912996,74.3729
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.383159999997588,73.8109
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.4164269999891985,73.3386
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.4496579999977257,72.986
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.484012000000803,72.6769
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.516980999993393,72.1342
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.5499959999870043,71.6397
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.5942159999976866,70.819
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.6193229999917094,69.404
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.6844749999872874,67.688
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.7178729999868665,65.9639
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.7511949999898206,64.3882
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.785050999984378,62.5607
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.820198999979766,60.6769
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.8512340000015683,58.612
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.8850109999766573,56.5547
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.9180279999854974,54.2635
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.9522609999985434,51.8985
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,2.9876789999834727,49.8187
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.0191329999943264,47.541
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.0524029999796767,45.4058
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.085393999994267,43.4741
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.1190049999859184,41.6591
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.1534999999857973,40.0135
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.185842999984743,38.6839
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.219064000004437,37.6093
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.2527679999766406,36.6224
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.2867310000001453,35.6958
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.320389000000432,34.8949
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.353244999976596,33.9993
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.3863149999815505,33.0841
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.4201319999992847,32.1655
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.453524999989895,31.3367
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.4879279999877326,30.6438
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.520464000001084,29.938
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.554050999984611,29.2252
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.5872269999817945,28.3826
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.6309929999988526,27.5913
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.659044999978505,26.6453
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.721127999975579,25.6573
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.75476399998297,24.4417
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.787778999976581,22.9781
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.821945000003325,21.5819
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.8548849999788217,19.9977
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.8886639999982435,18.5843
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.9218499999842606,17.434
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.955077999999048,16.3791
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,3.989572999998927,15.3992
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.021897999977227,14.5525
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.056339000002481,13.861
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.0891349999874365,13.2247
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.12245999998413,12.5125
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.156680999993114,11.7621
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.190476999996463,11.1897
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.222999999998137,10.7053
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.25627899999381,10.3097
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.289715999999316,10.0453
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.324225999996997,9.7564
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.356724999990547,9.5216
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.390248999989126,9.2965
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.423536999995122,9.0149
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.457480999990366,8.6709
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.49162799998885,8.4377
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.523883999994723,8.3227
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.557573999976739,8.1224
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.590790999995079,7.9086
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.624332999985199,7.94
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.667849999997998,7.8622
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.693143999989843,7.8226
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.758552999992389,7.801
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.791721999994479,7.8204
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.825939999980619,7.83
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.858376999996835,7.7658
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.8917509999882895,7.63
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.925087999989046,7.7942
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.958964999997988,8.0448
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,4.9932540000008885,8.2998
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.025671999988845,8.5834
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.059324000001652,8.898
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.092686999996658,9.0889
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.1263249999901745,9.3512
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.1607289999956265,9.5797
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.193018999998458,9.8003
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.227971999993315,10.0034
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.259846999979345,10.3053
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.293596000003163,10.6394
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.327977999986615,11.0124
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.360055999975884,11.4434
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.394704999984242,11.7345
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.427449999988312,11.9843
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.460508999996819,12.2505
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.4946599999966566,12.5497
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.527940999978455,12.882
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.561404999985825,13.2207
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.594343000004301,13.3899
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.628074999985984,13.5633
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.661637999990489,13.5891
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.704094999993686,13.4879
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.729907000000821,13.532
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.795416999986628,13.415
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.829166999988956,13.2621
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.862400999991223,13.0546
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.895836999989115,12.8255
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.929058999987319,12.5326
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.96237100000144,12.0982
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,5.996384999976726,11.717
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,6.029190999979619,11.3343
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,6.062865999992937,11.0418
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,6.096116999979131,10.8332
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,6.1292909999901894,10.6614
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,6.163048999995226,10.5071
+Avatar,right_shoulder_pitch,Shoulder pitch,command_sent,6.196393999998691,10.317
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,-0.16709900001296774,32.5265
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,-0.13410300001851283,32.0291
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,-0.10108200000831857,31.4923
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,-0.06713199999649078,30.8109
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,-0.03397300001233816,30.203
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,-0.0010970000002998859,29.55
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.03293600000324659,29.0813
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.06592999998247251,28.5918
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.09892699998454191,28.2486
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.13290199998300523,27.9746
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.16589199998998083,27.7841
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.19892599998274818,27.6393
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.2329230000032112,27.6181
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.2659169999824371,27.6081
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.29891699997824617,27.6428
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.3328979999932926,27.8756
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.3659110000007786,28.2382
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.39889399998355657,28.7556
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.4329159999906551,29.4987
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.46586899997782893,30.2913
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.4988809999777004,31.1781
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.5329379999893717,32.0191
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.5658059999987017,32.5179
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.5988929999875836,33.1882
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.6329149999946821,33.9194
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.6658989999850746,34.3907
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.698867999977665,35.123
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.732873999979347,35.747
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.7659089999797288,36.5255
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.7989240000024438,37.289
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.8328650000039488,38.0411
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.8659069999994244,38.7056
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.8989749999891501,39.5419
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.9329409999772906,40.1659
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.9659429999883287,40.8437
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,0.9989300000015646,41.534
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.0328759999829344,42.0278
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.0659839999862015,42.4363
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.098967999976594,42.8372
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.132936999987578,43.2317
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.1659379999910016,43.6137
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.1990850000001956,43.9662
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.2329889999818988,44.2757
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.2659859999839682,44.5177
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.2991069999989122,44.7032
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.3328909999981988,44.7788
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.3661520000023302,44.7924
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.398908000002848,44.7569
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.432976999989478,44.5425
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.4659169999940787,44.3295
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.498913999996148,44.077
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.5329139999812469,43.7958
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.5659860000014305,43.5021
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.5988169999909587,43.3167
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.6328989999892656,42.8785
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.6671409999835305,42.5912
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.6989039999898523,42.3954
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.7329119999776594,42.0207
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.765903999999864,41.6255
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.7989390000002459,41.175
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.8329809999850113,40.6827
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.8660619999864139,40.1523
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.8988729999982752,39.6825
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.9328799999784678,39.2385
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.9658619999827351,38.8404
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,1.9998669999768026,38.5374
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.032872999989195,38.3233
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.065843999997014,38.1587
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.09983099999954,37.9855
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.1339049999951385,37.814
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.1668340000032913,37.6383
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.199855999991996,37.4414
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.2328379999962635,37.1456
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.2668199999898206,36.7558
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.2998199999856297,36.3512
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.3348319999931846,35.8753
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.3678349999827333,35.4547
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.400838000001386,35.0365
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.4338319999806117,34.7102
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.4668349999992643,34.4136
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.498972000001231,34.1701
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.535009999992326,33.9868
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.5679509999754373,33.654
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.5989019999979064,33.4643
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.6328169999760576,33.3524
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.665860999986762,33.2578
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.6989559999783523,33.1247
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.732951999991201,33.0967
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.7658470000023954,32.9963
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.798754999996163,32.8873
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.8329589999921154,32.7561
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.8659179999958724,32.5717
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.8989000000001397,32.354
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.9328910000040196,32.0417
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.9658979999949224,31.6849
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,2.998884000000544,31.2258
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.032880999991903,30.6122
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.065864000003785,30.018
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.0988649999781046,29.4238
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.132832999981474,28.831
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.1658729999908246,28.3483
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.1989449999819044,27.9405
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.2327859999786597,27.598
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.2659399999829475,27.3093
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.2988899999763817,27.0267
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.3329269999812823,26.7624
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.3658329999889247,26.5003
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.3989799999981187,26.2374
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.4328439999953844,25.9814
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.4659909999754746,25.7332
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.4999099999840837,25.5198
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.5330119999998715,25.3011
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.5661810000019614,25.0966
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.5987699999823235,24.9195
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.632824999978766,24.7979
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.66579400000046,24.7118
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.7000349999871105,24.643
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.7327909999876283,24.549
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.7657970000000205,24.5063
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.800384000001941,24.3235
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.8328489999985322,24.1391
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.8657919999968726,23.9146
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.899833999981638,23.6944
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.932807999983197,23.4355
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.9657859999861103,23.1174
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,3.998816999985138,22.7591
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.032830999989528,22.3256
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.065780999982962,21.7995
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.099791999993613,21.1626
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.132807999994839,20.4288
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.165808999998262,19.6625
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.199801999988267,18.8936
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.232871999993222,18.0867
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.265833999990718,17.2923
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.299837999977171,16.5783
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.332861999981105,15.9271
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.365838999976404,15.3396
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.399800999992294,14.839
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.432830999983707,14.3452
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.46588299999712,13.8865
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.499794999981532,13.4777
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.532807999989018,13.1825
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.5658239999902435,12.9473
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.599854999978561,12.7949
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.632732999976724,12.7558
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.665849999990314,12.7379
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.699778999987757,12.7604
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.732732999982545,12.9082
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.765756999986479,13.1058
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.79979099999764,13.1994
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.832770999986678,13.3357
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.8658029999933206,13.5211
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.899843999999575,13.657
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.93281399999978,13.7384
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.965783999999985,13.7782
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,4.999809000000823,13.8004
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.032804999995278,13.8105
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.06576599998516,13.7129
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.099812000000384,13.5135
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.132793999975547,13.2998
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.165783999982523,13.0936
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.199752999993507,12.8748
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.232743000000482,12.6572
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.265778000000864,12.5144
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.299795999977505,12.3531
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.332756999996491,12.1802
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.365800999978092,12.0303
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.3998069999797735,11.8474
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.43281699999352,11.6573
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.4657960000040475,11.5024
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.499777999997605,11.3826
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.53279699999257,11.26
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.565825999976369,11.1316
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.599776999995811,11.0326
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.6327909999818075,10.9612
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.665802000003168,10.8935
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.6998339999991,10.8447
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.732806999993045,10.8038
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.765786999982083,10.7134
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.799799999978859,10.6091
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.832769999979064,10.5736
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.865781000000425,10.5449
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.899795999983326,10.5341
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.932792999985395,10.5223
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.965802999999141,10.4316
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,5.999778999976115,10.2999
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,6.032798999978695,10.1719
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,6.0658129999937955,10.0005
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,6.09975999998278,9.8205
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,6.132759999978589,9.6709
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,6.165768999984721,9.5386
+Avatar,right_shoulder_roll,Shoulder roll,encoder_measured,6.199767999991309,9.4393
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,-0.19310900001437403,31.643
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,-0.15962200000649318,30.9973
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,-0.12633100000675768,30.3337
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,-0.09182200001669116,29.6933
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,-0.05929800000740215,29.1723
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,-0.021200000017415732,28.7277
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.008678999991388991,28.3353
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.04262900000321679,28.0233
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.07587899998179637,27.8103
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.10807600000407547,27.6811
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.14162300000316463,27.5799
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.17536199997994117,27.5934
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.20862699998542666,27.6399
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.24284999998053536,27.7802
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.27512199999182485,28.1093
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.30879599999752827,28.6158
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.3421139999991283,29.3157
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.3759919999865815,30.107
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.4097579999943264,30.9739
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.44247599999653175,31.8443
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.47626499997568317,32.7028
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.5200590000022203,33.4971
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.5451939999766182,34.2802
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.6101629999757279,34.9475
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.6435349999810569,35.6572
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.6768649999867193,36.3601
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.7100959999952465,37.1539
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.7442959999898449,37.9056
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.7771849999844562,38.6475
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.8109790000016801,39.4442
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.8439009999856353,40.1309
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.8774489999923389,40.7612
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.911642999999458,41.4506
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.9448909999919124,41.9855
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,0.9786019999883138,42.3845
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.0130869999993593,42.76
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.045217999984743,43.1881
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.0798329999961425,43.5467
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.1123959999822546,43.9047
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.1455619999906048,44.2008
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.178792999999132,44.457
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.2124309999926481,44.6832
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.2465789999987464,44.8133
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.2789509999856818,44.8356
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.3125599999912083,44.7368
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.3459409999777563,44.5759
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.3793399999849498,44.3764
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.415592999983346,44.1549
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.446563999983482,43.8642
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.4808829999819864,43.5776
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.5131349999865051,43.2391
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.556299999996554,42.8592
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.5818599999765866,42.4901
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.649290999979712,42.1023
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.6803990000043996,41.6791
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.7137839999923017,41.2086
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.7471799999766517,40.7161
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.780557999998564,40.2018
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.8142689999949653,39.719
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.8475169999874197,39.2774
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.881030999997165,38.8567
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.9147010000015143,38.5443
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.9480079999775626,38.346
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,1.9819560000032652,38.195
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.015027999994345,38.0297
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.0483390000008512,37.8447
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.0822619999817107,37.686
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.1160109999764245,37.5123
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.1494949999905657,37.2318
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.1822899999970105,36.8108
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.21548799998709,36.3878
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.2497179999772925,35.8885
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.282804999995278,35.4677
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.3172429999976885,35.0546
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.3502579999912996,34.7694
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.383159999997588,34.429
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.4164269999891985,34.181
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.4496579999977257,33.9418
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.484012000000803,33.6621
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.516980999993393,33.4712
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.5499959999870043,33.3141
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.5942159999976866,33.2346
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.6193229999917094,33.0816
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.6844749999872874,32.9516
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.7178729999868665,32.859
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.7511949999898206,32.7053
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.785050999984378,32.5193
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.820198999979766,32.2848
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.8512340000015683,31.9237
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.8850109999766573,31.5314
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.9180279999854974,30.9539
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.9522609999985434,30.3086
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,2.9876789999834727,29.71
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.0191329999943264,29.1196
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.0524029999796767,28.5926
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.085393999994267,28.1277
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.1190049999859184,27.7654
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.1534999999857973,27.4579
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.185842999984743,27.191
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.219064000004437,26.9203
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.2527679999766406,26.6615
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.2867310000001453,26.3895
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.320389000000432,26.1345
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.353244999976596,25.8747
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.3863149999815505,25.6418
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.4201319999992847,25.4466
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.453524999989895,25.2272
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.4879279999877326,25.0133
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.520464000001084,24.8606
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.554050999984611,24.7624
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.5872269999817945,24.703
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.6309929999988526,24.6266
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.659044999978505,24.4867
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.721127999975579,24.2457
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.75476399998297,24.0908
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.787778999976581,23.8293
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.821945000003325,23.6394
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.8548849999788217,23.3434
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.8886639999982435,22.9762
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.9218499999842606,22.595
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.955077999999048,22.0895
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,3.989572999998927,21.5047
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.021897999977227,20.8249
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.056339000002481,20.0697
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.0891349999874365,19.2707
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.12245999998413,18.4886
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.156680999993114,17.6539
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.190476999996463,16.9026
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.222999999998137,16.2303
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.25627899999381,15.6254
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.289715999999316,15.0766
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.324225999996997,14.5737
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.356724999990547,14.082
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.390248999989126,13.6441
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.423536999995122,13.3138
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.457480999990366,13.0686
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.49162799998885,12.8729
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.523883999994723,12.7697
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.557573999976739,12.7391
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.590790999995079,12.7201
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.624332999985199,12.7972
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.667849999997998,12.99
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.693143999989843,13.2119
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.758552999992389,13.3998
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.791721999994479,13.5706
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.825939999980619,13.6717
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.858376999996835,13.7782
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.8917509999882895,13.8345
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.925087999989046,13.8223
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.958964999997988,13.7705
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,4.9932540000008885,13.6128
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.025671999988845,13.4333
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.059324000001652,13.1969
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.092686999996658,13.0199
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.1263249999901745,12.8137
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.1607289999956265,12.5782
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.193018999998458,12.4627
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.227971999993315,12.2972
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.259846999979345,12.1254
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.293596000003163,11.9857
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.327977999986615,11.7914
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.360055999975884,11.5806
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.394704999984242,11.4526
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.427449999988312,11.3422
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.460508999996819,11.217
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.4946599999966566,11.0905
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.527940999978455,11.0019
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.561404999985825,10.94
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.594343000004301,10.8809
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.628074999985984,10.8341
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.661637999990489,10.7862
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.704094999993686,10.6622
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.729907000000821,10.5559
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.795416999986628,10.5636
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.829166999988956,10.5453
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.862400999991223,10.4956
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.895836999989115,10.4056
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.929058999987319,10.2654
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.96237100000144,10.1152
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,5.996384999976726,9.9372
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,6.029190999979619,9.7752
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,6.062865999992937,9.6312
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,6.096116999979131,9.5052
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,6.1292909999901894,9.4101
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,6.163048999995226,9.3861
+Avatar,right_shoulder_roll,Shoulder roll,command_sent,6.196393999998691,9.3756
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,-0.16709900001296774,120.3886
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,-0.13410300001851283,120.7386
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,-0.10108200000831857,121.0847
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,-0.06713199999649078,121.3978
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,-0.03397300001233816,121.6273
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,-0.0010970000002998859,121.878
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.03293600000324659,122.0282
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.06592999998247251,122.1756
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.09892699998454191,122.275
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.13290199998300523,122.3743
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.16589199998998083,122.4407
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.19892599998274818,122.4754
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.2329230000032112,122.4808
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.2659169999824371,122.4496
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.29891699997824617,122.3754
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.3328979999932926,122.2531
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.3659110000007786,122.0433
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.39889399998355657,121.746
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.4329159999906551,121.3892
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.46586899997782893,120.9463
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.4988809999777004,120.2857
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.5329379999893717,119.7248
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.5658059999987017,119.3371
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.5988929999875836,118.74
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.6329149999946821,118.1598
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.6658989999850746,117.7936
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.698867999977665,117.1772
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.732873999979347,116.3882
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.7659089999797288,115.3073
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.7989240000024438,114.2039
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.8328650000039488,112.9788
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.8659069999994244,111.5949
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.8989749999891501,110.0618
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.9329409999772906,108.4856
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.9659429999883287,107.0006
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,0.9989300000015646,105.4474
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.0328759999829344,103.8767
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.0659839999862015,102.4045
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.098967999976594,100.8936
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.132936999987578,99.3537
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.1659379999910016,97.7934
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.1990850000001956,96.1642
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.2329889999818988,94.555
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.2659859999839682,93.1066
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.2991069999989122,91.6125
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.3328909999981988,90.0906
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.3661520000023302,88.716
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.398908000002848,87.4594
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.432976999989478,86.2526
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.4659169999940787,85.4468
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.498913999996148,84.5466
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.5329139999812469,83.8574
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.5659860000014305,82.878
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.5988169999909587,82.0503
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.6328989999892656,81.2262
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.6671409999835305,79.7472
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.6989039999898523,78.9547
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.7329119999776594,77.6916
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.765903999999864,76.175
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.7989390000002459,74.6982
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.8329809999850113,73.2311
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.8660619999864139,71.7292
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.8988729999982752,70.2836
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.9328799999784678,68.8186
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.9658619999827351,67.2138
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,1.9998669999768026,65.6107
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.032872999989195,64.1113
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.065843999997014,62.7859
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.09983099999954,61.7061
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.1339049999951385,60.6829
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.1668340000032913,59.6978
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.199855999991996,58.9465
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.2328379999962635,58.2117
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.2668199999898206,57.6522
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.2998199999856297,57.195
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.3348319999931846,56.5574
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.3678349999827333,56.0205
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.400838000001386,55.6515
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.4338319999806117,55.4352
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.4668349999992643,55.219
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.498972000001231,54.8969
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.535009999992326,54.5606
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.5679509999754373,53.9782
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.5989019999979064,53.2771
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.6328169999760576,52.8069
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.665860999986762,52.52
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.6989559999783523,52.4827
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.732951999991201,52.468
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.7658470000023954,52.4798
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.798754999996163,52.7076
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.8329589999921154,52.8693
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.8659179999958724,53.1827
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.8989000000001397,53.7063
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.9328910000040196,54.3802
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.9658979999949224,55.0712
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,2.998884000000544,55.8677
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.032880999991903,56.604
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.065864000003785,57.2161
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.0988649999781046,57.8344
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.132832999981474,58.5075
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.1658729999908246,59.1046
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.1989449999819044,59.7781
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.2327859999786597,60.4158
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.2659399999829475,60.9541
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.2988899999763817,61.4504
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.3329269999812823,61.9496
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.3658329999889247,62.4075
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.3989799999981187,62.7776
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.4328439999953844,63.1305
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.4659909999754746,63.3912
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.4999099999840837,63.6964
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.5330119999998715,63.9697
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.5661810000019614,64.1149
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.5987699999823235,64.1971
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.632824999978766,64.2745
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.66579400000046,64.4868
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.7000349999871105,64.8594
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.7327909999876283,65.3099
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.7657970000000205,65.4852
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.800384000001941,65.8492
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.8328489999985322,66.4449
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.8657919999968726,67.0581
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.899833999981638,67.6649
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.932807999983197,68.3363
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.9657859999861103,69.2052
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,3.998816999985138,70.1326
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.032830999989528,71.2016
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.065780999982962,72.3148
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.099791999993613,73.4713
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.132807999994839,74.7118
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.165808999998262,75.8877
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.199801999988267,77.0317
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.232871999993222,78.1804
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.265833999990718,79.234
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.299837999977171,80.236
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.332861999981105,81.1835
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.365838999976404,82.0639
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.399800999992294,82.9497
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.432830999983707,83.8427
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.46588299999712,84.7331
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.499794999981532,85.4798
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.532807999989018,86.0532
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.5658239999902435,86.6198
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.599854999978561,87.1126
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.632732999976724,87.5781
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.665849999990314,88.0324
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.699778999987757,88.4839
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.732732999982545,88.9039
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.765756999986479,89.2987
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.79979099999764,89.4382
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.832770999986678,89.6412
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.8658029999933206,89.6875
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.899843999999575,89.6581
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.93281399999978,89.4605
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.965783999999985,89.1212
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,4.999809000000823,88.6715
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.032804999995278,88.0938
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.06576599998516,87.4938
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.099812000000384,86.8924
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.132793999975547,86.2956
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.165783999982523,85.6397
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.199752999993507,84.9992
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.232743000000482,84.405
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.265778000000864,83.8785
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.299795999977505,83.3273
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.332756999996491,82.8464
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.365800999978092,82.3443
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.3998069999797735,81.9104
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.43281699999352,81.574
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.4657960000040475,81.3685
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.499777999997605,81.1344
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.53279699999257,80.8414
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.565825999976369,80.5598
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.599776999995811,80.25
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.6327909999818075,80.0097
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.665802000003168,79.7974
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.6998339999991,79.6769
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.732806999993045,79.6342
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.765786999982083,79.6339
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.799799999978859,79.6378
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.832769999979064,79.6378
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.865781000000425,79.6303
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.899795999983326,79.6665
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.932792999985395,79.857
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.965802999999141,80.1499
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,5.999778999976115,80.4946
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,6.032798999978695,80.8722
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,6.0658129999937955,81.2778
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,6.09975999998278,81.6655
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,6.132759999978589,81.9979
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,6.165768999984721,82.2776
+Avatar,right_arm_yaw,Arm yaw,encoder_measured,6.199767999991309,82.5093
+Avatar,right_arm_yaw,Arm yaw,command_sent,-0.19310900001437403,120.9598
+Avatar,right_arm_yaw,Arm yaw,command_sent,-0.15962200000649318,121.3076
+Avatar,right_arm_yaw,Arm yaw,command_sent,-0.12633100000675768,121.5692
+Avatar,right_arm_yaw,Arm yaw,command_sent,-0.09182200001669116,121.7835
+Avatar,right_arm_yaw,Arm yaw,command_sent,-0.05929800000740215,122.0192
+Avatar,right_arm_yaw,Arm yaw,command_sent,-0.021200000017415732,122.1086
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.008678999991388991,122.2524
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.04262900000321679,122.342
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.07587899998179637,122.4268
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.10807600000407547,122.4791
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.14162300000316463,122.4935
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.17536199997994117,122.4091
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.20862699998542666,122.4004
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.24284999998053536,122.3352
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.27512199999182485,122.1685
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.30879599999752827,121.8939
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.3421139999991283,121.5305
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.3759919999865815,121.0912
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.4097579999943264,120.4329
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.44247599999653175,119.821
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.47626499997568317,119.2206
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.5200590000022203,118.5826
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.5451939999766182,117.9401
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.6101629999757279,117.3516
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.6435349999810569,116.5811
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.6768649999867193,115.426
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.7100959999952465,114.2695
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.7442959999898449,113.0819
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.7771849999844562,111.6148
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.8109790000016801,109.974
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.8439009999856353,108.4398
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.8774489999923389,106.966
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.911642999999458,105.3176
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.9448909999919124,103.7691
+Avatar,right_arm_yaw,Arm yaw,command_sent,0.9786019999883138,102.2777
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.0130869999993593,100.7697
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.045217999984743,99.217
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.0798329999961425,97.6269
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.1123959999822546,95.9272
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.1455619999906048,94.4012
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.178792999999132,93.0125
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.2124309999926481,91.4182
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.2465789999987464,89.9883
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.2789509999856818,88.6344
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.3125599999912083,87.4115
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.3459409999777563,86.2084
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.3793399999849498,85.315
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.415592999983346,84.5458
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.446563999983482,83.817
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.4808829999819864,82.9546
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.5131349999865051,81.6921
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.556299999996554,80.0486
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.5818599999765866,78.8192
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.649290999979712,77.451
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.6803990000043996,76.054
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.7137839999923017,74.506
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.7471799999766517,73.0363
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.780557999998564,71.5516
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.8142689999949653,70.1216
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.8475169999874197,68.6237
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.881030999997165,66.9248
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.9147010000015143,65.3224
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.9480079999775626,63.8314
+Avatar,right_arm_yaw,Arm yaw,command_sent,1.9819560000032652,62.6296
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.015027999994345,61.6207
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.0483390000008512,60.6392
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.0822619999817107,59.6472
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.1160109999764245,58.9093
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.1494949999905657,58.1943
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.1822899999970105,57.6496
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.21548799998709,57.23
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.2497179999772925,56.5995
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.282804999995278,55.9891
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.3172429999976885,55.6418
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.3502579999912996,55.4434
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.383159999997588,55.2916
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.4164269999891985,54.9594
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.4496579999977257,54.4957
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.484012000000803,53.8044
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.516980999993393,53.2313
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.5499959999870043,52.6629
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.5942159999976866,52.4449
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.6193229999917094,52.4345
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.6844749999872874,52.5515
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.7178729999868665,52.7909
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.7511949999898206,52.9148
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.785050999984378,53.3686
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.820198999979766,54.0312
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.8512340000015683,54.6697
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.8850109999766573,55.4915
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.9180279999854974,56.2573
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.9522609999985434,56.9543
+Avatar,right_arm_yaw,Arm yaw,command_sent,2.9876789999834727,57.5045
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.0191329999943264,58.1748
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.0524029999796767,58.8183
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.085393999994267,59.4224
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.1190049999859184,60.0957
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.1534999999857973,60.7205
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.185842999984743,61.2217
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.219064000004437,61.6992
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.2527679999766406,62.1958
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.2867310000001453,62.5918
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.320389000000432,62.9311
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.353244999976596,63.2705
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.3863149999815505,63.4859
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.4201319999992847,63.8397
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.453524999989895,64.0755
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.4879279999877326,64.1742
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.520464000001084,64.2308
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.554050999984611,64.2915
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.5872269999817945,64.6062
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.6309929999988526,65.0342
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.659044999978505,65.5271
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.721127999975579,66.0583
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.75476399998297,66.736
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.787778999976581,67.3732
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.821945000003325,67.9919
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.8548849999788217,68.7679
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.8886639999982435,69.6691
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.9218499999842606,70.695
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.955077999999048,71.8083
+Avatar,right_arm_yaw,Arm yaw,command_sent,3.989572999998927,72.9679
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.021897999977227,74.2191
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.056339000002481,75.4592
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.0891349999874365,76.5945
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.12245999998413,77.7101
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.156680999993114,78.8088
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.190476999996463,79.857
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.222999999998137,80.7805
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.25627899999381,81.687
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.289715999999316,82.5335
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.324225999996997,83.4014
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.356724999990547,84.3082
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.390248999989126,85.1847
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.423536999995122,85.8244
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.457480999990366,86.3637
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.49162799998885,86.8848
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.523883999994723,87.3714
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.557573999976739,87.7918
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.590790999995079,88.2336
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.624332999985199,88.7091
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.667849999997998,89.1134
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.693143999989843,89.4913
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.758552999992389,89.7451
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.791721999994479,89.7294
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.825939999980619,89.5451
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.858376999996835,89.3685
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.8917509999882895,88.9841
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.925087999989046,88.4208
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.958964999997988,87.7995
+Avatar,right_arm_yaw,Arm yaw,command_sent,4.9932540000008885,87.1995
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.025671999988845,86.5986
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.059324000001652,85.9433
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.092686999996658,85.306
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.1263249999901745,84.6434
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.1607289999956265,84.1545
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.193018999998458,83.6033
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.227971999993315,83.1163
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.259846999979345,82.6057
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.293596000003163,82.1155
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.327977999986615,81.7363
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.360055999975884,81.4332
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.394704999984242,81.2859
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.427449999988312,81.0452
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.460508999996819,80.7213
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.4946599999966566,80.4496
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.527940999978455,80.132
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.561404999985825,79.9219
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.594343000004301,79.7124
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.628074999985984,79.6331
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.661637999990489,79.6081
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.704094999993686,79.6386
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.729907000000821,79.6351
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.795416999986628,79.6209
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.829166999988956,79.6961
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.862400999991223,79.948
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.895836999989115,80.2642
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.929058999987319,80.6245
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.96237100000144,81.0455
+Avatar,right_arm_yaw,Arm yaw,command_sent,5.996384999976726,81.4736
+Avatar,right_arm_yaw,Arm yaw,command_sent,6.029190999979619,81.8307
+Avatar,right_arm_yaw,Arm yaw,command_sent,6.062865999992937,82.1411
+Avatar,right_arm_yaw,Arm yaw,command_sent,6.096116999979131,82.3992
+Avatar,right_arm_yaw,Arm yaw,command_sent,6.1292909999901894,82.6052
+Avatar,right_arm_yaw,Arm yaw,command_sent,6.163048999995226,82.759
+Avatar,right_arm_yaw,Arm yaw,command_sent,6.196393999998691,82.9205
+Avatar,right_elbow,Elbow,encoder_measured,-0.16709900001296774,102.6104
+Avatar,right_elbow,Elbow,encoder_measured,-0.13410300001851283,102.336
+Avatar,right_elbow,Elbow,encoder_measured,-0.10108200000831857,102.09
+Avatar,right_elbow,Elbow,encoder_measured,-0.06713199999649078,101.7425
+Avatar,right_elbow,Elbow,encoder_measured,-0.03397300001233816,101.3168
+Avatar,right_elbow,Elbow,encoder_measured,-0.0010970000002998859,100.8219
+Avatar,right_elbow,Elbow,encoder_measured,0.03293600000324659,100.4726
+Avatar,right_elbow,Elbow,encoder_measured,0.06592999998247251,100.091
+Avatar,right_elbow,Elbow,encoder_measured,0.09892699998454191,99.8027
+Avatar,right_elbow,Elbow,encoder_measured,0.13290199998300523,99.618
+Avatar,right_elbow,Elbow,encoder_measured,0.16589199998998083,99.5284
+Avatar,right_elbow,Elbow,encoder_measured,0.19892599998274818,99.4904
+Avatar,right_elbow,Elbow,encoder_measured,0.2329230000032112,99.4602
+Avatar,right_elbow,Elbow,encoder_measured,0.2659169999824371,99.5251
+Avatar,right_elbow,Elbow,encoder_measured,0.29891699997824617,99.7482
+Avatar,right_elbow,Elbow,encoder_measured,0.3328979999932926,100.0315
+Avatar,right_elbow,Elbow,encoder_measured,0.3659110000007786,100.2675
+Avatar,right_elbow,Elbow,encoder_measured,0.39889399998355657,100.5619
+Avatar,right_elbow,Elbow,encoder_measured,0.4329159999906551,100.9772
+Avatar,right_elbow,Elbow,encoder_measured,0.46586899997782893,101.4373
+Avatar,right_elbow,Elbow,encoder_measured,0.4988809999777004,101.8171
+Avatar,right_elbow,Elbow,encoder_measured,0.5329379999893717,102.2116
+Avatar,right_elbow,Elbow,encoder_measured,0.5658059999987017,102.3708
+Avatar,right_elbow,Elbow,encoder_measured,0.5988929999875836,102.7344
+Avatar,right_elbow,Elbow,encoder_measured,0.6329149999946821,102.8575
+Avatar,right_elbow,Elbow,encoder_measured,0.6658989999850746,103.0644
+Avatar,right_elbow,Elbow,encoder_measured,0.698867999977665,103.4273
+Avatar,right_elbow,Elbow,encoder_measured,0.732873999979347,103.8218
+Avatar,right_elbow,Elbow,encoder_measured,0.7659089999797288,104.2597
+Avatar,right_elbow,Elbow,encoder_measured,0.7989240000024438,104.7664
+Avatar,right_elbow,Elbow,encoder_measured,0.8328650000039488,105.097
+Avatar,right_elbow,Elbow,encoder_measured,0.8659069999994244,105.3208
+Avatar,right_elbow,Elbow,encoder_measured,0.8989749999891501,105.6551
+Avatar,right_elbow,Elbow,encoder_measured,0.9329409999772906,106.1378
+Avatar,right_elbow,Elbow,encoder_measured,0.9659429999883287,106.6753
+Avatar,right_elbow,Elbow,encoder_measured,0.9989300000015646,107.1853
+Avatar,right_elbow,Elbow,encoder_measured,1.0328759999829344,107.6293
+Avatar,right_elbow,Elbow,encoder_measured,1.0659839999862015,107.9301
+Avatar,right_elbow,Elbow,encoder_measured,1.098967999976594,107.9861
+Avatar,right_elbow,Elbow,encoder_measured,1.132936999987578,107.9911
+Avatar,right_elbow,Elbow,encoder_measured,1.1659379999910016,107.9936
+Avatar,right_elbow,Elbow,encoder_measured,1.1990850000001956,108.0008
+Avatar,right_elbow,Elbow,encoder_measured,1.2329889999818988,108.0137
+Avatar,right_elbow,Elbow,encoder_measured,1.2659859999839682,108.0148
+Avatar,right_elbow,Elbow,encoder_measured,1.2991069999989122,108.0148
+Avatar,right_elbow,Elbow,encoder_measured,1.3328909999981988,108.0144
+Avatar,right_elbow,Elbow,encoder_measured,1.3661520000023302,108.0141
+Avatar,right_elbow,Elbow,encoder_measured,1.398908000002848,108.0112
+Avatar,right_elbow,Elbow,encoder_measured,1.432976999989478,108.0058
+Avatar,right_elbow,Elbow,encoder_measured,1.4659169999940787,108.0022
+Avatar,right_elbow,Elbow,encoder_measured,1.498913999996148,107.9997
+Avatar,right_elbow,Elbow,encoder_measured,1.5329139999812469,107.9979
+Avatar,right_elbow,Elbow,encoder_measured,1.5659860000014305,107.9979
+Avatar,right_elbow,Elbow,encoder_measured,1.5988169999909587,107.9861
+Avatar,right_elbow,Elbow,encoder_measured,1.6328989999892656,107.5826
+Avatar,right_elbow,Elbow,encoder_measured,1.6671409999835305,107.2351
+Avatar,right_elbow,Elbow,encoder_measured,1.6989039999898523,107.1075
+Avatar,right_elbow,Elbow,encoder_measured,1.7329119999776594,106.9167
+Avatar,right_elbow,Elbow,encoder_measured,1.765903999999864,106.7212
+Avatar,right_elbow,Elbow,encoder_measured,1.7989390000002459,106.5703
+Avatar,right_elbow,Elbow,encoder_measured,1.8329809999850113,106.3931
+Avatar,right_elbow,Elbow,encoder_measured,1.8660619999864139,106.1083
+Avatar,right_elbow,Elbow,encoder_measured,1.8988729999982752,105.7307
+Avatar,right_elbow,Elbow,encoder_measured,1.9328799999784678,105.3509
+Avatar,right_elbow,Elbow,encoder_measured,1.9658619999827351,104.9349
+Avatar,right_elbow,Elbow,encoder_measured,1.9998669999768026,104.6208
+Avatar,right_elbow,Elbow,encoder_measured,2.032872999989195,104.2909
+Avatar,right_elbow,Elbow,encoder_measured,2.065843999997014,103.8881
+Avatar,right_elbow,Elbow,encoder_measured,2.09983099999954,103.4621
+Avatar,right_elbow,Elbow,encoder_measured,2.1339049999951385,102.7735
+Avatar,right_elbow,Elbow,encoder_measured,2.1668340000032913,102.3245
+Avatar,right_elbow,Elbow,encoder_measured,2.199855999991996,101.9691
+Avatar,right_elbow,Elbow,encoder_measured,2.2328379999962635,101.5553
+Avatar,right_elbow,Elbow,encoder_measured,2.2668199999898206,101.159
+Avatar,right_elbow,Elbow,encoder_measured,2.2998199999856297,100.8205
+Avatar,right_elbow,Elbow,encoder_measured,2.3348319999931846,100.5562
+Avatar,right_elbow,Elbow,encoder_measured,2.3678349999827333,100.4188
+Avatar,right_elbow,Elbow,encoder_measured,2.400838000001386,100.2955
+Avatar,right_elbow,Elbow,encoder_measured,2.4338319999806117,100.1294
+Avatar,right_elbow,Elbow,encoder_measured,2.4668349999992643,99.8088
+Avatar,right_elbow,Elbow,encoder_measured,2.498972000001231,99.5807
+Avatar,right_elbow,Elbow,encoder_measured,2.535009999992326,99.4351
+Avatar,right_elbow,Elbow,encoder_measured,2.5679509999754373,99.0787
+Avatar,right_elbow,Elbow,encoder_measured,2.5989019999979064,98.8592
+Avatar,right_elbow,Elbow,encoder_measured,2.6328169999760576,98.8065
+Avatar,right_elbow,Elbow,encoder_measured,2.665860999986762,98.7893
+Avatar,right_elbow,Elbow,encoder_measured,2.6989559999783523,98.6458
+Avatar,right_elbow,Elbow,encoder_measured,2.732951999991201,98.596
+Avatar,right_elbow,Elbow,encoder_measured,2.7658470000023954,98.5024
+Avatar,right_elbow,Elbow,encoder_measured,2.798754999996163,98.5357
+Avatar,right_elbow,Elbow,encoder_measured,2.8329589999921154,98.6268
+Avatar,right_elbow,Elbow,encoder_measured,2.8659179999958724,98.6684
+Avatar,right_elbow,Elbow,encoder_measured,2.8989000000001397,98.7789
+Avatar,right_elbow,Elbow,encoder_measured,2.9328910000040196,98.8312
+Avatar,right_elbow,Elbow,encoder_measured,2.9658979999949224,98.979
+Avatar,right_elbow,Elbow,encoder_measured,2.998884000000544,99.1077
+Avatar,right_elbow,Elbow,encoder_measured,3.032880999991903,99.2393
+Avatar,right_elbow,Elbow,encoder_measured,3.065864000003785,99.2386
+Avatar,right_elbow,Elbow,encoder_measured,3.0988649999781046,99.084
+Avatar,right_elbow,Elbow,encoder_measured,3.132832999981474,98.7749
+Avatar,right_elbow,Elbow,encoder_measured,3.1658729999908246,98.4916
+Avatar,right_elbow,Elbow,encoder_measured,3.1989449999819044,98.0717
+Avatar,right_elbow,Elbow,encoder_measured,3.2327859999786597,97.5746
+Avatar,right_elbow,Elbow,encoder_measured,3.2659399999829475,97.1435
+Avatar,right_elbow,Elbow,encoder_measured,3.2988899999763817,96.7516
+Avatar,right_elbow,Elbow,encoder_measured,3.3329269999812823,96.3661
+Avatar,right_elbow,Elbow,encoder_measured,3.3658329999889247,95.9945
+Avatar,right_elbow,Elbow,encoder_measured,3.3989799999981187,95.5552
+Avatar,right_elbow,Elbow,encoder_measured,3.4328439999953844,95.0313
+Avatar,right_elbow,Elbow,encoder_measured,3.4659909999754746,94.4492
+Avatar,right_elbow,Elbow,encoder_measured,3.4999099999840837,94.0207
+Avatar,right_elbow,Elbow,encoder_measured,3.5330119999998715,93.6301
+Avatar,right_elbow,Elbow,encoder_measured,3.5661810000019614,93.1503
+Avatar,right_elbow,Elbow,encoder_measured,3.5987699999823235,92.7368
+Avatar,right_elbow,Elbow,encoder_measured,3.632824999978766,92.4499
+Avatar,right_elbow,Elbow,encoder_measured,3.66579400000046,92.2197
+Avatar,right_elbow,Elbow,encoder_measured,3.7000349999871105,91.898
+Avatar,right_elbow,Elbow,encoder_measured,3.7327909999876283,91.4278
+Avatar,right_elbow,Elbow,encoder_measured,3.7657970000000205,91.3224
+Avatar,right_elbow,Elbow,encoder_measured,3.800384000001941,90.7978
+Avatar,right_elbow,Elbow,encoder_measured,3.8328489999985322,90.144
+Avatar,right_elbow,Elbow,encoder_measured,3.8657919999968726,89.5053
+Avatar,right_elbow,Elbow,encoder_measured,3.899833999981638,88.7167
+Avatar,right_elbow,Elbow,encoder_measured,3.932807999983197,87.8732
+Avatar,right_elbow,Elbow,encoder_measured,3.9657859999861103,86.8518
+Avatar,right_elbow,Elbow,encoder_measured,3.998816999985138,85.7573
+Avatar,right_elbow,Elbow,encoder_measured,4.032830999989528,84.6496
+Avatar,right_elbow,Elbow,encoder_measured,4.065780999982962,83.5715
+Avatar,right_elbow,Elbow,encoder_measured,4.099791999993613,82.7187
+Avatar,right_elbow,Elbow,encoder_measured,4.132807999994839,81.9922
+Avatar,right_elbow,Elbow,encoder_measured,4.165808999998262,81.2595
+Avatar,right_elbow,Elbow,encoder_measured,4.199801999988267,80.5286
+Avatar,right_elbow,Elbow,encoder_measured,4.232871999993222,79.6837
+Avatar,right_elbow,Elbow,encoder_measured,4.265833999990718,79.0181
+Avatar,right_elbow,Elbow,encoder_measured,4.299837999977171,78.5469
+Avatar,right_elbow,Elbow,encoder_measured,4.332861999981105,78.0549
+Avatar,right_elbow,Elbow,encoder_measured,4.365838999976404,77.5234
+Avatar,right_elbow,Elbow,encoder_measured,4.399800999992294,77.0769
+Avatar,right_elbow,Elbow,encoder_measured,4.432830999983707,76.6086
+Avatar,right_elbow,Elbow,encoder_measured,4.46588299999712,76.1951
+Avatar,right_elbow,Elbow,encoder_measured,4.499794999981532,75.9268
+Avatar,right_elbow,Elbow,encoder_measured,4.532807999989018,75.7217
+Avatar,right_elbow,Elbow,encoder_measured,4.5658239999902435,75.6883
+Avatar,right_elbow,Elbow,encoder_measured,4.599854999978561,75.6285
+Avatar,right_elbow,Elbow,encoder_measured,4.632732999976724,75.4187
+Avatar,right_elbow,Elbow,encoder_measured,4.665849999990314,74.9772
+Avatar,right_elbow,Elbow,encoder_measured,4.699778999987757,74.4084
+Avatar,right_elbow,Elbow,encoder_measured,4.732732999982545,74.0387
+Avatar,right_elbow,Elbow,encoder_measured,4.765756999986479,73.7037
+Avatar,right_elbow,Elbow,encoder_measured,4.79979099999764,73.6421
+Avatar,right_elbow,Elbow,encoder_measured,4.832770999986678,73.2214
+Avatar,right_elbow,Elbow,encoder_measured,4.8658029999933206,72.4195
+Avatar,right_elbow,Elbow,encoder_measured,4.899843999999575,71.5233
+Avatar,right_elbow,Elbow,encoder_measured,4.93281399999978,70.6608
+Avatar,right_elbow,Elbow,encoder_measured,4.965783999999985,69.8306
+Avatar,right_elbow,Elbow,encoder_measured,4.999809000000823,68.7799
+Avatar,right_elbow,Elbow,encoder_measured,5.032804999995278,67.7481
+Avatar,right_elbow,Elbow,encoder_measured,5.06576599998516,66.6773
+Avatar,right_elbow,Elbow,encoder_measured,5.099812000000384,65.3981
+Avatar,right_elbow,Elbow,encoder_measured,5.132793999975547,64.088
+Avatar,right_elbow,Elbow,encoder_measured,5.165783999982523,62.8902
+Avatar,right_elbow,Elbow,encoder_measured,5.199752999993507,61.6867
+Avatar,right_elbow,Elbow,encoder_measured,5.232743000000482,60.5402
+Avatar,right_elbow,Elbow,encoder_measured,5.265778000000864,59.545
+Avatar,right_elbow,Elbow,encoder_measured,5.299795999977505,58.5642
+Avatar,right_elbow,Elbow,encoder_measured,5.332756999996491,57.5995
+Avatar,right_elbow,Elbow,encoder_measured,5.365800999978092,56.6334
+Avatar,right_elbow,Elbow,encoder_measured,5.3998069999797735,55.6221
+Avatar,right_elbow,Elbow,encoder_measured,5.43281699999352,54.534
+Avatar,right_elbow,Elbow,encoder_measured,5.4657960000040475,53.7666
+Avatar,right_elbow,Elbow,encoder_measured,5.499777999997605,53.0949
+Avatar,right_elbow,Elbow,encoder_measured,5.53279699999257,52.2851
+Avatar,right_elbow,Elbow,encoder_measured,5.565825999976369,51.4642
+Avatar,right_elbow,Elbow,encoder_measured,5.599776999995811,50.6229
+Avatar,right_elbow,Elbow,encoder_measured,5.6327909999818075,49.9351
+Avatar,right_elbow,Elbow,encoder_measured,5.665802000003168,49.3695
+Avatar,right_elbow,Elbow,encoder_measured,5.6998339999991,48.9012
+Avatar,right_elbow,Elbow,encoder_measured,5.732806999993045,48.6082
+Avatar,right_elbow,Elbow,encoder_measured,5.765786999982083,48.2115
+Avatar,right_elbow,Elbow,encoder_measured,5.799799999978859,47.8533
+Avatar,right_elbow,Elbow,encoder_measured,5.832769999979064,47.8414
+Avatar,right_elbow,Elbow,encoder_measured,5.865781000000425,47.8307
+Avatar,right_elbow,Elbow,encoder_measured,5.899795999983326,47.7945
+Avatar,right_elbow,Elbow,encoder_measured,5.932792999985395,47.7712
+Avatar,right_elbow,Elbow,encoder_measured,5.965802999999141,47.7758
+Avatar,right_elbow,Elbow,encoder_measured,5.999778999976115,47.8314
+Avatar,right_elbow,Elbow,encoder_measured,6.032798999978695,47.8544
+Avatar,right_elbow,Elbow,encoder_measured,6.0658129999937955,47.8547
+Avatar,right_elbow,Elbow,encoder_measured,6.09975999998278,47.8468
+Avatar,right_elbow,Elbow,encoder_measured,6.132759999978589,47.7959
+Avatar,right_elbow,Elbow,encoder_measured,6.165768999984721,47.7152
+Avatar,right_elbow,Elbow,encoder_measured,6.199767999991309,47.7349
+Avatar,right_elbow,Elbow,command_sent,-0.19310900001437403,102.2768
+Avatar,right_elbow,Elbow,command_sent,-0.15962200000649318,102.0267
+Avatar,right_elbow,Elbow,command_sent,-0.12633100000675768,101.6198
+Avatar,right_elbow,Elbow,command_sent,-0.09182200001669116,101.1058
+Avatar,right_elbow,Elbow,command_sent,-0.05929800000740215,100.6961
+Avatar,right_elbow,Elbow,command_sent,-0.021200000017415732,100.3377
+Avatar,right_elbow,Elbow,command_sent,0.008678999991388991,99.9823
+Avatar,right_elbow,Elbow,command_sent,0.04262900000321679,99.7129
+Avatar,right_elbow,Elbow,command_sent,0.07587899998179637,99.575
+Avatar,right_elbow,Elbow,command_sent,0.10807600000407547,99.5062
+Avatar,right_elbow,Elbow,command_sent,0.14162300000316463,99.467
+Avatar,right_elbow,Elbow,command_sent,0.17536199997994117,99.4838
+Avatar,right_elbow,Elbow,command_sent,0.20862699998542666,99.6592
+Avatar,right_elbow,Elbow,command_sent,0.24284999998053536,99.8236
+Avatar,right_elbow,Elbow,command_sent,0.27512199999182485,100.099
+Avatar,right_elbow,Elbow,command_sent,0.30879599999752827,100.3223
+Avatar,right_elbow,Elbow,command_sent,0.3421139999991283,100.6967
+Avatar,right_elbow,Elbow,command_sent,0.3759919999865815,101.1845
+Avatar,right_elbow,Elbow,command_sent,0.4097579999943264,101.5382
+Avatar,right_elbow,Elbow,command_sent,0.44247599999653175,101.9598
+Avatar,right_elbow,Elbow,command_sent,0.47626499997568317,102.3505
+Avatar,right_elbow,Elbow,command_sent,0.5200590000022203,102.6041
+Avatar,right_elbow,Elbow,command_sent,0.5451939999766182,102.8752
+Avatar,right_elbow,Elbow,command_sent,0.6101629999757279,103.1858
+Avatar,right_elbow,Elbow,command_sent,0.6435349999810569,103.5888
+Avatar,right_elbow,Elbow,command_sent,0.6768649999867193,103.9658
+Avatar,right_elbow,Elbow,command_sent,0.7100959999952465,104.5033
+Avatar,right_elbow,Elbow,command_sent,0.7442959999898449,104.9376
+Avatar,right_elbow,Elbow,command_sent,0.7771849999844562,105.1545
+Avatar,right_elbow,Elbow,command_sent,0.8109790000016801,105.4002
+Avatar,right_elbow,Elbow,command_sent,0.8439009999856353,105.8684
+Avatar,right_elbow,Elbow,command_sent,0.8774489999923389,106.4175
+Avatar,right_elbow,Elbow,command_sent,0.911642999999458,106.9372
+Avatar,right_elbow,Elbow,command_sent,0.9448909999919124,107.4407
+Avatar,right_elbow,Elbow,command_sent,0.9786019999883138,107.768
+Avatar,right_elbow,Elbow,command_sent,1.0130869999993593,108.0
+Avatar,right_elbow,Elbow,command_sent,1.045217999984743,108.0
+Avatar,right_elbow,Elbow,command_sent,1.0798329999961425,108.0
+Avatar,right_elbow,Elbow,command_sent,1.1123959999822546,108.0
+Avatar,right_elbow,Elbow,command_sent,1.1455619999906048,108.0
+Avatar,right_elbow,Elbow,command_sent,1.178792999999132,108.0
+Avatar,right_elbow,Elbow,command_sent,1.2124309999926481,108.0
+Avatar,right_elbow,Elbow,command_sent,1.2465789999987464,108.0
+Avatar,right_elbow,Elbow,command_sent,1.2789509999856818,108.0
+Avatar,right_elbow,Elbow,command_sent,1.3125599999912083,108.0
+Avatar,right_elbow,Elbow,command_sent,1.3459409999777563,108.0
+Avatar,right_elbow,Elbow,command_sent,1.3793399999849498,108.0
+Avatar,right_elbow,Elbow,command_sent,1.415592999983346,108.0
+Avatar,right_elbow,Elbow,command_sent,1.446563999983482,108.0
+Avatar,right_elbow,Elbow,command_sent,1.4808829999819864,108.0
+Avatar,right_elbow,Elbow,command_sent,1.5131349999865051,108.0
+Avatar,right_elbow,Elbow,command_sent,1.556299999996554,107.6208
+Avatar,right_elbow,Elbow,command_sent,1.5818599999765866,107.2374
+Avatar,right_elbow,Elbow,command_sent,1.649290999979712,107.0193
+Avatar,right_elbow,Elbow,command_sent,1.6803990000043996,106.8306
+Avatar,right_elbow,Elbow,command_sent,1.7137839999923017,106.6767
+Avatar,right_elbow,Elbow,command_sent,1.7471799999766517,106.5065
+Avatar,right_elbow,Elbow,command_sent,1.780557999998564,106.2972
+Avatar,right_elbow,Elbow,command_sent,1.8142689999949653,105.9229
+Avatar,right_elbow,Elbow,command_sent,1.8475169999874197,105.5681
+Avatar,right_elbow,Elbow,command_sent,1.881030999997165,105.1053
+Avatar,right_elbow,Elbow,command_sent,1.9147010000015143,104.7775
+Avatar,right_elbow,Elbow,command_sent,1.9480079999775626,104.4603
+Avatar,right_elbow,Elbow,command_sent,1.9819560000032652,104.0639
+Avatar,right_elbow,Elbow,command_sent,2.015027999994345,103.6977
+Avatar,right_elbow,Elbow,command_sent,2.0483390000008512,103.0203
+Avatar,right_elbow,Elbow,command_sent,2.0822619999817107,102.5012
+Avatar,right_elbow,Elbow,command_sent,2.1160109999764245,102.1481
+Avatar,right_elbow,Elbow,command_sent,2.1494949999905657,101.7115
+Avatar,right_elbow,Elbow,command_sent,2.1822899999970105,101.3414
+Avatar,right_elbow,Elbow,command_sent,2.21548799998709,100.9757
+Avatar,right_elbow,Elbow,command_sent,2.2497179999772925,100.6642
+Avatar,right_elbow,Elbow,command_sent,2.282804999995278,100.5111
+Avatar,right_elbow,Elbow,command_sent,2.3172429999976885,100.3483
+Avatar,right_elbow,Elbow,command_sent,2.3502579999912996,100.2696
+Avatar,right_elbow,Elbow,command_sent,2.383159999997588,99.9402
+Avatar,right_elbow,Elbow,command_sent,2.4164269999891985,99.7237
+Avatar,right_elbow,Elbow,command_sent,2.4496579999977257,99.4608
+Avatar,right_elbow,Elbow,command_sent,2.484012000000803,99.1749
+Avatar,right_elbow,Elbow,command_sent,2.516980999993393,98.9321
+Avatar,right_elbow,Elbow,command_sent,2.5499959999870043,98.8161
+Avatar,right_elbow,Elbow,command_sent,2.5942159999976866,98.8011
+Avatar,right_elbow,Elbow,command_sent,2.6193229999917094,98.6047
+Avatar,right_elbow,Elbow,command_sent,2.6844749999872874,98.5027
+Avatar,right_elbow,Elbow,command_sent,2.7178729999868665,98.6324
+Avatar,right_elbow,Elbow,command_sent,2.7511949999898206,98.6442
+Avatar,right_elbow,Elbow,command_sent,2.785050999984378,98.6885
+Avatar,right_elbow,Elbow,command_sent,2.820198999979766,98.8416
+Avatar,right_elbow,Elbow,command_sent,2.8512340000015683,98.7954
+Avatar,right_elbow,Elbow,command_sent,2.8850109999766573,98.9938
+Avatar,right_elbow,Elbow,command_sent,2.9180279999854974,99.1267
+Avatar,right_elbow,Elbow,command_sent,2.9522609999985434,99.2511
+Avatar,right_elbow,Elbow,command_sent,2.9876789999834727,99.2221
+Avatar,right_elbow,Elbow,command_sent,3.0191329999943264,99.033
+Avatar,right_elbow,Elbow,command_sent,3.0524029999796767,98.7541
+Avatar,right_elbow,Elbow,command_sent,3.085393999994267,98.4769
+Avatar,right_elbow,Elbow,command_sent,3.1190049999859184,98.0195
+Avatar,right_elbow,Elbow,command_sent,3.1534999999857973,97.5238
+Avatar,right_elbow,Elbow,command_sent,3.185842999984743,97.0888
+Avatar,right_elbow,Elbow,command_sent,3.219064000004437,96.7027
+Avatar,right_elbow,Elbow,command_sent,3.2527679999766406,96.3441
+Avatar,right_elbow,Elbow,command_sent,3.2867310000001453,95.9477
+Avatar,right_elbow,Elbow,command_sent,3.320389000000432,95.4769
+Avatar,right_elbow,Elbow,command_sent,3.353244999976596,94.9531
+Avatar,right_elbow,Elbow,command_sent,3.3863149999815505,94.3504
+Avatar,right_elbow,Elbow,command_sent,3.4201319999992847,94.0074
+Avatar,right_elbow,Elbow,command_sent,3.453524999989895,93.5849
+Avatar,right_elbow,Elbow,command_sent,3.4879279999877326,93.067
+Avatar,right_elbow,Elbow,command_sent,3.520464000001084,92.7146
+Avatar,right_elbow,Elbow,command_sent,3.554050999984611,92.4177
+Avatar,right_elbow,Elbow,command_sent,3.5872269999817945,92.2125
+Avatar,right_elbow,Elbow,command_sent,3.6309929999988526,91.8695
+Avatar,right_elbow,Elbow,command_sent,3.659044999978505,91.344
+Avatar,right_elbow,Elbow,command_sent,3.721127999975579,90.5609
+Avatar,right_elbow,Elbow,command_sent,3.75476399998297,90.0904
+Avatar,right_elbow,Elbow,command_sent,3.787778999976581,89.3419
+Avatar,right_elbow,Elbow,command_sent,3.821945000003325,88.601
+Avatar,right_elbow,Elbow,command_sent,3.8548849999788217,87.7209
+Avatar,right_elbow,Elbow,command_sent,3.8886639999982435,86.5723
+Avatar,right_elbow,Elbow,command_sent,3.9218499999842606,85.5352
+Avatar,right_elbow,Elbow,command_sent,3.955077999999048,84.3785
+Avatar,right_elbow,Elbow,command_sent,3.989572999998927,83.3802
+Avatar,right_elbow,Elbow,command_sent,4.021897999977227,82.6139
+Avatar,right_elbow,Elbow,command_sent,4.056339000002481,81.8755
+Avatar,right_elbow,Elbow,command_sent,4.0891349999874365,81.1367
+Avatar,right_elbow,Elbow,command_sent,4.12245999998413,80.4237
+Avatar,right_elbow,Elbow,command_sent,4.156680999993114,79.5086
+Avatar,right_elbow,Elbow,command_sent,4.190476999996463,78.9582
+Avatar,right_elbow,Elbow,command_sent,4.222999999998137,78.4993
+Avatar,right_elbow,Elbow,command_sent,4.25627899999381,77.9629
+Avatar,right_elbow,Elbow,command_sent,4.289715999999316,77.4685
+Avatar,right_elbow,Elbow,command_sent,4.324225999996997,77.0142
+Avatar,right_elbow,Elbow,command_sent,4.356724999990547,76.5358
+Avatar,right_elbow,Elbow,command_sent,4.390248999989126,76.1684
+Avatar,right_elbow,Elbow,command_sent,4.423536999995122,75.9173
+Avatar,right_elbow,Elbow,command_sent,4.457480999990366,75.7163
+Avatar,right_elbow,Elbow,command_sent,4.49162799998885,75.6815
+Avatar,right_elbow,Elbow,command_sent,4.523883999994723,75.6232
+Avatar,right_elbow,Elbow,command_sent,4.557573999976739,75.4069
+Avatar,right_elbow,Elbow,command_sent,4.590790999995079,74.9146
+Avatar,right_elbow,Elbow,command_sent,4.624332999985199,74.3353
+Avatar,right_elbow,Elbow,command_sent,4.667849999997998,74.0
+Avatar,right_elbow,Elbow,command_sent,4.693143999989843,73.6634
+Avatar,right_elbow,Elbow,command_sent,4.758552999992389,73.0711
+Avatar,right_elbow,Elbow,command_sent,4.791721999994479,72.3001
+Avatar,right_elbow,Elbow,command_sent,4.825939999980619,71.3065
+Avatar,right_elbow,Elbow,command_sent,4.858376999996835,70.5245
+Avatar,right_elbow,Elbow,command_sent,4.8917509999882895,69.6414
+Avatar,right_elbow,Elbow,command_sent,4.925087999989046,68.5873
+Avatar,right_elbow,Elbow,command_sent,4.958964999997988,67.5699
+Avatar,right_elbow,Elbow,command_sent,4.9932540000008885,66.3575
+Avatar,right_elbow,Elbow,command_sent,5.025671999988845,65.0763
+Avatar,right_elbow,Elbow,command_sent,5.059324000001652,63.7443
+Avatar,right_elbow,Elbow,command_sent,5.092686999996658,62.6087
+Avatar,right_elbow,Elbow,command_sent,5.1263249999901745,61.4146
+Avatar,right_elbow,Elbow,command_sent,5.1607289999956265,60.2763
+Avatar,right_elbow,Elbow,command_sent,5.193018999998458,59.3285
+Avatar,right_elbow,Elbow,command_sent,5.227971999993315,58.3955
+Avatar,right_elbow,Elbow,command_sent,5.259846999979345,57.3883
+Avatar,right_elbow,Elbow,command_sent,5.293596000003163,56.4635
+Avatar,right_elbow,Elbow,command_sent,5.327977999986615,55.4111
+Avatar,right_elbow,Elbow,command_sent,5.360055999975884,54.3179
+Avatar,right_elbow,Elbow,command_sent,5.394704999984242,53.6775
+Avatar,right_elbow,Elbow,command_sent,5.427449999988312,52.9439
+Avatar,right_elbow,Elbow,command_sent,5.460508999996819,52.1444
+Avatar,right_elbow,Elbow,command_sent,5.4946599999966566,51.3026
+Avatar,right_elbow,Elbow,command_sent,5.527940999978455,50.5117
+Avatar,right_elbow,Elbow,command_sent,5.561404999985825,49.848
+Avatar,right_elbow,Elbow,command_sent,5.594343000004301,49.2576
+Avatar,right_elbow,Elbow,command_sent,5.628074999985984,48.8618
+Avatar,right_elbow,Elbow,command_sent,5.661637999990489,48.5625
+Avatar,right_elbow,Elbow,command_sent,5.704094999993686,48.1391
+Avatar,right_elbow,Elbow,command_sent,5.729907000000821,47.8504
+Avatar,right_elbow,Elbow,command_sent,5.795416999986628,47.82
+Avatar,right_elbow,Elbow,command_sent,5.829166999988956,47.7605
+Avatar,right_elbow,Elbow,command_sent,5.862400999991223,47.7699
+Avatar,right_elbow,Elbow,command_sent,5.895836999989115,47.8258
+Avatar,right_elbow,Elbow,command_sent,5.929058999987319,47.858
+Avatar,right_elbow,Elbow,command_sent,5.96237100000144,47.8845
+Avatar,right_elbow,Elbow,command_sent,5.996384999976726,47.8587
+Avatar,right_elbow,Elbow,command_sent,6.029190999979619,47.8205
+Avatar,right_elbow,Elbow,command_sent,6.062865999992937,47.7559
+Avatar,right_elbow,Elbow,command_sent,6.096116999979131,47.6973
+Avatar,right_elbow,Elbow,command_sent,6.1292909999901894,47.7471
+Avatar,right_elbow,Elbow,command_sent,6.163048999995226,47.9741
+Avatar,right_elbow,Elbow,command_sent,6.196393999998691,48.3543

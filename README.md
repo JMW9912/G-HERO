@@ -214,6 +214,15 @@ to the SMPL pose input read by `--source smpl_wham` (body joints only, hand join
 shape discarded, resampled to 30 fps by per-joint spherical interpolation); that converter is not part of this
 repository.
 
+## Paper data
+
+`paper_data/` holds the data behind the paper's figures and tables (Fig. 2–5, Table 1, Table 2 and
+supplementary Tables S3–S5), one folder per item, at the per-clip or per-robot level each figure or table is
+computed from. Each folder's README maps the files to panels or columns and records how the values were
+checked against the paper. `paper_data/table2/reproduce_tables.py` recomputes Table 2, Table S3 and the
+upper block of Table S4 from the clip-level metrics (needs pandas in addition to the base dependencies).
+Raw motion data, per-frame joint-angle exports, images and video are not included.
+
 ## Reproducibility
 
 ```bash
