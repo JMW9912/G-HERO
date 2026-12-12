@@ -1,0 +1,305 @@
+clip_id,dataset,rel_path,duration_s,src_fps
+cmu/02_05,cmu,02/02_05.bvh,15.450,120
+cmu/02_07,cmu,02/02_07.bvh,18.760,120
+cmu/02_10,cmu,02/02_10.bvh,22.040,120
+cmu/03_03,cmu,03/03_03.bvh,38.020,120
+cmu/104_27,cmu,104/104_27.bvh,20.280,120
+cmu/104_39,cmu,104/104_39.bvh,26.780,120
+cmu/104_43,cmu,104/104_43.bvh,28.140,120
+cmu/111_26,cmu,111/111_26.bvh,22.670,120
+cmu/111_31,cmu,111/111_31.bvh,18.720,120
+cmu/111_34,cmu,111/111_34.bvh,15.310,120
+cmu/113_05,cmu,113/113_05.bvh,22.170,120
+cmu/113_06,cmu,113/113_06.bvh,16.880,120
+cmu/113_08,cmu,113/113_08.bvh,15.370,120
+cmu/114_09,cmu,114/114_09.bvh,18.970,120
+cmu/114_11,cmu,114/114_11.bvh,29.020,120
+cmu/120_04,cmu,120/120_04.bvh,54.190,120
+cmu/120_21,cmu,120/120_21.bvh,25.940,120
+cmu/124_09,cmu,124/124_09.bvh,20.530,120
+cmu/131_14,cmu,131/131_14.bvh,16.100,120
+cmu/132_14,cmu,132/132_14.bvh,55.260,120
+cmu/132_36,cmu,132/132_36.bvh,32.460,120
+cmu/132_44,cmu,132/132_44.bvh,43.360,120
+cmu/135_09,cmu,135/135_09.bvh,17.920,120
+cmu/135_10,cmu,135/135_10.bvh,16.670,120
+cmu/137_17,cmu,137/137_17.bvh,16.230,120
+cmu/137_39,cmu,137/137_39.bvh,24.450,120
+cmu/13_01,cmu,13/13_01.bvh,19.270,120
+cmu/13_10,cmu,13/13_10.bvh,19.970,120
+cmu/13_16,cmu,13/13_16.bvh,18.960,120
+cmu/13_18,cmu,13/13_18.bvh,25.000,120
+cmu/140_06,cmu,140/140_06.bvh,29.680,120
+cmu/142_01,cmu,142/142_01.bvh,43.670,120
+cmu/142_08,cmu,142/142_08.bvh,25.270,120
+cmu/142_09,cmu,142/142_09.bvh,22.220,120
+cmu/144_13,cmu,144/144_13.bvh,16.220,120
+cmu/144_20,cmu,144/144_20.bvh,18.920,120
+cmu/144_22,cmu,144/144_22.bvh,27.820,120
+cmu/144_33,cmu,144/144_33.bvh,41.780,120
+cmu/14_02,cmu,14/14_02.bvh,45.190,120
+cmu/14_28,cmu,14/14_28.bvh,17.110,120
+cmu/14_30,cmu,14/14_30.bvh,21.440,120
+cmu/15_01,cmu,15/15_01.bvh,46.030,120
+cmu/15_06,cmu,15/15_06.bvh,30.030,120
+cmu/15_07,cmu,15/15_07.bvh,45.820,120
+cmu/17_05,cmu,17/17_05.bvh,52.820,120
+cmu/17_07,cmu,17/17_07.bvh,53.550,120
+cmu/18_08,cmu,18/18_08.bvh,17.380,120
+cmu/18_10,cmu,18/18_10.bvh,15.040,120
+cmu/18_11,cmu,18/18_11.bvh,15.920,120
+cmu/19_08,cmu,19/19_08.bvh,17.380,120
+cmu/19_11,cmu,19/19_11.bvh,15.920,120
+cmu/27_04,cmu,27/27_04.bvh,30.370,120
+cmu/29_05,cmu,29/29_05.bvh,30.980,120
+cmu/30_01,cmu,30/30_01.bvh,26.920,120
+cmu/31_06,cmu,31/31_06.bvh,17.590,120
+cmu/31_07,cmu,31/31_07.bvh,30.770,120
+cmu/32_03,cmu,32/32_03.bvh,26.980,120
+cmu/36_18,cmu,36/36_18.bvh,35.870,120
+cmu/36_29,cmu,36/36_29.bvh,37.240,120
+cmu/40_02,cmu,40/40_02.bvh,41.620,120
+cmu/40_10,cmu,40/40_10.bvh,51.780,120
+cmu/40_11,cmu,40/40_11.bvh,50.170,120
+cmu/41_03,cmu,41/41_03.bvh,49.600,120
+cmu/41_06,cmu,41/41_06.bvh,59.210,120
+cmu/41_11,cmu,41/41_11.bvh,26.260,120
+cmu/49_02,cmu,49/49_02.bvh,17.370,120
+cmu/54_20,cmu,54/54_20.bvh,51.630,120
+cmu/54_21,cmu,54/54_21.bvh,58.230,120
+cmu/54_22,cmu,54/54_22.bvh,21.120,120
+cmu/55_01,cmu,55/55_01.bvh,15.050,120
+cmu/55_22,cmu,55/55_22.bvh,54.510,120
+cmu/62_21,cmu,62/62_21.bvh,28.740,120
+cmu/69_10,cmu,69/69_10.bvh,47.870,120
+cmu/69_11,cmu,69/69_11.bvh,41.330,120
+cmu/69_47,cmu,69/69_47.bvh,44.110,120
+cmu/70_03,cmu,70/70_03.bvh,15.440,120
+cmu/77_31,cmu,77/77_31.bvh,17.550,120
+cmu/79_68,cmu,79/79_68.bvh,9.830,120
+cmu/79_81,cmu,79/79_81.bvh,7.830,120
+cmu/79_84,cmu,79/79_84.bvh,7.300,120
+cmu/80_25,cmu,80/80_25.bvh,9.220,120
+cmu/80_26,cmu,80/80_26.bvh,10.270,120
+cmu/80_33,cmu,80/80_33.bvh,16.140,120
+cmu/80_34,cmu,80/80_34.bvh,17.400,120
+cmu/80_41,cmu,80/80_41.bvh,8.870,120
+cmu/80_42,cmu,80/80_42.bvh,10.300,120
+cmu/82_02,cmu,82/82_02.bvh,15.070,120
+cmu/82_03,cmu,82/82_03.bvh,15.820,120
+cmu/85_03,cmu,85/85_03.bvh,27.040,120
+cmu/85_11,cmu,85/85_11.bvh,15.020,120
+cmu/86_09,cmu,86/86_09.bvh,39.950,120
+cmu/86_14,cmu,86/86_14.bvh,50.460,120
+cmu/86_15,cmu,86/86_15.bvh,59.100,120
+cmu/89_01,cmu,89/89_01.bvh,19.120,120
+lafan/aiming1_subject4,lafan,aiming1_subject4.bvh,239.460,30
+lafan/aiming2_subject3,lafan,aiming2_subject3.bvh,305.730,30
+lafan/dance1_subject3,lafan,dance1_subject3.bvh,131.500,30
+lafan/dance2_subject3,lafan,dance2_subject3.bvh,225.700,30
+lafan/fightAndSports1_subject1,lafan,fightAndSports1_subject1.bvh,245.160,30
+lafan/jumps1_subject5,lafan,jumps1_subject5.bvh,244.460,30
+lafan/multipleActions1_subject1,lafan,multipleActions1_subject1.bvh,152.900,30
+lafan/obstacles1_subject1,lafan,obstacles1_subject1.bvh,179.700,30
+lafan/obstacles2_subject1,lafan,obstacles2_subject1.bvh,244.100,30
+lafan/obstacles3_subject3,lafan,obstacles3_subject3.bvh,131.100,30
+lafan/obstacles5_subject4,lafan,obstacles5_subject4.bvh,246.200,30
+lafan/obstacles6_subject4,lafan,obstacles6_subject4.bvh,251.700,30
+lafan/push1_subject2,lafan,push1_subject2.bvh,102.200,30
+lafan/run1_subject2,lafan,run1_subject2.bvh,237.830,30
+lafan/run2_subject1,lafan,run2_subject1.bvh,244.830,30
+lafan/sprint1_subject2,lafan,sprint1_subject2.bvh,273.130,30
+lafan/walk1_subject1,lafan,walk1_subject1.bvh,261.330,30
+lafan/walk2_subject1,lafan,walk2_subject1.bvh,238.200,30
+lafan/walk3_subject4,lafan,walk3_subject4.bvh,246.630,30
+lafan/walk4_subject1,lafan,walk4_subject1.bvh,163.930,30
+amass/ACCAD/Female1General_c3d/A3_-_Swing,amass,ACCAD/Female1General_c3d/A3 - Swing_poses.npz,14.508,120
+amass/ACCAD/Female1General_c3d/A3_-_Swing_t2,amass,ACCAD/Female1General_c3d/A3 - Swing t2_poses.npz,8.142,120
+amass/ACCAD/Female1General_c3d/A6_-_lift_box,amass,ACCAD/Female1General_c3d/A6 - lift box_poses.npz,8.383,120
+amass/ACCAD/Female1Gestures_c3d/D1_-_Urban_1,amass,ACCAD/Female1Gestures_c3d/D1 - Urban 1_poses.npz,15.358,120
+amass/ACCAD/Female1Gestures_c3d/D2_-_Wait_1,amass,ACCAD/Female1Gestures_c3d/D2 - Wait 1_poses.npz,38.533,120
+amass/ACCAD/Female1Gestures_c3d/D3_-_Conversation_Gestures,amass,ACCAD/Female1Gestures_c3d/D3 - Conversation Gestures_poses.npz,50.717,120
+amass/ACCAD/Female1Walking_c3d/B11_-_walk_turn_left_135_,amass,ACCAD/Female1Walking_c3d/B11 - walk turn left (135)_poses.npz,9.358,120
+amass/ACCAD/Female1Walking_c3d/B13_-_walk_turn_right_45_,amass,ACCAD/Female1Walking_c3d/B13 - walk turn right (45)_poses.npz,8.308,120
+amass/ACCAD/Female1Walking_c3d/B14_-_walk_turn_right_135_,amass,ACCAD/Female1Walking_c3d/B14 - walk turn right (135)_poses.npz,8.967,120
+amass/ACCAD/Female1Walking_c3d/B15_-_walk_turn_around_same_direction_,amass,ACCAD/Female1Walking_c3d/B15 - walk turn around (same direction)_poses.npz,10.608,120
+amass/ACCAD/Female1Walking_c3d/B16_-_walk_turn_change_direction,amass,ACCAD/Female1Walking_c3d/B16 - walk turn change direction_poses.npz,11.025,120
+amass/ACCAD/Female1Walking_c3d/B21_-_put_down_box_to_walk,amass,ACCAD/Female1Walking_c3d/B21 - put down box to walk_poses.npz,9.425,120
+amass/ACCAD/Female1Walking_c3d/B21_s2_-_put_down_box_to_walk,amass,ACCAD/Female1Walking_c3d/B21 s2 - put down box to walk_poses.npz,11.475,120
+amass/ACCAD/Female1Walking_c3d/B22_-_side_step_left,amass,ACCAD/Female1Walking_c3d/B22 - side step left_poses.npz,9.192,120
+amass/ACCAD/Female1Walking_c3d/B23_-_side_step_right,amass,ACCAD/Female1Walking_c3d/B23 - side step right_poses.npz,8.325,120
+amass/ACCAD/Female1Walking_c3d/B5_-_walk_backwards,amass,ACCAD/Female1Walking_c3d/B5 - walk backwards_poses.npz,11.533,120
+amass/ACCAD/Female1Walking_c3d/B6_-_walk_backwards_to_stand,amass,ACCAD/Female1Walking_c3d/B6 - walk backwards to stand_poses.npz,8.175,120
+amass/ACCAD/Female1Walking_c3d/B7_-_walk_backwards_turn_forwards,amass,ACCAD/Female1Walking_c3d/B7 - walk backwards turn forwards_poses.npz,8.658,120
+amass/ACCAD/Male1Walking_c3d/Walk_B10_-_Walk_turn_left_45,amass,ACCAD/Male1Walking_c3d/Walk B10 - Walk turn left 45_poses.npz,8.425,120
+amass/ACCAD/Male1Walking_c3d/Walk_B13_-_Walk_turn_right_45,amass,ACCAD/Male1Walking_c3d/Walk B13 - Walk turn right 45_poses.npz,9.300,120
+amass/ACCAD/Male1Walking_c3d/Walk_B15_-_Walk_turn_around,amass,ACCAD/Male1Walking_c3d/Walk B15 - Walk turn around_poses.npz,11.392,120
+amass/ACCAD/Male1Walking_c3d/Walk_B16_-_Walk_turn_change,amass,ACCAD/Male1Walking_c3d/Walk B16 - Walk turn change_poses.npz,12.117,120
+amass/ACCAD/Male1Walking_c3d/Walk_B17_-_Walk_2_hop_2_walk,amass,ACCAD/Male1Walking_c3d/Walk B17 - Walk 2 hop 2 walk_poses.npz,8.158,120
+amass/ACCAD/Male1Walking_c3d/Walk_B4_-_Stand_to_Walk_Back,amass,ACCAD/Male1Walking_c3d/Walk B4 - Stand to Walk Back_poses.npz,12.958,120
+amass/ACCAD/Male2General_c3d/A3-_Swing_arms,amass,ACCAD/Male2General_c3d/A3- Swing arms_poses.npz,10.658,120
+amass/ACCAD/Male2General_c3d/A6-_Box_lift,amass,ACCAD/Male2General_c3d/A6- Box lift_poses.npz,11.092,120
+amass/ACCAD/Male2MartialArtsExtended_c3d/Extended_1,amass,ACCAD/Male2MartialArtsExtended_c3d/Extended 1_poses.npz,20.067,120
+amass/ACCAD/Male2MartialArtsExtended_c3d/Extended_2,amass,ACCAD/Male2MartialArtsExtended_c3d/Extended 2_poses.npz,17.733,120
+amass/ACCAD/Male2MartialArtsExtended_c3d/Extended_3,amass,ACCAD/Male2MartialArtsExtended_c3d/Extended 3_poses.npz,53.008,120
+amass/ACCAD/Male2MartialArtsStances_c3d/D10_-_victory_2,amass,ACCAD/Male2MartialArtsStances_c3d/D10 - victory 2_poses.npz,10.642,120
+amass/ACCAD/Male2MartialArtsStances_c3d/D9_-_warm_up_to_ready_to_warm_up,amass,ACCAD/Male2MartialArtsStances_c3d/D9 - warm up to ready to warm up_poses.npz,8.675,120
+amass/ACCAD/Male2Walking_c3d/B5_-_Walk_backwards,amass,ACCAD/Male2Walking_c3d/B5 -  Walk backwards_poses.npz,8.125,120
+amass/ACCAD/s001/EricCamper04,amass,ACCAD/s001/EricCamper04_poses.npz,16.142,120
+amass/ACCAD/s011/walkdog,amass,ACCAD/s011/walkdog_poses.npz,16.292,120
+amass/BioMotionLab_NTroje/rub001/0015_throwing_hard1,amass,BioMotionLab_NTroje/rub001/0015_throwing_hard1_poses.npz,11.842,120
+amass/BioMotionLab_NTroje/rub003/0017_catching_and_throwing,amass,BioMotionLab_NTroje/rub003/0017_catching_and_throwing_poses.npz,13.600,120
+amass/BioMotionLab_NTroje/rub004/0015_catching_and_throwing,amass,BioMotionLab_NTroje/rub004/0015_catching_and_throwing_poses.npz,14.967,120
+amass/BioMotionLab_NTroje/rub004/0016_throwing_hard1,amass,BioMotionLab_NTroje/rub004/0016_throwing_hard1_poses.npz,11.842,120
+amass/BioMotionLab_NTroje/rub006/0021_circle_walk,amass,BioMotionLab_NTroje/rub006/0021_circle_walk_poses.npz,18.475,120
+amass/BioMotionLab_NTroje/rub021/0027_circle_walk,amass,BioMotionLab_NTroje/rub021/0027_circle_walk_poses.npz,17.142,120
+amass/BioMotionLab_NTroje/rub025/0021_throwing_hard1,amass,BioMotionLab_NTroje/rub025/0021_throwing_hard1_poses.npz,23.175,120
+amass/BioMotionLab_NTroje/rub025/0027_jumping1,amass,BioMotionLab_NTroje/rub025/0027_jumping1_poses.npz,19.083,120
+amass/BioMotionLab_NTroje/rub027/0027_circle_walk,amass,BioMotionLab_NTroje/rub027/0027_circle_walk_poses.npz,18.833,120
+amass/BioMotionLab_NTroje/rub033/0001_treadmill_fast,amass,BioMotionLab_NTroje/rub033/0001_treadmill_fast_poses.npz,19.558,120
+amass/BioMotionLab_NTroje/rub037/0025_kicking1,amass,BioMotionLab_NTroje/rub037/0025_kicking1_poses.npz,16.542,120
+amass/BioMotionLab_NTroje/rub042/0021_catching_and_throwing,amass,BioMotionLab_NTroje/rub042/0021_catching_and_throwing_poses.npz,24.075,120
+amass/BioMotionLab_NTroje/rub047/0002_treadmill_slow,amass,BioMotionLab_NTroje/rub047/0002_treadmill_slow_poses.npz,20.083,120
+amass/BioMotionLab_NTroje/rub061/0021_catching_and_throwing,amass,BioMotionLab_NTroje/rub061/0021_catching_and_throwing_poses.npz,22.258,120
+amass/BioMotionLab_NTroje/rub063/0002_treadmill_slow,amass,BioMotionLab_NTroje/rub063/0002_treadmill_slow_poses.npz,22.608,120
+amass/BioMotionLab_NTroje/rub070/0002_treadmill_slow,amass,BioMotionLab_NTroje/rub070/0002_treadmill_slow_poses.npz,21.333,120
+amass/BioMotionLab_NTroje/rub077/0027_circle_walk,amass,BioMotionLab_NTroje/rub077/0027_circle_walk_poses.npz,21.108,120
+amass/BioMotionLab_NTroje/rub077/0030_balett,amass,BioMotionLab_NTroje/rub077/0030_balett_poses.npz,27.408,120
+amass/BioMotionLab_NTroje/rub079/0000_treadmill_norm,amass,BioMotionLab_NTroje/rub079/0000_treadmill_norm_poses.npz,21.217,120
+amass/BioMotionLab_NTroje/rub081/0000_treadmill_norm,amass,BioMotionLab_NTroje/rub081/0000_treadmill_norm_poses.npz,22.392,120
+amass/BioMotionLab_NTroje/rub083/0003_treadmill_jog,amass,BioMotionLab_NTroje/rub083/0003_treadmill_jog_poses.npz,23.433,120
+amass/BioMotionLab_NTroje/rub090/0003_treadmill_jog,amass,BioMotionLab_NTroje/rub090/0003_treadmill_jog_poses.npz,23.617,120
+amass/BioMotionLab_NTroje/rub093/0021_catching_and_throwing,amass,BioMotionLab_NTroje/rub093/0021_catching_and_throwing_poses.npz,22.383,120
+amass/BioMotionLab_NTroje/rub094/0003_treadmill_jog,amass,BioMotionLab_NTroje/rub094/0003_treadmill_jog_poses.npz,25.758,120
+amass/BioMotionLab_NTroje/rub096/0000_treadmill_norm,amass,BioMotionLab_NTroje/rub096/0000_treadmill_norm_poses.npz,27.067,120
+amass/BioMotionLab_NTroje/rub098/0003_treadmill_jog,amass,BioMotionLab_NTroje/rub098/0003_treadmill_jog_poses.npz,23.533,120
+amass/BioMotionLab_NTroje/rub103/0001_treadmill_fast,amass,BioMotionLab_NTroje/rub103/0001_treadmill_fast_poses.npz,21.275,120
+amass/BioMotionLab_NTroje/rub106/0000_treadmill_norm,amass,BioMotionLab_NTroje/rub106/0000_treadmill_norm_poses.npz,24.783,120
+amass/BioMotionLab_NTroje/rub110/0002_treadmill_slow,amass,BioMotionLab_NTroje/rub110/0002_treadmill_slow_poses.npz,24.625,120
+amass/BioMotionLab_NTroje/rub114/0001_treadmill_fast,amass,BioMotionLab_NTroje/rub114/0001_treadmill_fast_poses.npz,23.883,120
+amass/BioMotionLab_NTroje/rub115/0001_treadmill_fast,amass,BioMotionLab_NTroje/rub115/0001_treadmill_fast_poses.npz,24.283,120
+amass/HumanEva/S1/Box_1,amass,HumanEva/S1/Box_1_poses.npz,22.867,120
+amass/HumanEva/S1/Box_3,amass,HumanEva/S1/Box_3_poses.npz,13.783,120
+amass/HumanEva/S1/Gestures_1,amass,HumanEva/S1/Gestures_1_poses.npz,24.800,120
+amass/HumanEva/S1/Gestures_3,amass,HumanEva/S1/Gestures_3_poses.npz,17.733,120
+amass/HumanEva/S1/Jog_1,amass,HumanEva/S1/Jog_1_poses.npz,22.775,120
+amass/HumanEva/S1/Jog_3,amass,HumanEva/S1/Jog_3_poses.npz,26.467,120
+amass/HumanEva/S1/ThrowCatch_1,amass,HumanEva/S1/ThrowCatch_1_poses.npz,26.308,120
+amass/HumanEva/S1/Walking_3,amass,HumanEva/S1/Walking_3_poses.npz,26.992,120
+amass/HumanEva/S2/Box_3,amass,HumanEva/S2/Box_3_poses.npz,25.908,120
+amass/HumanEva/S2/Gestures_1,amass,HumanEva/S2/Gestures_1_poses.npz,15.142,120
+amass/HumanEva/S2/Gestures_3,amass,HumanEva/S2/Gestures_3_poses.npz,29.600,120
+amass/HumanEva/S2/Jog_1,amass,HumanEva/S2/Jog_1_poses.npz,14.333,120
+amass/HumanEva/S2/Jog_3,amass,HumanEva/S2/Jog_3_poses.npz,13.117,120
+amass/HumanEva/S2/Walking_1,amass,HumanEva/S2/Walking_1_poses.npz,15.808,120
+amass/HumanEva/S2/Walking_3,amass,HumanEva/S2/Walking_3_poses.npz,12.700,120
+amass/HumanEva/S3/Box_1,amass,HumanEva/S3/Box_1_poses.npz,22.692,120
+amass/HumanEva/S3/Box_3,amass,HumanEva/S3/Box_3_poses.npz,13.117,120
+amass/HumanEva/S3/Gestures_1,amass,HumanEva/S3/Gestures_1_poses.npz,27.942,120
+amass/HumanEva/S3/Gestures_3,amass,HumanEva/S3/Gestures_3_poses.npz,14.917,120
+amass/HumanEva/S3/Jog_1,amass,HumanEva/S3/Jog_1_poses.npz,22.458,120
+amass/HumanEva/S3/Jog_3,amass,HumanEva/S3/Jog_3_poses.npz,16.450,120
+amass/HumanEva/S3/ThrowCatch_1,amass,HumanEva/S3/ThrowCatch_1_poses.npz,24.325,120
+amass/HumanEva/S3/ThrowCatch_3,amass,HumanEva/S3/ThrowCatch_3_poses.npz,17.292,120
+amass/HumanEva/S3/Walking_3,amass,HumanEva/S3/Walking_3_poses.npz,19.658,120
+amass/KIT/1226/Trial_79,amass,KIT/1226/Trial_79_poses.npz,19.250,100
+amass/KIT/1226/Trial_82,amass,KIT/1226/Trial_82_poses.npz,19.960,100
+amass/KIT/1229/hand_through_hair_left_arm_03,amass,KIT/1229/hand_through_hair_left_arm_03_poses.npz,3.740,100
+amass/KIT/1229/hand_through_hair_right_arm_04,amass,KIT/1229/hand_through_hair_right_arm_04_poses.npz,4.010,100
+amass/KIT/1229/hand_to_mouth_left_arm_04,amass,KIT/1229/hand_to_mouth_left_arm_04_poses.npz,3.520,100
+amass/KIT/1229/hand_to_mouth_right_arm_04,amass,KIT/1229/hand_to_mouth_right_arm_04_poses.npz,3.820,100
+amass/KIT/1297/wipe05,amass,KIT/1297/wipe05_poses.npz,15.530,100
+amass/KIT/1297/wipe12,amass,KIT/1297/wipe12_poses.npz,16.310,100
+amass/KIT/1346/Experiment3a_subject1346_back_03,amass,KIT/1346/Experiment3a_subject1346_back_03_poses.npz,49.850,100
+amass/KIT/1347/Experiment3a_subject1347_back_03,amass,KIT/1347/Experiment3a_subject1347_back_03_poses.npz,52.090,100
+amass/KIT/291/point_at_left03,amass,KIT/291/point_at_left03_poses.npz,9.260,100
+amass/KIT/291/shake_hand04,amass,KIT/291/shake_hand04_poses.npz,4.750,100
+amass/KIT/3/912_3_09,amass,KIT/3/912_3_09_poses.npz,16.010,100
+amass/KIT/3/912_3_11,amass,KIT/3/912_3_11_poses.npz,17.980,100
+amass/KIT/3/Experiment3a_legs_01,amass,KIT/3/Experiment3a_legs_01_poses.npz,52.320,100
+amass/KIT/3/Transfuse03,amass,KIT/3/Transfuse03_poses.npz,27.390,100
+amass/KIT/3/push_from_the_front05,amass,KIT/3/push_from_the_front05_poses.npz,18.510,100
+amass/KIT/425/pour_and_mixing_normal_speed_02,amass,KIT/425/pour_and_mixing_normal_speed_02_poses.npz,17.920,100
+amass/KIT/441/conversation04,amass,KIT/441/conversation04_poses.npz,38.780,100
+amass/KIT/441/drinking02,amass,KIT/441/drinking02_poses.npz,23.070,100
+amass/KIT/441/drinking03,amass,KIT/441/drinking03_poses.npz,18.300,100
+amass/KIT/442/Kopfschulterkniefuss02,amass,KIT/442/Kopfschulterkniefuss02_poses.npz,8.820,100
+amass/KIT/442/Kopfschulterkniefuss03,amass,KIT/442/Kopfschulterkniefuss03_poses.npz,8.490,100
+amass/KIT/442/PizzaDelivery04,amass,KIT/442/PizzaDelivery04_poses.npz,22.610,100
+amass/KIT/442/PizzaDelivery05,amass,KIT/442/PizzaDelivery05_poses.npz,30.010,100
+amass/KIT/442/Salutieren01,amass,KIT/442/Salutieren01_poses.npz,4.440,100
+amass/KIT/442/Salutieren02,amass,KIT/442/Salutieren02_poses.npz,4.130,100
+amass/KIT/442/conversation02,amass,KIT/442/conversation02_poses.npz,44.270,100
+amass/KIT/442/drinking02,amass,KIT/442/drinking02_poses.npz,23.070,100
+amass/KIT/572/dance_chacha14,amass,KIT/572/dance_chacha14_poses.npz,17.900,100
+amass/KIT/572/violin_right13,amass,KIT/572/violin_right13_poses.npz,12.510,100
+amass/KIT/572/violin_right14,amass,KIT/572/violin_right14_poses.npz,12.310,100
+amass/KIT/572/wave_both12,amass,KIT/572/wave_both12_poses.npz,11.400,100
+amass/KIT/572/wave_both13,amass,KIT/572/wave_both13_poses.npz,11.250,100
+amass/KIT/572/wave_left14,amass,KIT/572/wave_left14_poses.npz,9.230,100
+amass/KIT/572/wave_right12,amass,KIT/572/wave_right12_poses.npz,10.680,100
+amass/KIT/674/shower_left_arm01,amass,KIT/674/shower_left_arm01_poses.npz,16.850,100
+amass/KIT/674/shower_left_arm13,amass,KIT/674/shower_left_arm13_poses.npz,13.400,100
+amass/KIT/675/Trial_02,amass,KIT/675/Trial_02_poses.npz,34.190,100
+amass/KIT/675/double_pour_and_mixing05,amass,KIT/675/double_pour_and_mixing05_poses.npz,26.200,100
+amass/KIT/675/dry_left_arm_04,amass,KIT/675/dry_left_arm_04_poses.npz,23.530,100
+amass/KIT/675/dry_left_arm_05,amass,KIT/675/dry_left_arm_05_poses.npz,32.180,100
+amass/KIT/675/dry_left_arm_15,amass,KIT/675/dry_left_arm_15_poses.npz,25.390,100
+amass/KIT/675/dry_right_arm_011,amass,KIT/675/dry_right_arm_011_poses.npz,26.220,100
+amass/KIT/675/dry_right_arm_015,amass,KIT/675/dry_right_arm_015_poses.npz,23.310,100
+amass/KIT/675/walk_slow_with_handrail_table_beam_left07,amass,KIT/675/walk_slow_with_handrail_table_beam_left07_poses.npz,16.480,100
+amass/KIT/675/walk_slow_with_handrail_table_beam_left08,amass,KIT/675/walk_slow_with_handrail_table_beam_left08_poses.npz,16.570,100
+amass/KIT/675/walk_slow_with_handrail_table_beam_left09,amass,KIT/675/walk_slow_with_handrail_table_beam_left09_poses.npz,17.060,100
+amass/KIT/675/walk_slow_with_handrail_table_beam_right05,amass,KIT/675/walk_slow_with_handrail_table_beam_right05_poses.npz,18.600,100
+amass/KIT/675/walk_slow_with_handrail_table_beam_right08,amass,KIT/675/walk_slow_with_handrail_table_beam_right08_poses.npz,18.160,100
+amass/KIT/912/912_3_09,amass,KIT/912/912_3_09_poses.npz,16.010,100
+amass/Transitions_mocap/mazen_c3d/GUS_kick,amass,Transitions_mocap/mazen_c3d/GUS_kick_poses.npz,10.008,120
+amass/Transitions_mocap/mazen_c3d/JOOF_push,amass,Transitions_mocap/mazen_c3d/JOOF_push_poses.npz,8.892,120
+amass/Transitions_mocap/mazen_c3d/JOOF_runbackwards,amass,Transitions_mocap/mazen_c3d/JOOF_runbackwards_poses.npz,9.192,120
+amass/Transitions_mocap/mazen_c3d/JOOF_walkbackwards,amass,Transitions_mocap/mazen_c3d/JOOF_walkbackwards_poses.npz,9.292,120
+amass/Transitions_mocap/mazen_c3d/LOB_turntwist180,amass,Transitions_mocap/mazen_c3d/LOB_turntwist180_poses.npz,9.025,120
+amass/Transitions_mocap/mazen_c3d/airkick_longjump,amass,Transitions_mocap/mazen_c3d/airkick_longjump_poses.npz,10.175,120
+amass/Transitions_mocap/mazen_c3d/airkick_walkbackwards,amass,Transitions_mocap/mazen_c3d/airkick_walkbackwards_poses.npz,10.392,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_jumpinplace,amass,Transitions_mocap/mazen_c3d/crouchwalk_jumpinplace_poses.npz,8.442,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_kick,amass,Transitions_mocap/mazen_c3d/crouchwalk_kick_poses.npz,8.917,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_longjump,amass,Transitions_mocap/mazen_c3d/crouchwalk_longjump_poses.npz,9.008,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_push,amass,Transitions_mocap/mazen_c3d/crouchwalk_push_poses.npz,8.650,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_runbackwards,amass,Transitions_mocap/mazen_c3d/crouchwalk_runbackwards_poses.npz,11.583,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_running,amass,Transitions_mocap/mazen_c3d/crouchwalk_running_poses.npz,11.167,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_stand2,amass,Transitions_mocap/mazen_c3d/crouchwalk_stand2_poses.npz,8.725,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_turntwist180,amass,Transitions_mocap/mazen_c3d/crouchwalk_turntwist180_poses.npz,9.808,120
+amass/Transitions_mocap/mazen_c3d/crouchwalk_walk,amass,Transitions_mocap/mazen_c3d/crouchwalk_walk_poses.npz,10.108,120
+amass/Transitions_mocap/mazen_c3d/dance_kick,amass,Transitions_mocap/mazen_c3d/dance_kick_poses.npz,9.642,120
+amass/Transitions_mocap/mazen_c3d/dance_longjump,amass,Transitions_mocap/mazen_c3d/dance_longjump_poses.npz,8.517,120
+amass/Transitions_mocap/mazen_c3d/dance_runbackwards,amass,Transitions_mocap/mazen_c3d/dance_runbackwards_poses.npz,9.892,120
+amass/Transitions_mocap/mazen_c3d/dance_running,amass,Transitions_mocap/mazen_c3d/dance_running_poses.npz,8.875,120
+amass/Transitions_mocap/mazen_c3d/dance_walk,amass,Transitions_mocap/mazen_c3d/dance_walk_poses.npz,10.825,120
+amass/Transitions_mocap/mazen_c3d/devishdance_jumpinplace,amass,Transitions_mocap/mazen_c3d/devishdance_jumpinplace_poses.npz,9.025,120
+amass/Transitions_mocap/mazen_c3d/devishdance_kick,amass,Transitions_mocap/mazen_c3d/devishdance_kick_poses.npz,8.233,120
+amass/Transitions_mocap/mazen_c3d/devishdance_longjump,amass,Transitions_mocap/mazen_c3d/devishdance_longjump_poses.npz,10.225,120
+amass/Transitions_mocap/mazen_c3d/devishdance_stand,amass,Transitions_mocap/mazen_c3d/devishdance_stand_poses.npz,9.050,120
+amass/Transitions_mocap/mazen_c3d/devishdance_walkbackwards,amass,Transitions_mocap/mazen_c3d/devishdance_walkbackwards_poses.npz,10.650,120
+amass/Transitions_mocap/mazen_c3d/jumpingjacks_longjump,amass,Transitions_mocap/mazen_c3d/jumpingjacks_longjump_poses.npz,8.817,120
+amass/Transitions_mocap/mazen_c3d/jumpingjacks_walk,amass,Transitions_mocap/mazen_c3d/jumpingjacks_walk_poses.npz,9.625,120
+amass/Transitions_mocap/mazen_c3d/jumpingtwist_walk,amass,Transitions_mocap/mazen_c3d/jumpingtwist_walk_poses.npz,9.642,120
+amass/Transitions_mocap/mazen_c3d/jumpinplace_walkbackwards,amass,Transitions_mocap/mazen_c3d/jumpinplace_walkbackwards_poses.npz,9.908,120
+amass/Transitions_mocap/mazen_c3d/kick_jumpinplace,amass,Transitions_mocap/mazen_c3d/kick_jumpinplace_poses.npz,8.158,120
+amass/Transitions_mocap/mazen_c3d/kick_push,amass,Transitions_mocap/mazen_c3d/kick_push_poses.npz,8.508,120
+amass/Transitions_mocap/mazen_c3d/kick_walk,amass,Transitions_mocap/mazen_c3d/kick_walk_poses.npz,9.683,120
+amass/Transitions_mocap/mazen_c3d/punchboxing_running,amass,Transitions_mocap/mazen_c3d/punchboxing_running_poses.npz,9.117,120
+amass/Transitions_mocap/mazen_c3d/punchboxing_walk,amass,Transitions_mocap/mazen_c3d/punchboxing_walk_poses.npz,8.125,120
+amass/Transitions_mocap/mazen_c3d/punchkarate_kick,amass,Transitions_mocap/mazen_c3d/punchkarate_kick_poses.npz,8.550,120
+amass/Transitions_mocap/mazen_c3d/punchkarate_longjump,amass,Transitions_mocap/mazen_c3d/punchkarate_longjump_poses.npz,8.500,120
+amass/Transitions_mocap/mazen_c3d/punchkarate_push,amass,Transitions_mocap/mazen_c3d/punchkarate_push_poses.npz,8.567,120
+amass/Transitions_mocap/mazen_c3d/punchkarate_walk,amass,Transitions_mocap/mazen_c3d/punchkarate_walk_poses.npz,8.942,120
+amass/Transitions_mocap/mazen_c3d/punchkarate_walkbackwards,amass,Transitions_mocap/mazen_c3d/punchkarate_walkbackwards_poses.npz,8.875,120
+amass/Transitions_mocap/mazen_c3d/run_jumpinplace,amass,Transitions_mocap/mazen_c3d/run_jumpinplace_poses.npz,12.458,120
+amass/Transitions_mocap/mazen_c3d/run_longjump,amass,Transitions_mocap/mazen_c3d/run_longjump_poses.npz,13.225,120
+amass/Transitions_mocap/mazen_c3d/run_stand,amass,Transitions_mocap/mazen_c3d/run_stand_poses.npz,9.800,120
+amass/Transitions_mocap/mazen_c3d/run_walk,amass,Transitions_mocap/mazen_c3d/run_walk_poses.npz,10.575,120
+amass/Transitions_mocap/mazen_c3d/turntwist_walk,amass,Transitions_mocap/mazen_c3d/turntwist_walk_poses.npz,9.117,120
+amass/Transitions_mocap/mazen_c3d/twistdance_kick,amass,Transitions_mocap/mazen_c3d/twistdance_kick_poses.npz,8.633,120
+amass/Transitions_mocap/mazen_c3d/twistdance_walk,amass,Transitions_mocap/mazen_c3d/twistdance_walk_poses.npz,8.208,120
+amass/Transitions_mocap/mazen_c3d/walkbackwards_jumpinplace,amass,Transitions_mocap/mazen_c3d/walkbackwards_jumpinplace_poses.npz,8.008,120
+amass/Transitions_mocap/mazen_c3d/walkbackwards_turntwist180,amass,Transitions_mocap/mazen_c3d/walkbackwards_turntwist180_poses.npz,8.875,120
+amass/Transitions_mocap/mazen_c3d/walksideways_walk,amass,Transitions_mocap/mazen_c3d/walksideways_walk_poses.npz,8.550,120

@@ -19,9 +19,9 @@ Paper: manuscript under review.
 | Alex | `Alex_1006` |
 | Avatar | `Avatar_cover_1006` |
 | Berkeley | `Berkeley_1006` |
+| G1 | `G1_1112` |
 | GR3 | `Gr3_1006` |
 | H1 | `H1_1006` |
-| H2 | `H2_1006` |
 | Hi | `Hi_1006` |
 | iCub | `iCub_1006` |
 | K1 | `K1_1006` |
@@ -60,7 +60,7 @@ python scripts/retarget_clip.py --config poppy_1006 --source bvh --input example
 All 20 robots:
 
 ```bash
-for r in Adam_1006 Agibot_1006 Alex_1006 Avatar_cover_1006 Berkeley_1006 Gr3_1006 H1_1006 H2_1006 Hi_1006 \
+for r in Adam_1006 Agibot_1006 Alex_1006 Avatar_cover_1006 Berkeley_1006 G1_1112 Gr3_1006 H1_1006 Hi_1006 \
          iCub_1006 K1_1006 Kuavo_1006 Openloong_1006 poppy_1006 R1_1006 R1_pro_1006 R2_1006 T1_1006 \
          Tienkung_1006 Tocabi_1006; do
   python scripts/retarget_clip.py --config $r --source bvh --input examples/cmu_124_09.bvh --out out/
@@ -74,15 +74,19 @@ Online mode feeds the clip one frame at a time, as a live stream would, and repo
 python scripts/retarget_online.py --config poppy_1006 --source bvh --input examples/cmu_124_09.bvh --out out/ [--realtime]
 ```
 
-The batch path smooths the input with a zero-phase Butterworth filter (turn it off with `--no-smooth`).
-The online path never applies that filter.
+The batch path smooths the input with a zero-phase Butterworth filter (turn it off with `--no-smooth`):
+4 Hz on the keypoints and, by default, 4 Hz on the input rotations (hands, forearms, head, waist; each
+filtered rotation matrix is re-orthonormalized). The rotation filter is set by `ee_ori_filter_hz` in
+`config/human.yaml` (default `4.0`, as in the paper) or `--ee-ori-filter-hz HZ` (`0` turns it off).
+The online path never applies these filters.
 
 ## Conditions
 
-- Default, `config/control.yaml`: the free condition used for the paper's accuracy evaluation. Velocity
-  limits are off and every joint is limited to ±180°.
-- `--control config/control_hw.yaml`: the hardware condition. Joint limits come from the robot config
-  (taken from the URDF) and velocity limits are on.
+- Default, `config/control.yaml`: the main condition of the paper. Joint limits come from the robot config
+  (taken from the URDF); velocity limits are off, except a 120°/s cap on the clavicle joint in Step 1, which
+  only robots with a clavicle joint (Avatar, TOCABI) use.
+- `--control config/control_free.yaml`: the relaxed condition of the paper's supplementary table S3. Every
+  joint is limited to ±180° and all velocity limits are off.
 
 `--limits hw|pm180` overrides only the joint-limit mode of the chosen control file.
 
@@ -163,9 +167,9 @@ The joint-angle files have the columns `theta1 … thetaN, frame`; `thetaK` is t
 | Alex | Boardwalk Robotics (co-developed with IHMC) | copy used: Gepetto example-robot-data https://github.com/Gepetto/example-robot-data (`robots/alex_description/urdf/alex_nub_hands.urdf`); original named in its README: https://github.com/boardwalkrobotics/alex-robot-models (not publicly reachable at the time of writing) |
 | Avatar | Authors' laboratory | Authors' laboratory robot; URDF not public (config included) |
 | Berkeley | UC Berkeley Hybrid Robotics | official: https://github.com/HybridRobotics/Berkeley-Humanoid-Lite-Assets ; copy used: GMR https://github.com/YanjieZe/GMR (`assets/berkeley_humanoid_lite/`) |
+| G1 | Unitree Robotics | https://github.com/unitreerobotics/unitree_ros (`robots/g1_description/g1_29dof_rev_1_0.urdf`) |
 | GR3 | Fourier | https://github.com/FFTAI/Wiki-GRx-Models (`GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1_dummy_hand.urdf`) |
 | H1 | Unitree Robotics | https://github.com/unitreerobotics/unitree_ros (`robots/h1_2_description/h1_2.urdf`, revision `18f4921`) |
-| H2 | Unitree Robotics | https://github.com/unitreerobotics/unitree_ros (`robots/h2_description/H2.urdf`, revision `fceefdf`) |
 | Hi | HighTorque Robotics | official: https://github.com/HighTorque-Robotics/HT_Robot_URDF (`hi_25dof/urdf/`); copy used: GMR https://github.com/YanjieZe/GMR (`assets/hightorque_hi/hi_25dof.urdf`) |
 | iCub | Istituto Italiano di Tecnologia (IIT), robotology | https://github.com/robotology/icub-models (`iCub/robots/iCubDarmstadt01/model.urdf`, revision `5fe7e0e`) |
 | K1 | Booster Robotics | official (similar model): https://github.com/BoosterRobotics/booster_assets (`robots/K1/K1_22dof.urdf`); copy used: GMR https://github.com/YanjieZe/GMR (`assets/booster_k1/K1_serial.urdf`) |
@@ -191,8 +195,8 @@ makers.
 
 ## Evaluation clips
 
-`clips/evaluation_clips_321.csv` lists the 321 clips used for the quantitative results in the paper
-(CMU 105, LAFAN1 22, AMASS 194; 3.1 h in total). Columns:
+`clips/evaluation_clips.csv` lists the 304 clips used for the quantitative results in the paper
+(CMU 94, LAFAN1 20, AMASS 190; 2.8 h in total). Columns:
 
 | Column | Meaning |
 |---|---|
@@ -203,7 +207,7 @@ makers.
 | `src_fps` | Frame rate of the original file |
 
 The clip files themselves are not distributed; obtain them from the dataset sites above. For the paper, every clip
-was retargeted at 30 fps under the default (free) condition. CMU and LAFAN1 BVH files were read directly with
+was retargeted at 30 fps under the default condition (`config/control.yaml`, input rotation filter on). CMU and LAFAN1 BVH files were read directly with
 `--source bvh` / `--source lafan`, keeping every k-th frame (k = `src_fps` / 30). AMASS clips were first converted
 to the SMPL pose input read by `--source smpl_wham` (body joints only, hand joints set to zero, translation and
 shape discarded, resampled to 30 fps by per-joint spherical interpolation); that converter is not part of this
