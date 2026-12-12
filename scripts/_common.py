@@ -20,7 +20,7 @@ def add_common_args(p):
     p.add_argument("--config", default=None,
                    help="robot config: name (poppy_1006) | file name | path. Searched under config/robots/. "
                         "If the path is an existing file (relative to cwd), it is used directly")
-    p.add_argument("--control", default=None, help="control yaml path (default config/control.yaml = free condition: no velocity limits, all joints limited to ±180°; config/control_hw.yaml = hardware joint and velocity limits)")
+    p.add_argument("--control", default=None, help="control yaml path (default config/control.yaml = paper main condition: joint limits from the robot config, no velocity limits except the collar cap; config/control_free.yaml = free condition: no velocity limits, all joints limited to ±180°)")
     p.add_argument("--human", default=None, help="human.yaml path (default config/human.yaml)")
     p.add_argument("--limits", default=None, choices=("hw", "pm180"),
                    help="joint limit mode override (default: joint_limit_mode in the control file)")
@@ -39,6 +39,9 @@ def add_common_args(p):
     p.add_argument("--smpl-model", default=None, help="SMPL_NEUTRAL.pkl path (default: data/body_models/smpl/SMPL_NEUTRAL.pkl or $G_HERO_SMPL_MODEL)")
     p.add_argument("--bvh-keep-first", action="store_true",
                    help="keep BVH file frame 0 as motion (ignore human.yaml bvh_drop_first_frame)")
+    p.add_argument("--ee-ori-filter-hz", type=float, default=None,
+                   help="cutoff (Hz) of the input-rotation filter on the EE rotations, batch path only "
+                        "(default: human.yaml ee_ori_filter_hz = 4.0; 0 = off)")
     return p
 
 
@@ -60,6 +63,11 @@ def setup(args):
     cfg_path = resolve_robot_path(args.config)
     main_c, human_c, robot_c = load_config(cfg_path, control=getattr(args, "control", None), human=getattr(args, "human", None),
                                            limit_mode=getattr(args, "limits", None))
+    hz = getattr(args, "ee_ori_filter_hz", None)
+    if hz is not None:                              # CLI override of human.yaml ee_ori_filter_hz (0 = off)
+        if hz < 0:
+            raise ValueError(f"--ee-ori-filter-hz must be ≥ 0 (0 = off), got {hz}")
+        human_c.ee_ori_filter_hz = float(hz) if hz > 0 else None
     if not args.title and getattr(args, "input", None):
         inp = Path(args.input)                      # no --title but --input given: use input file name (without extension)
         args.title = inp.parent.name if (inp.stem == "wham_output" and inp.parent.name) else inp.stem   # WHAM: clip folder name
@@ -83,7 +91,7 @@ def _rel(path) -> str:
 
 def _safety_label(robot_c) -> str:
     """Merged robot_c values → "free" (speed limit OFF + pm180) | "off" (speed limit OFF) | "on". The control file name is not used
-    (config/control.yaml (free) + `--limits hw` gives "off")."""
+    (config/control_free.yaml + `--limits hw` gives "off")."""
     speed_off = float(getattr(robot_c, "motor_speed", 0.0)) >= 1e8
     if speed_off and getattr(robot_c, "joint_limit_mode", "hw") == "pm180":
         return "free"

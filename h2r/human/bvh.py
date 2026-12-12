@@ -441,7 +441,8 @@ def load_clip(bvh_path, human_c, *, smooth=True, upsample=False, preprocess="Non
     fps = 1.0 / float(frame_time)
     rest, pts = joint_pos[0], joint_pos[1:]
     if smooth:
-        pts, ee, fps = smooth_clip_arrays(pts, ee, fps, upsample=upsample)
+        pts, ee, fps = smooth_clip_arrays(pts, ee, fps, upsample=upsample,
+                                          ee_ori_filter_hz=getattr(human_c, "ee_ori_filter_hz", None))
     return HumanClip(points=np.asarray(pts, float), ee_ori={k: np.asarray(v, float) for k, v in ee.items()},
                      rest_points=np.asarray(rest, float), joint_index=dict(human_c.bvh_joint_index),
                      fps=float(fps), source="bvh")

@@ -142,7 +142,8 @@ def load_clip(bvh_path, human_c=None, *, smooth=True, upsample=False) -> HumanCl
     ee = {k: C @ rot[:, bi] @ rest_rot[bi].T for k, bi in ee_bones.items()}   # rest → current rotation (pelvis frame)
     fps = 1.0 / float(frame_time)
     if smooth:
-        pts, ee, fps = smooth_clip_arrays(pts, ee, fps, upsample=upsample)
+        filt = getattr(human_c, 'ee_ori_filter_hz', None) if human_c is not None else None
+        pts, ee, fps = smooth_clip_arrays(pts, ee, fps, upsample=upsample, ee_ori_filter_hz=filt)
     return HumanClip(points=np.asarray(pts, float), ee_ori={k: np.asarray(v, float) for k, v in ee.items()},
                      rest_points=np.asarray(rest_pos * CM_TO_M, float), joint_index=joint_index,
                      fps=float(fps), source="lafan")

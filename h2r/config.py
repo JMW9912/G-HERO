@@ -122,6 +122,15 @@ def _name_list(v, key: str) -> list:
     raise ValueError(f"human.yaml {key}: must be a list of names, got {type(v).__name__}")
 
 
+def _filter_hz(v, key: str):
+    """Filter cutoff in Hz: None or 0 -> None (off), a positive number -> float, otherwise ValueError."""
+    if v is None:
+        return None
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or v < 0:
+        raise ValueError(f"human.yaml {key}: must be a number ≥ 0 (0 or null = off), got {v!r}")
+    return float(v) if v > 0 else None
+
+
 def _human_namespace(h: dict) -> SimpleNamespace:
     smpl, bvh, lafan = (h.get("smpl") or {}), (h.get("bvh") or {}), (h.get("lafan") or {})
     return SimpleNamespace(
@@ -133,7 +142,8 @@ def _human_namespace(h: dict) -> SimpleNamespace:
         # pelvis-frame normalization (zero root rotation), list of joints whose rotation is zeroed (default empty), EE rotation joint table (h2r.human.bvh.prepare_frames, load_clip)
         bvh_root_rot_zero=bool(h.get("bvh_root_rot_zero", False)),
         bvh_zero_rot_joints=_name_list(h.get("bvh_zero_rot_joints"), "bvh_zero_rot_joints"),
-        bvh_ee_joint=(dict(bvh["ee_joint"]) if bvh.get("ee_joint") else None))
+        bvh_ee_joint=(dict(bvh["ee_joint"]) if bvh.get("ee_joint") else None),
+        ee_ori_filter_hz=_filter_hz(h.get("ee_ori_filter_hz"), "ee_ori_filter_hz"))
 
 
 def load_config(robot, control=None, human=None, *, limit_mode: str | None = None

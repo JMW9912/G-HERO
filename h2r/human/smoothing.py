@@ -97,8 +97,28 @@ def smooth_motion_butterworth(data, fps, cutoff_hz=6.0, order=4):
     return smoothed_2d.reshape(orig_shape)
 
 
-def smooth_clip_arrays(points, ee_ori, fps, *, cutoff_hz=4.0, order=4, upsample=False, output_fps=120):
-    """Smooth (and optionally upsample) clip points and EE rotations; the rest frame is not included. ee_ori is returned as a new dict."""
+def _orth(R):
+    """Nearest rotation matrices (SVD, with the determinant sign fixed to +1). R: (N, 3, 3)."""
+    U, _, Vt = np.linalg.svd(R)
+    D = np.eye(3)[None].repeat(len(R), 0); D[:, 2, 2] = np.sign(np.linalg.det(U @ Vt))
+    return U @ D @ Vt
+
+
+def filter_ee_ori(ee_ori, fps, cutoff_hz):
+    """Input-rotation filter: the 9 elements of every EE rotation array (hands, forearms, head, spine) get the same
+    zero-phase Butterworth low-pass as the points (order 4, cutoff `cutoff_hz`), then each frame is projected back
+    to a rotation matrix (_orth). Returns a new dict."""
+    return {k: _orth(smooth_motion_butterworth(np.asarray(v, float), fps, cutoff_hz=cutoff_hz, order=4))
+            for k, v in ee_ori.items()}
+
+
+def smooth_clip_arrays(points, ee_ori, fps, *, cutoff_hz=4.0, order=4, upsample=False, output_fps=120,
+                       ee_ori_filter_hz=None):
+    """Smooth (and optionally upsample) clip points and EE rotations; the rest frame is not included. ee_ori is returned as a new dict.
+    ee_ori_filter_hz: cutoff (Hz) of the input-rotation filter (filter_ee_ori), applied to ee_ori first; None or 0 = off
+    (EE rotations are then only copied, or resampled when upsampling)."""
+    if ee_ori_filter_hz:
+        ee_ori = filter_ee_ori(ee_ori, fps, float(ee_ori_filter_hz))
     out_pts = smooth_motion_butterworth(points, fps, cutoff_hz=cutoff_hz, order=order)
     out_ee = {k: np.array(v, copy=True) for k, v in ee_ori.items()}
     out_fps = fps

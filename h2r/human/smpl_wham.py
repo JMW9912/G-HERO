@@ -48,6 +48,6 @@ def load_clip(pkl_path, human_c, *, smpl_model_path=None, fps=30.0,
     ee = {k: np.asarray(v, dtype=np.float64) for k, v in ee.items()}
     rest, pts = joints[0], joints[1:]
     if smooth:
-        pts, ee, fps = smooth_clip_arrays(pts, ee, fps)
+        pts, ee, fps = smooth_clip_arrays(pts, ee, fps, ee_ori_filter_hz=getattr(human_c, "ee_ori_filter_hz", None))
     return HumanClip(points=pts, ee_ori=ee, rest_points=rest,
                      joint_index=dict(human_c.smpl_joint_index), fps=float(fps), source="smpl_wham")
