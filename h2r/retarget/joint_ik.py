@@ -598,6 +598,7 @@ def compute_arm_head_thetas(i, all_robot_points, arm_cfg, spine_local, human_EE_
     tau = arm_cfg.wrist_tau
     cont = arm_cfg.wrist_cont_deg
     tau_jump = arm_cfg.wrist_tau_jump
+    tau_u = getattr(arm_cfg, 'wrist_tau_unreach', None)                # selection window for unreachable frames (wrist.unreachable_hysteresis_deg; None -> previous behavior)
     S_c = spine_local if spine_clamped is None else spine_clamped
     ab_pr = _arm_prop_on(arm_cfg)                                       # clamped-angle propagation toggle; off -> branch=None (default)
 
@@ -628,7 +629,8 @@ def compute_arm_head_thetas(i, all_robot_points, arm_cfg, spine_local, human_EE_
                 if spec is None:
                     raise ValueError(f"{rec.jt_key}: no wrist spec; arm_cfg must go through build_step2_ctx")
                 q_prev = prev_wrist.get(gp.side) if prev_wrist is not None else None
-                q = solve_wrist(spec, v_f, v_p, q_prev, w_f, w_p, hyst, tau=tau, d_cont=cont, tau_jump=tau_jump)
+                q = solve_wrist(spec, v_f, v_p, q_prev, w_f, w_p, hyst, tau=tau, d_cont=cont, tau_jump=tau_jump,
+                                tau_unreach=tau_u)
                 if prev_wrist is not None:
                     prev_wrist[gp.side] = q
                 group_thetas.extend(q)
@@ -735,7 +737,8 @@ def _compute_arm_head_thetas_legacy(i, all_robot_points, arm_cfg, spine_local, h
                 if spec is None:
                     raise ValueError(f"{jt_key}: no wrist spec; arm_cfg must go through build_step2_ctx")
                 q_prev = prev_wrist.get(side) if prev_wrist is not None else None
-                q = solve_wrist(spec, v_f, v_p, q_prev, w_f, w_p, hyst, d_cont=cont, tau_jump=tau_jump)
+                q = solve_wrist(spec, v_f, v_p, q_prev, w_f, w_p, hyst, d_cont=cont, tau_jump=tau_jump,
+                                hyst_unreach_deg=getattr(arm_cfg, 'wrist_unreach_hyst_deg', None))
                 if prev_wrist is not None:
                     prev_wrist[side] = q
                 group_thetas.extend(q)

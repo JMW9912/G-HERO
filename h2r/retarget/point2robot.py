@@ -211,7 +211,8 @@ def build_step2_ctx(robot_c):
                     a = theta_arr.sign[c] * (theta_arr.lo[c] + theta_arr.offset[c])
                     b = theta_arr.sign[c] * (theta_arr.hi[c] + theta_arr.offset[c])
                     lo.append(min(a, b)); hi.append(max(a, b))
-                wrist_specs[side] = make_wrist_spec(letters, signs, h.g_f, h.g_p, lo, hi, cols)
+                wrist_specs[side] = make_wrist_spec(letters, signs, h.g_f, h.g_p, lo, hi, cols,
+                                                    two_axis=str(((getattr(robot_c, 'wrist', None) or {}).get('two_axis', 'seq1'))))   # default seq1; clamp and grid_newton selectable for comparison
     wc = getattr(robot_c, 'wrist', None) or {}
     arm_cfg.wrist_specs = wrist_specs
     arm_cfg.joint_ops = joint_ops
@@ -222,6 +223,10 @@ def build_step2_ctx(robot_c):
     arm_cfg.wrist_tau = hysteresis_tau(arm_cfg.wrist_w[0], arm_cfg.wrist_w[1], arm_cfg.wrist_hyst_deg)   # computed once here instead of per frame
     arm_cfg.wrist_jump_deg = float(wc.get('jump_hysteresis_deg', 2.5))     # near-tie window for the jump branch
     arm_cfg.wrist_tau_jump = hysteresis_tau(arm_cfg.wrist_w[0], arm_cfg.wrist_w[1], arm_cfg.wrist_jump_deg)
+    _hu = wc.get('unreachable_hysteresis_deg')                             # selection window for unreachable wrist frames (see wrist_ik._REACH_TOL)
+    arm_cfg.wrist_unreach_hyst_deg = None if _hu is None else float(_hu)   # key absent/null -> None = bit-identical to the previous behavior
+    arm_cfg.wrist_tau_unreach = (None if _hu is None else
+                                 hysteresis_tau(arm_cfg.wrist_w[0], arm_cfg.wrist_w[1], arm_cfg.wrist_unreach_hyst_deg))
     ab = getattr(robot_c, 'arm_branch', None) or {}                        # clamp-angle propagation — default off (bit-identical)
     if ab.get('enable', False):
         raise ValueError("retarget.arm_branch.enable: arm branch switching is no longer supported"

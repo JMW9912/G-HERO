@@ -16,7 +16,7 @@ from h2r.retarget.joint_ik import (_parse_signed_order, _axis_vec, _jt_axes_and_
                                    _group_side, _WAIST_POLE_LO, _WAIST_POLE_HI, _SING_EPS,
                                    bproj_limit, bproj_theta, select_pole_pair, pole_static, pole_next_static)
 from h2r.retarget.wrist_ik import (_GIMBAL_EPS, _PERM_SIGN, _SEL_COST_EPS, _SEL_TIE_EPS,
-                                   _NEWTON_N, _S_EPS, hysteresis_tau)
+                                   _NEWTON_N, _S_EPS, _REACH_TOL, _REACH_COST_EPS, hysteresis_tau)
 
 SUPPORTED_WAIST = ("0DoF", "Pos_1DoF", "Pos_2DoF", "Pos_3DoF", "5DoF")
 _AXIS_IDX = {'x': 0, 'y': 1, 'z': 2}
@@ -809,7 +809,8 @@ def _batch_plan(ctx):
                            fixed_cols=[col[n] for n in fixed_names],
                            theta_groups_cfg=ctx.theta_groups_cfg, fk=ctx.fk_plan, arr=ctx.theta_arr,
                            w=ctx.arm_cfg.wrist_w, hyst=ctx.arm_cfg.wrist_hyst_deg,
-                           cont=ctx.arm_cfg.wrist_cont_deg, tau_jump=ctx.arm_cfg.wrist_tau_jump)
+                           cont=ctx.arm_cfg.wrist_cont_deg, tau_jump=ctx.arm_cfg.wrist_tau_jump,
+                           hyst_u=getattr(ctx.arm_cfg, 'wrist_unreach_hyst_deg', None))
     ctx._batch_plan = plan
     return plan
 
@@ -1090,6 +1091,11 @@ def _two_axes_b(spec, Q, p, n, rows, tf, tp, w_f, w_p):
     if idx.size == 0:
         return
     Qs = Q[idx]; tfs = tf[idx]; tps = tp[idx]
+    mode = getattr(spec, 'two_axis', 'grid_newton')
+    if mode != 'grid_newton':
+        _two_axes_alt_b(spec, Qs, p, n, tfs, tps, w_f, w_p, mode)
+        Q[idx, p] = Qs[:, p]; Q[idx, n] = Qs[:, n]
+        return
     # _trig_coeffs: recover the coefficients from (A,B,C) at the 3 points φ = 0, π/2, π
     vals = []
     for phi_deg in (0.0, 90.0, 180.0):
@@ -1129,10 +1135,75 @@ def _two_axes_b(spec, Q, p, n, rows, tf, tp, w_f, w_p):
     Q[idx, p] = Qs[:, p]; Q[idx, n] = Qs[:, n]
 
 
+def _two_axes_alt_b(spec, Qs, p, n, tfs, tps, w_f, w_p, mode):
+    """Batch version of wrist_ik._two_axes_alt: updates Qs in place (all rows)."""
+    if mode == 'mix':
+        Qa = Qs.copy(); _two_axes_alt_b(spec, Qa, p, n, tfs, tps, w_f, w_p, 'seq2')
+        Qb = Qs.copy(); _two_axes_alt_b(spec, Qb, p, n, tfs, tps, w_f, w_p, 'sp1')
+        b = _cost_b(spec, Qb, tfs, tps, w_f, w_p) < _cost_b(spec, Qa, tfs, tps, w_f, w_p)
+        Qs[:, p] = np.where(b, Qb[:, p], Qa[:, p]); Qs[:, n] = np.where(b, Qb[:, n], Qa[:, n])
+        return
+    if mode in ('seq1', 'seq2', 'clamp'):
+        for _ in range(2 if mode == 'seq2' else 1):
+            Qs[:, p] = _single_axis_b(spec, Qs, p, tfs, tps, w_f, w_p)
+            Qs[:, n] = _single_axis_b(spec, Qs, n, tfs, tps, w_f, w_p)
+        return
+    ax = spec.axes; sg = spec.signs; e = ax[n]; M = Qs.shape[0]
+    phis = []
+    for g, t in ((spec.g_f, tfs), (spec.g_p, tps)):
+        u = np.broadcast_to(np.asarray(g, float), (M, 3)).copy()
+        for m in range(spec.k - 1, n, -1):
+            u = _rot_axis_b(ax[m], sg[m] * np.radians(Qs[:, m]), u)
+        v0 = t
+        for m in range(0, p):
+            v0 = _rot_axis_b(ax[m], -sg[m] * np.radians(Qs[:, m]), v0)
+        ve = []
+        for phi in (0.0, 0.5 * np.pi, np.pi):
+            v = _rot_axis_b(ax[p], np.full(M, -phi), v0)
+            for m in range(p + 1, n):
+                v = _rot_axis_b(ax[m], -sg[m] * np.radians(Qs[:, m]), v)
+            ve.append(v[:, e])
+        a0 = 0.5 * (ve[0] + ve[2]); a1 = 0.5 * (ve[0] - ve[2]); a2 = ve[1] - a0
+        rho = np.hypot(a1, a2); deg = rho < 1e-12
+        d = np.arctan2(a2, a1); r = (u[:, e] - a0) / np.where(deg, 1.0, rho)
+        ac = np.arccos(np.clip(r, -1.0, 1.0))
+        hi_ = r >= 1.0; lo_ = r <= -1.0
+        p1 = np.where(deg, 0.0, np.where(hi_, d, np.where(lo_, d + np.pi, d + ac)))
+        p2 = np.where(deg, 0.0, np.where(hi_, d, np.where(lo_, d + np.pi, d - ac)))
+        phis += [p1, p2]
+    lim = spec.lim[p]
+    best_c = None; best_p = None; best_n = None
+    cands = [('phi', x) for x in phis]
+    if lim is not None:
+        cands += [('q', lim[2]), ('q', lim[3])]
+    for kind, x in cands:
+        Qc = Qs.copy()
+        if kind == 'q':
+            Qc[:, p] = x
+        else:
+            a = x - 2.0 * np.pi * np.floor((x + np.pi) / (2.0 * np.pi))
+            a = np.where(a <= -np.pi, a + 2.0 * np.pi, a)
+            Qc[:, p] = np.degrees(a) * sg[p]
+            Qc[:, p] = _clamp_parts_b(spec, Qc)[0][:, p]
+        Qc[:, n] = _single_axis_b(spec, Qc, n, tfs, tps, w_f, w_p)
+        c = _cost_b(spec, Qc, tfs, tps, w_f, w_p)
+        if best_c is None:
+            best_c = c; best_p = Qc[:, p].copy(); best_n = Qc[:, n].copy()
+        else:
+            b = c < best_c
+            best_c = np.where(b, c, best_c); best_p = np.where(b, Qc[:, p], best_p); best_n = np.where(b, Qc[:, n], best_n)
+    Qs[:, p] = best_p; Qs[:, n] = best_n
+    if mode == 'sp1':
+        Qs[:, p] = _single_axis_b(spec, Qs, p, tfs, tps, w_f, w_p)
+        Qs[:, n] = _single_axis_b(spec, Qs, n, tfs, tps, w_f, w_p)
+
+
 def _resolve_free_b(spec, Q, free, run, tf, tp, w_f, w_p):
     """Batch version of wrist_ik._resolve_free: per-row free-axis pattern — 2 free → _two_axes_b (mask per pair), 1 free → _single_axis_b.
     Rows with 3 free axes (nfree==3) are left untouched here — the scalar `_resolve_free` raises ValueError in that case, but
     in `_greedy_b` at least one axis is always pinned before a round starts (see the call site), so the case is unreachable."""
+    if getattr(spec, 'two_axis', 'grid_newton') == 'clamp':   # no re-solve — same as wrist_ik._resolve_free
+        return
     k = spec.k
     nfree = free.sum(1)
     for p in range(k):
@@ -1183,9 +1254,25 @@ def _greedy_b(spec, Q0, tf, tp, w_f, w_p):
     return Qc, pin
 
 
-def _wrist_candidates_b(spec, T_f, T_p, w_f, w_p):
+def _in_lim_exact_b(spec, Q):
+    """Batch version of wrist_ik._in_lim_exact. Q (F,k) deg → (F,) bool."""
+    ok = np.ones(Q.shape[0], bool)
+    for n in range(spec.k):
+        lo, hi = spec.lo[n], spec.hi[n]
+        if not (math.isfinite(lo) and math.isfinite(hi)):
+            continue
+        x = Q[:, n]; inside = np.zeros(Q.shape[0], bool)
+        for d in (0.0, -360.0, 360.0):
+            inside |= (x + d >= lo - _REACH_TOL) & (x + d <= hi + _REACH_TOL)
+        ok &= inside
+    return ok
+
+
+def _wrist_candidates_b(spec, T_f, T_p, w_f, w_p, return_exact=False):
     """Batch version of wrist_ik.wrist_candidates → (cands, ok). cands = list of slots [(cost(F,), Q(F,k), present(F,), pinned(F,k))],
-    in the same order as scalar (base → opp → 2π). Rows missing a slot have present=False and cost +inf. ok(F,) = target frame can be built."""
+    in the same order as scalar (base → opp → 2π). Rows missing a slot have present=False and cost +inf. ok(F,) = target frame can be built.
+    return_exact → (cands, ok, exact_in): exact_in (F,) = at least one of the two unconstrained k=3 Euler solutions is inside the limits
+    (wrist_ik._wrist_candidates_r); None for k<3."""
     F = T_f.shape[0]; k = spec.k
     nf = np.linalg.norm(T_f, axis=1); npm = np.linalg.norm(T_p, axis=1)
     okn = (nf >= 1e-9) & (npm >= 1e-9)
@@ -1201,6 +1288,7 @@ def _wrist_candidates_b(spec, T_f, T_p, w_f, w_p):
         Q0 = np.zeros((F, 2))
         _two_axes_b(spec, Q0, 0, 1, np.ones(F, bool), tf, tp, w_f, w_p)
         base = [Q0]
+    exact_in = (_in_lim_exact_b(spec, base[0]) | _in_lim_exact_b(spec, base[1])) if (return_exact and k == 3) else None
     cands = []                                     # (cost(F,), Q(F,k), present(F,), pinned(F,k)) — same order as scalar
     for Q0 in base:
         Q, pin = _greedy_b(spec, Q0, tf, tp, w_f, w_p)
@@ -1229,16 +1317,29 @@ def _wrist_candidates_b(spec, T_f, T_p, w_f, w_p):
                 mm = (alt >= spec.lo[n]) & (alt <= spec.hi[n]) & ~pin[:, n]
                 if mm.any():
                     Q2 = Q.copy(); Q2[:, n] = np.where(mm, alt, Q[:, n]); cands.append((np.where(mm, c, np.inf), Q2, mm, pin))
+    if return_exact:
+        return cands, ok, exact_in
     return cands, ok
 
 
-def _solve_wrist_b(spec, T_f, T_p, w_f, w_p, hyst_deg, valid, prev=None, cont_deg=45.0, tau_jump=None):
+def _solve_wrist_b(spec, T_f, T_p, w_f, w_p, hyst_deg, valid, prev=None, cont_deg=45.0, tau_jump=None, hyst_unreach_deg=None):
     """Same as applying wrist_ik.solve_wrist to F frames in order. Candidate generation and costs are vectorized (_wrist_candidates_b); only selection (hysteresis) is scanned sequentially.
     valid=False frames are skipped (q_prev kept; the caller overwrites the row with the previous valid row). Degenerate frame → q_prev (0 if none).
     prev None (first frame) → continuity rule only (no jump branch).
-    tau_jump: near-tie window of the jump branch (None → _SEL_COST_EPS, exact ties only — same convention as select_candidate)."""
+    tau_jump: near-tie window of the jump branch (None → _SEL_COST_EPS, exact ties only — same convention as select_candidate).
+    hyst_unreach_deg: selection window for unreachable frames (wrist.unreachable_hysteresis_deg — same rule as wrist_ik.solve_wrist). None → previous behavior."""
     F = T_f.shape[0]; k = spec.k
-    cands, ok = _wrist_candidates_b(spec, T_f, T_p, w_f, w_p)
+    if hyst_unreach_deg is None:
+        cands, ok = _wrist_candidates_b(spec, T_f, T_p, w_f, w_p)
+        tau_l = None
+    else:
+        cands, ok, exact_in = _wrist_candidates_b(spec, T_f, T_p, w_f, w_p, return_exact=True)
+        if k == 3:
+            reach = exact_in
+        else:                                      # minimum candidate cost (absent slots +inf) < _REACH_COST_EPS — wrist_ik.wrist_reachable
+            reach = np.min(np.stack([c for c, _, _, _ in cands], 1), axis=1) < _REACH_COST_EPS
+        tau_r = hysteresis_tau(w_f, w_p, hyst_deg); tau_u = hysteresis_tau(w_f, w_p, hyst_unreach_deg)
+        tau_l = [tau_r if r_ else tau_u for r_ in reach.tolist()]
     C = len(cands)
     cost_l = np.stack([c for c, _, _, _ in cands], 1).tolist()
     Q_l = np.stack([q for _, q, _, _ in cands], 1).tolist()
@@ -1256,6 +1357,8 @@ def _solve_wrist_b(spec, T_f, T_p, w_f, w_p, hyst_deg, valid, prev=None, cont_de
             out[i] = sel; prev = list(sel)
             continue
         ci = cost_l[i]; pi = P_l[i]
+        if tau_l is not None:
+            tau = tau_l[i]
         best = min(ci[c] for c in range(C) if pi[c])
         ref = prev if prev is not None else zeros
         sel = None; sel_d = None; d_min = math.inf; win = []
@@ -1355,7 +1458,7 @@ def step2_batch(ctx, robot_points, ee_frame, spine_rot, *, valid=None, per_motor
                 cols.append(th); continue
             if j.kind == 'wrist':
                 cols.append(_solve_wrist_b(g.spec, vf, vp, plan.w[0], plan.w[1], plan.hyst, valid, cont_deg=plan.cont,
-                                             tau_jump=plan.tau_jump)); continue
+                                             tau_jump=plan.tau_jump, hyst_unreach_deg=plan.hyst_u)); continue
             link = rp[:, j.to_idx, :] - rp[:, j.from_idx, :]
             th1, th2, local = _estimate_jmd_b(link, local, j.jt, j.ik_entry, j.tilt, j.bproj, valid, sing=True,
                                                 rest_pair=j.rest_pair, branch=j.branch,

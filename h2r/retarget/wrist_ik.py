@@ -152,9 +152,32 @@ def _axis_grid(lim):
     return (tuple(phis), tuple(math.cos(x) for x in phis), tuple(math.sin(x) for x in phis), (phi - plo) / (G - 1), False)
 
 
-def make_wrist_spec(axes_letters, signs, g_f, g_p, lo, hi, cols):
+TWO_AXIS_MODES = ('grid_newton', 'seq1', 'seq2', 'sp', 'sp1', 'mix', 'clamp')
+# Method of the two-free-axis step. The config path (point2robot, control*.yaml) defaults to seq1 (scalar and batch alike —
+# the batch step2_batch reads spec.two_axis directly). The make_wrist_spec argument default stays grid_newton (for primitive
+# tests that check the old two-free-axis reduction directly — the product path always passes two_axis explicitly from the config):
+#   grid_newton — previous default: 16-point grid on the reduced F(φ) + 6 Newton steps x2 (fixed iterations).
+#   seq1/seq2   — single-axis closed form (solve_single_axis) for axis p then axis n, 1/2 passes (start from the current q; no iteration / fixed 2 passes).
+#                 seq1 = default: after the greedy round pins the most-violating axis to its limit, the remaining two axes are each re-solved
+#                 once in Euler order by the limit-aware single-axis closed form (atan2; the endpoint with larger J if outside the range) —
+#                 each step is the exact minimum along that axis, so the cost never increases.
+#   sp          — geometric closed-form candidates: the φ values that exactly match the fingertip and the palm vector (axis-n alignment
+#                 condition = first-order trigonometric equation in φ, atan2/acos), 2 each, + the 2 limit endpoints of axis p -> for each
+#                 candidate clamp axis p -> single-axis closed form for axis n -> minimum weighted cost.
+#   sp1         — sp + one fixed refinement pass (single-axis closed form for axis p then axis n; each step is the exact minimum along
+#                 that axis, so the cost never increases).
+#   mix         — the smaller weighted cost of the seq2 and sp1 results (tie -> seq2).
+#   clamp       — axes that violate a limit are only clamped; the other axes keep the unconstrained Euler closed form (_resolve_free does
+#                 nothing — no re-solve). Opposite-end candidates also only swap the endpoint without a re-solve. The k=2 base solution
+#                 (no unconstrained closed form) falls back to seq1 (no shipped config has k=2).
+
+
+def make_wrist_spec(axes_letters, signs, g_f, g_p, lo, hi, cols, two_axis='grid_newton'):
     """axes_letters: ('y','z','x') etc. (result of _parse_signed_order), signs: ±1, g_f/g_p: fingertip/palm in the wrist output frame
-    (Bᵀd, Bᵀp, normalized), lo/hi: IK-space limits in deg (±inf allowed), cols: indices into the full theta vector (length k)."""
+    (Bᵀd, Bᵀp, normalized), lo/hi: IK-space limits in deg (±inf allowed), cols: indices into the full theta vector (length k).
+    two_axis: method of the two-free-axis step (TWO_AXIS_MODES). The argument default grid_newton is for primitive tests — the config path defaults to seq1 (point2robot)."""
+    if two_axis not in TWO_AXIS_MODES:
+        raise ValueError(f"wrist two_axis={two_axis!r}: must be one of {TWO_AXIS_MODES}")
     axes = tuple(AXIS_IDX[a] for a in axes_letters)
     k = len(axes)
     if k not in (1, 2, 3) or len(signs) != k or len(lo) != k or len(hi) != k or len(cols) != k:
@@ -180,7 +203,7 @@ def make_wrist_spec(axes_letters, signs, g_f, g_p, lo, hi, cols):
     grid = [_axis_grid(lim[n]) for n in range(k)]                           # reduction grid constant tables
     return SimpleNamespace(k=k, axes=axes, signs=sgn, proper=proper, g_f=gf, g_p=gp,
                            G_T=np.ascontiguousarray(G.T), lo=lo, hi=hi, finite=fin, lim=lim, grid=grid,
-                           cols=[int(c) for c in cols], order=''.join(axes_letters))
+                           cols=[int(c) for c in cols], order=''.join(axes_letters), two_axis=two_axis)
 
 
 def wrist_fk(spec, q, v):
@@ -569,15 +592,100 @@ def solve_two_axes(spec, q, p, n, t_f, t_p, w_f, w_p):
     Axis p uses the non-circular grid over its limit interval (finite, width < 360) and axis n uses F_lim (limit-aware), so both axes end inside their limits."""
     if not (0 <= p < n < spec.k):
         raise ValueError(f"solve_two_axes: need p<n (p={p}, n={n}, k={spec.k})")
+    mode = getattr(spec, 'two_axis', 'grid_newton')
+    if mode != 'grid_newton':
+        _two_axes_alt(spec, q, p, n, t_f, t_p, w_f, w_p, mode)
+        return
     co = _trig_coeffs(spec, q, p, n, t_f, t_p, w_f, w_p)
     phi = _min_reduced(co, spec.grid[p], spec.lim[n])
     q[p] = _q_from_psi(spec, p, phi)
     q[n] = solve_single_axis(spec, q, n, t_f, t_p, w_f, w_p)
 
 
+def _sp_phis(spec, q, p, n, t_f, t_p):
+    """Candidate φ for sp (ψ space, rad): for each vector x ∈ (fingertip, palm), the 2 solutions of the axis-n alignment condition
+    v_e(φ) = u_e (the axis-p equation of Paden–Kahan subproblem 2, v_e(φ) = a0 + a1 cos φ + a2 sin φ) (no solution -> the nearest one
+    duplicated; degenerate ρ<1e-12 -> 0 duplicated) + the 2 limit endpoints of axis p (finite, width < 360).
+    u = g_x with the inner rotations (axes n+1..) applied, v(φ) = t_x with the inverse rotations of axes p+1..n−1, R_p(−φ) and the inverse
+    rotations of axes 0..p−1 applied (same convention as _trig_coeffs)."""
+    ax = spec.axes; sg = spec.signs; e = ax[n]
+    cin = [(ax[m], sg[m] * math.radians(q[m])) for m in range(spec.k - 1, n, -1)]
+    cpre = [(ax[m], -sg[m] * math.radians(q[m])) for m in range(0, p)]
+    cpost = [(ax[m], -sg[m] * math.radians(q[m])) for m in range(p + 1, n)]
+    out = []
+    for g, t in ((spec.g_f, t_f), (spec.g_p, t_p)):
+        u = g
+        for a, th in cin:
+            u = rotate_axis(a, th, u)
+        v0 = t
+        for a, th in cpre:
+            v0 = rotate_axis(a, th, v0)
+        ve = []
+        for phi in (0.0, 0.5 * _PI, _PI):
+            v = rotate_axis(ax[p], -phi, v0)
+            for a, th in cpost:
+                v = rotate_axis(a, th, v)
+            ve.append(v[e])
+        a0 = 0.5 * (ve[0] + ve[2]); a1 = 0.5 * (ve[0] - ve[2]); a2 = ve[1] - a0
+        rho = math.hypot(a1, a2)
+        if rho < 1e-12:
+            out += [0.0, 0.0]
+            continue
+        d = math.atan2(a2, a1); r = (u[e] - a0) / rho
+        if r >= 1.0:
+            out += [d, d]
+        elif r <= -1.0:
+            out += [d + _PI, d + _PI]
+        else:
+            ac = math.acos(r); out += [d + ac, d - ac]
+    lim = spec.lim[p]
+    if lim is not None:
+        out += [lim[0], lim[1]]
+    return out
+
+
+def _wrap_pi(a):
+    a = a - 2.0 * _PI * math.floor((a + _PI) / (2.0 * _PI))
+    return a + 2.0 * _PI if a <= -_PI else a
+
+
+def _two_axes_alt(spec, q, p, n, t_f, t_p, w_f, w_p, mode):
+    """Non-iterative alternatives for the two-free-axis step. Updates q[p], q[n] in place. Both axes end inside the limits."""
+    if mode == 'mix':
+        qa = list(q); _two_axes_alt(spec, qa, p, n, t_f, t_p, w_f, w_p, 'seq2')
+        qb = list(q); _two_axes_alt(spec, qb, p, n, t_f, t_p, w_f, w_p, 'sp1')
+        qs = qb if wrist_cost(spec, qb, t_f, t_p, w_f, w_p) < wrist_cost(spec, qa, t_f, t_p, w_f, w_p) else qa
+        q[p] = qs[p]; q[n] = qs[n]
+        return
+    if mode in ('seq1', 'seq2', 'clamp'):
+        for _ in range(2 if mode == 'seq2' else 1):
+            q[p] = solve_single_axis(spec, q, p, t_f, t_p, w_f, w_p)
+            q[n] = solve_single_axis(spec, q, n, t_f, t_p, w_f, w_p)
+        return
+    lim = spec.lim[p]
+    best = None
+    for k_, phi in enumerate(_sp_phis(spec, q, p, n, t_f, t_p)):
+        if lim is not None and k_ >= 4:
+            qp = lim[2] if k_ == 4 else lim[3]                      # endpoints take the original deg limit values exactly
+        else:
+            qp = _clamp_one(math.degrees(_wrap_pi(phi)) * spec.signs[p], spec.lo[p], spec.hi[p], spec.finite[p])[0]
+        qq = list(q); qq[p] = qp
+        qq[n] = solve_single_axis(spec, qq, n, t_f, t_p, w_f, w_p)
+        c = wrist_cost(spec, qq, t_f, t_p, w_f, w_p)
+        if best is None or c < best[0]:
+            best = (c, qq[p], qq[n])
+    q[p] = best[1]; q[n] = best[2]
+    if mode == 'sp1':
+        q[p] = solve_single_axis(spec, q, p, t_f, t_p, w_f, w_p)
+        q[n] = solve_single_axis(spec, q, n, t_f, t_p, w_f, w_p)
+
+
 def _resolve_free(spec, q, free, t_f, t_p, w_f, w_p):
     """Re-solve the free axis set free (ascending): 2 -> solve_two_axes, 1 -> solve_single_axis, 0 -> nothing.
-    3 is never called (k=3 unconstrained uses the exact Euler solution); ValueError as a guard."""
+    3 is never called (k=3 unconstrained uses the exact Euler solution); ValueError as a guard.
+    If two_axis == 'clamp', do nothing (no re-solve — axes that are not pinned keep their input values)."""
+    if getattr(spec, 'two_axis', 'grid_newton') == 'clamp':
+        return
     if len(free) == 2:
         solve_two_axes(spec, q, free[0], free[1], t_f, t_p, w_f, w_p)
     elif len(free) == 1:
@@ -624,7 +732,40 @@ def _greedy(spec, q0, t_f, t_p, w_f, w_p):
 
 
 def wrist_candidates(spec, t_f, t_p, w_f, w_p):
-    """Candidate (cost, q) list in deterministic order: greedy result of each unconstrained solution (k=3: two branches; k=1,2: one solution) ->
+    """Candidate list only (first return value of _wrist_candidates_r) — see _wrist_candidates_r for the description."""
+    r = _wrist_candidates_r(spec, t_f, t_p, w_f, w_p)
+    return None if r is None else r[0]
+
+
+_REACH_TOL = 1e-6                                                             # slack (deg) for the exact-solution-inside-limits test
+_REACH_COST_EPS = 1e-9                                                        # k<3: an exact solution exists if the minimum cost is below this
+# Hysteresis for unreachable frames (wrist.unreachable_hysteresis_deg):
+# k=3 — 'reachable' if, for at least one of the two unconstrained Euler solutions (signed deg, before greedy clamping), every axis with
+# finite limits has one of x, x−360, x+360 inside [lo − 1e-6, hi + 1e-6]. k<3 — 'reachable' if the minimum candidate cost < 1e-9.
+# Only on unreachable frames is the selection window τ replaced by unreachable_hysteresis_deg (the jump near-tie window and the
+# continuity threshold are unchanged). Same convention as the batch path in step2_batch.
+
+
+def _in_lim_exact(spec, q):
+    """Whether every finite-limit axis of q (deg, length k) has one of x, x−360, x+360 inside [lo−tol, hi+tol] (axes with infinite limits are not checked)."""
+    for n in range(spec.k):
+        lo = spec.lo[n]; hi = spec.hi[n]
+        if not (math.isfinite(lo) and math.isfinite(hi)):
+            continue
+        x = q[n]; inside = False
+        for d in (0.0, -360.0, 360.0):
+            if (x + d >= lo - _REACH_TOL) and (x + d <= hi + _REACH_TOL):
+                inside = True
+                break
+        if not inside:
+            return False
+    return True
+
+
+def _wrist_candidates_r(spec, t_f, t_p, w_f, w_p):
+    """(candidate list, exact_in) — exact_in: for k=3, whether at least one of the two unconstrained Euler solutions is inside the limits
+    (_in_lim_exact); None for k<3.
+    Candidate (cost, q) list in deterministic order: greedy result of each unconstrained solution (k=3: two branches; k=1,2: one solution) ->
     opposite-end candidates (for each pinned finite, width < 360 axis, the opposite bound + re-solve of the remaining axes, depth 1, cost recomputed) ->
     2π representatives (base candidates only):
     2π-representative candidates of each base candidate (only for axes with finite limits that were not pinned in this call and whose representative lies in [lo,hi],
@@ -640,10 +781,13 @@ def wrist_candidates(spec, t_f, t_p, w_f, w_p):
     if U is None:
         return None
     base = []                                                # [(q, pinned), ...]
+    exact_in = None
     if spec.k == 3:
         M = U @ spec.G_T
+        exact_in = False
         for ang in euler_two_solutions(M, spec.axes, spec.proper):
             q0 = [math.degrees(ang[n]) * spec.signs[n] for n in range(3)]
+            exact_in = exact_in or _in_lim_exact(spec, q0)
             base.append(_greedy(spec, q0, t_f, t_p, w_f, w_p))
     elif spec.k == 1:
         q0 = [solve_single_axis(spec, [0.0], 0, t_f, t_p, w_f, w_p)]
@@ -672,7 +816,7 @@ def wrist_candidates(spec, t_f, t_p, w_f, w_p):
                 if spec.lo[n] <= alt <= spec.hi[n]:
                     q2 = list(q); q2[n] = alt
                     cands.append((c, q2, pinned))
-    return [(c, q) for c, q, _ in cands]
+    return [(c, q) for c, q, _ in cands], exact_in
 
 
 def hysteresis_tau(w_f, w_p, hyst_deg):
@@ -726,15 +870,35 @@ def select_candidate(cands, q_prev, tau, d_cont=45.0, tau_jump=None):
     return list(sel)
 
 
-def solve_wrist(spec, t_f, t_p, q_prev, w_f, w_p, hyst_deg, *, tau=None, d_cont=45.0, tau_jump=None):
+def wrist_reachable(spec, cands, exact_in):
+    """Reachability test (see the _REACH_TOL comment): k=3 -> exact_in, k<3 -> minimum candidate cost < _REACH_COST_EPS."""
+    if spec.k == 3:
+        return bool(exact_in)
+    return min(c for c, _ in cands) < _REACH_COST_EPS
+
+
+def solve_wrist(spec, t_f, t_p, q_prev, w_f, w_p, hyst_deg, *, tau=None, d_cont=45.0, tau_jump=None,
+                hyst_unreach_deg=None, tau_unreach=None):
     """Wrist IK angles q (deg, signs applied, length k). t_f/t_p: target fingertip/palm in the forearm (wrist parent) frame (normalized here).
     q_prev: previous frame solution (None if absent). Target frame not constructible -> q_prev (0 if absent) unchanged (no exception).
     tau: hysteresis window (None -> hysteresis_tau(w_f, w_p, hyst_deg); compute_arm_head_thetas passes the value computed once in ctx).
     d_cont: continuous/jump threshold (Σ|Δq| deg, see select_candidate; compute_arm_head_thetas passes arm_cfg.wrist_cont_deg).
-    tau_jump: near-tie window of the jump branch (None -> exact ties only, see select_candidate; compute_arm_head_thetas passes arm_cfg.wrist_tau_jump)."""
+    tau_jump: near-tie window of the jump branch (None -> exact ties only, see select_candidate; compute_arm_head_thetas passes arm_cfg.wrist_tau_jump).
+    hyst_unreach_deg / tau_unreach: selection window for unreachable frames (wrist_reachable False; wrist.unreachable_hysteresis_deg).
+    Both None -> bit-identical to the previous behavior (the test is not run at all). tau_unreach takes precedence if given (value computed once in ctx)."""
     tf = unit(t_f); tp = unit(t_p)
-    cands = None if (tf is None or tp is None) else wrist_candidates(spec, tf, tp, w_f, w_p)
-    if cands is None:
+    if hyst_unreach_deg is None and tau_unreach is None:
+        cands = None if (tf is None or tp is None) else wrist_candidates(spec, tf, tp, w_f, w_p)
+        if cands is None:
+            return list(q_prev) if q_prev is not None else [0.0] * spec.k
+        return select_candidate(cands, q_prev, hysteresis_tau(w_f, w_p, hyst_deg) if tau is None else tau, d_cont,
+                                tau_jump)
+    r = None if (tf is None or tp is None) else _wrist_candidates_r(spec, tf, tp, w_f, w_p)
+    if r is None:
         return list(q_prev) if q_prev is not None else [0.0] * spec.k
-    return select_candidate(cands, q_prev, hysteresis_tau(w_f, w_p, hyst_deg) if tau is None else tau, d_cont,
-                            tau_jump)
+    cands, exact_in = r
+    if wrist_reachable(spec, cands, exact_in):
+        t = hysteresis_tau(w_f, w_p, hyst_deg) if tau is None else tau
+    else:
+        t = hysteresis_tau(w_f, w_p, hyst_unreach_deg) if tau_unreach is None else tau_unreach
+    return select_candidate(cands, q_prev, t, d_cont, tau_jump)
