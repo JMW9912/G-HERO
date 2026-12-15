@@ -35,7 +35,7 @@ timing uses the FK wrist point directly; the per-frame cost of the two variants 
 
 | File | Content |
 |---|---|
-| `fig4C_gap_trials.csv.gz` | One row per trial (73,800 rows, including the gap-0 reference rows): method, robot, clip, gap length, `immediate_return`, `return_delay_ms`, `not_returned_within_3s`, joint with the largest difference after resuming. |
+| `fig4C_gap_trials.csv.gz` | One row per trial (73,800 rows, including the gap-0 reference rows): method, robot, clip, gap length, `immediate_return`, `return_delay_ms`, `not_returned_within_3s`, joint with the largest difference after resuming, `worst_joint_group` (body group of that joint: wrist, elbow, shoulder, torso/head), `human_arm_straight_at_resume` (either human arm nearly straight at the resume frame: normalised bend < 0.12, the straight-arm subset of the text). |
 | `fig4C_immediate_return_by_gap.csv` | Immediate-return rate by method and gap: mean and SD across robots (bars), pooled rate, count not returned. |
 | `fig4C_immediate_return_by_robot.csv` | Immediate-return rate over all gaps per method × robot. |
 | `fig4C_example_H1_left_shoulder_pitch.csv` | Example trace (left of panel C): H1, clip `lafan/dance1_subject3`, trial 37, 2 s gap, left shoulder pitch angle with and without the gap for each method. Selection rule: among H1 2-s trials where all three methods returned immediately, the largest change of G-HERO across the gap. |
@@ -43,8 +43,8 @@ timing uses the FK wrist point directly; the per-frame cost of the two variants 
 Verification: 24,000 trials per method; immediate return over all gaps G-HERO 97.5 ± 4.8 %, Pink 90.1 ±
 10.2 %, PyRoki 75.8 ± 22.8 %; after 2-s gaps 95.8 / 87.5 / 73.5 %; not returned 69 (Alex 55, iCub 14) /
 285 / 1,680; G-HERO higher than Pink and PyRoki on 10 of 10 robots; G-HERO trials without an immediate
-return 595 (iCub 298, Alex 254) — as in the paper. The flag for trials that resumed with a straight human
-arm (650 trials in the paper text) is not included.
+return 595 (iCub 298, Alex 254), 580 of them with the largest difference in the wrist group; trials resumed
+with a straight human arm 650, immediate return 98.5 / 87.5 / 71.4 % — as in the paper.
 
 ## D — smoothness
 | File | Content |
