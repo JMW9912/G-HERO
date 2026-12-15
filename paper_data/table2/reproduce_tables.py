@@ -1,4 +1,4 @@
-"""Recompute Table 2 / table S3 / table S4 (upper block) from clip_metrics_{hw,free}.csv.gz.
+"""Recompute Table 2 / table S4 / table S5 (upper block) from clip_metrics_{hw,free}.csv.gz.
 
 usage: python reproduce_tables.py hw|free [path/to/clip_metrics_<cond>.csv.gz]
 Per robot: mean over the 304 clips (clips with a non-finite value skipped). Method value = mean over robots;

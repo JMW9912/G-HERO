@@ -1,17 +1,18 @@
 # Table S4
 
-Condition as Table 2 (hardware limits on). Clip data: `../table2/clip_metrics_hw.csv.gz`.
+Same as Table 2 but with all joint limits relaxed to ±180° (speed limits off, 4 Hz input rotation filter,
+304 clips, 10 robots; GMR 6 robots).
 
 | File | Content |
 |---|---|
-| `tableS4_upper_rows.csv` | Upper block: inter-hand vector and hand-body errors in the pelvis frame, near-singularity arm speed, jumps > 20°. Same columns as `../table2/table2_rows.csv`. |
-| `tableS4_differences_ci95.csv` | Lower block: for every measure of Table 2 and the upper block, `diff_baseline_minus_ghero` = baseline − G-HERO over the robots both methods have, with a 95 % percentile bootstrap CI (`ci95_lo`, `ci95_hi`). |
+| `clip_metrics_free.csv.gz` | One row per method × robot × clip, same columns as `../table2/clip_metrics_hw.csv.gz` (see that README). |
+| `robot_clip_means_free.csv` | Per method × robot means over clips. |
+| `tableS4_rows.csv` | Table cells (same columns as `../table2/table2_rows.csv`). |
+| `differences_ci95_free.csv` | Baseline − G-HERO differences with 95 % bootstrap CIs (not printed in Table S4; provided for completeness). |
 
-Bootstrap: B = 10,000 resamples of the 304 clips (multinomial weights over the clips sorted by id, the
-same weights for all robots of a resample), random seed 20261210; the robot value in each resample is the
-weighted clip mean, and the difference is the mean over robots.
+Recompute with `python ../table2/reproduce_tables.py free clip_metrics_free.csv.gz`.
 
 ## Verification
-Upper block reproduced with `../table2/reproduce_tables.py` (same agreement as Table 2). The CI bounds
-were recomputed from the staged clip data with the procedure above; maximum difference to the analysis
-output 6e-14.
+All G-HERO mean ± SD, baseline values, [k/n] and "ns" marks (PyRoki on arm jumps, SEW-Mimic on mean
+joint speed) reproduce the manuscript table. Holm-adjusted clip-level P values agree within 0.6 %
+(relative) for P > 1e-10; no significance decision changes.

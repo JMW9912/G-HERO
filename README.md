@@ -85,7 +85,7 @@ The online path never applies these filters.
 - Default, `config/control.yaml`: the main condition of the paper. Joint limits come from the robot config
   (taken from the URDF); velocity limits are off, except a 120°/s cap on the clavicle joint in Step 1, which
   only robots with a clavicle joint (Avatar, TOCABI) use.
-- `--control config/control_free.yaml`: the relaxed condition of the paper's supplementary table S3. Every
+- `--control config/control_free.yaml`: the relaxed condition of the paper's supplementary table S4. Every
   joint is limited to ±180°, all velocity limits are off, and a forward-direction gate on the Step 1
   clavicle correction is on (see the comments in the file).
 
@@ -216,11 +216,12 @@ repository.
 
 ## Paper data
 
-`paper_data/` holds the data behind the paper's figures and tables (Fig. 2–5, Table 1, Table 2 and
-supplementary Tables S3–S5), one folder per item, at the per-clip or per-robot level each figure or table is
-computed from. Each folder's README maps the files to panels or columns and records how the values were
-checked against the paper. `paper_data/table2/reproduce_tables.py` recomputes Table 2, Table S3 and the
-upper block of Table S4 from the clip-level metrics (needs pandas in addition to the base dependencies).
+`paper_data/` holds the data behind the paper's figures and tables (Fig. 2–5, Table 1, Table 2,
+supplementary fig. S1 and supplementary tables S4–S6), one folder per item, at the per-clip or per-robot
+level each figure or table is computed from. Each folder's README maps the files to panels or columns and
+records how the values were checked against the paper. `paper_data/table2/reproduce_tables.py` recomputes
+Table 2, table S4 and the upper block of table S5 from the clip-level metrics (needs pandas in addition to
+the base dependencies).
 Raw motion data, per-frame joint-angle exports, images and video are not included.
 
 ## Reproducibility
