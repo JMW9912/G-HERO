@@ -15,6 +15,8 @@ the same targets. 10 main-text robots, hardware joint limits on.
 | `figS1C_immediate_return_by_gap.csv` | C | Immediate-return rate by method and gap (mean and SD across robots, pooled, not returned). |
 | `figS1C_immediate_return_by_robot.csv` | C | Immediate-return rate over all gaps per method × robot. |
 | `figS1C_example_H1_left_shoulder_pitch.csv` | C | Example trace: H1, clip `lafan/dance1_subject3`, trial 37, 2 s gap, left shoulder pitch (same trial as in Fig. 4C). |
+| `figS1C_post_gap_wrist_trials.csv.gz` | C (S1.7) | Wrist tracking after each gap > 0 (72,000 rows), same columns and definitions as `../fig4/fig4C_post_gap_wrist_trials.csv.gz`. |
+| `figS1C_post_gap_wrist_summary.csv` | C (S1.7) | Pooled summary, as `../fig4/fig4C_post_gap_wrist_summary.csv`. |
 
 The PyRoki GPU batch rows are the same measurement as in `../fig4/` (the GPU batch time was measured once).
 
@@ -26,3 +28,5 @@ immediate return over all gaps G-HERO 98.4 ± 3.1 %, Pink 93.7 ± 9.2 %, PyRoki 
 96.9 / 91.9 / 85.6 %; not returned 38 (Alex 30, iCub 8) / 249 / 1,454; G-HERO higher than Pink and PyRoki
 on 9 of 10 robots, on iCub 92.1 % vs 98.4 % and 99.7 %; straight-arm resumes 650, immediate return 98.8 / 93.1 /
 82.6 % — as in the paper.
+Post-gap wrist tracking: both wrists within 5 mm of the gap-free run for the whole 3 s in 99.4 / 97.2 /
+96.7 % of trials (G-HERO / Pink / PyRoki) — as in section S1.7.

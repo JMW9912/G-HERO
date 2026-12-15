@@ -17,9 +17,10 @@ Robot names follow the paper (Tiangong = the TienKung URDF, TOCABI, OpenLoong, R
 | `tableS6/` | Table S6 (full-pipeline time, 20 robots) |
 | `fig2/` | Fig. 2 (hand pose vs posture) |
 | `fig3/` | Fig. 3 (waist compensation, including the input ablation of panel E) |
-| `fig4/` | Fig. 4 (solver time, resuming after input gaps, smoothness) |
+| `fig4/` | Fig. 4 (solver time, resuming after input gaps, smoothness; post-gap wrist tracking of section S1.7) |
 | `figS1/` | fig. S1 (Fig. 4A to C repeated with FK targets from G-HERO's hardware-limited joint angles) |
 | `fig5/` | Fig. 5 (real-robot teleoperation, numeric logs only) |
+| `S2_operation_counts/` | Section S2 (trigonometric and square-root calls per arm solve, G-HERO vs IK-Geo) |
 
 Method names: `G-HERO` (ours), `Pink_human_kp` / `PyRoki_human_kp` (numerical IK on the scaled human
 keypoints), `GMR`, `SEW-Mimic` (torso-cancelled input, evaluated against the original human input).

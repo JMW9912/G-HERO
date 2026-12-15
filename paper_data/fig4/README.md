@@ -46,6 +46,25 @@ Verification: 24,000 trials per method; immediate return over all gaps G-HERO 97
 return 595 (iCub 298, Alex 254), 580 of them with the largest difference in the wrist group; trials resumed
 with a straight human arm 650, immediate return 98.5 / 87.5 / 71.4 % — as in the paper.
 
+## C (supplement S1.7) — wrist tracking after the gap
+| File | Content |
+|---|---|
+| `fig4C_post_gap_wrist_trials.csv.gz` | One row per gap trial with gap > 0 (72,000 rows: 3 methods × 10 robots × 60 clips × 40 trials; same keys `method, robot, clip_id, trial` as `fig4C_gap_trials.csv.gz`): `gap_s`, `human_arm_straight_at_resume`, `wrist_error_rise_first_1s_mm`, `wrists_within_5mm_whole_3s`. |
+| `fig4C_post_gap_wrist_summary.csv` | Pooled over trials, for all trials and the 650 straight-arm trials: mean `wrist_error_rise_first_1s_mm` and % of trials with `wrists_within_5mm_whole_3s`. |
+
+Definitions. Wrist points: the two FK-target keypoints of the left and right wrist; the method's wrist is
+the URDF forward kinematics of its commanded joint angles at the same link and offset, in the frame of the
+FK targets. Frames k = 0, 1, ... are counted from the first frame after the gap (30 fps).
+- `wrist_error_rise_first_1s_mm`: e(k) = larger of the two wrist distances |p_wrist(k) − target_wrist(k)|
+  (mm); the value is the mean of e(k) over k = 0..29 (first second after the gap) in the trial with the gap,
+  minus the same mean over the same frames in the same method's run without the gap.
+- `wrists_within_5mm_whole_3s`: both wrists stay within 5 mm of the same method's run without the gap at
+  every frame k = 0..89 (the 3-s window), wrist positions only (no joint condition).
+
+Verification: the rise is 0.0 / 0.2 / 0.3 mm (G-HERO / Pink / PyRoki), 0.0 / 0.2 / 1.3 mm on the 650
+straight-arm trials; both wrists within 5 mm for the whole 3 s in 99.0 / 95.6 / 88.2 % of trials and
+99.5 / 96.0 / 88.5 % with a straight arm — as in section S1.7 (fig. S1 values in `../figS1/`).
+
 ## D — smoothness
 | File | Content |
 |---|---|
