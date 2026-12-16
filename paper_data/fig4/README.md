@@ -6,7 +6,6 @@ hardware joint limits on.
 Panels A–C: all three methods track the same FK targets, the forward kinematics of G-HERO joint angles
 computed with all joint limits relaxed to ±180° (an exact solution exists when joint limits are ignored).
 G-HERO runs Step 2 only on these targets. Panel D: Pink and PyRoki track the scaled human keypoints.
-Fig. S1 repeats A–C with FK targets from hardware-limited joint angles (`../figS1/`).
 
 ## A, B — solver time (Step 2 only)
 Single CPU thread, 20 clips stratified by dataset (44,390 frames per robot after the rule below), each run
@@ -63,7 +62,7 @@ FK targets. Frames k = 0, 1, ... are counted from the first frame after the gap 
 
 Verification: the rise is 0.0 / 0.2 / 0.3 mm (G-HERO / Pink / PyRoki), 0.0 / 0.2 / 1.3 mm on the 650
 straight-arm trials; both wrists within 5 mm for the whole 3 s in 99.0 / 95.6 / 88.2 % of trials and
-99.5 / 96.0 / 88.5 % with a straight arm — as in section S1.7 (fig. S1 values in `../figS1/`).
+99.5 / 96.0 / 88.5 % with a straight arm — as in section S1.7.
 
 ## D — smoothness
 | File | Content |

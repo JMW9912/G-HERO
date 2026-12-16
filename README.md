@@ -216,8 +216,8 @@ repository.
 
 ## Paper data
 
-`paper_data/` holds the data behind the paper's figures and tables (Fig. 2–5, Table 1, Table 2,
-supplementary fig. S1 and supplementary tables S4–S6), one folder per item, at the per-clip or per-robot
+`paper_data/` holds the data behind the paper's figures and tables (Fig. 2–5, Table 1, Table 2
+and supplementary tables S4–S6), one folder per item, at the per-clip or per-robot
 level each figure or table is computed from. Each folder's README maps the files to panels or columns and
 records how the values were checked against the paper. `paper_data/table2/reproduce_tables.py` recomputes
 Table 2, table S4 and the upper block of table S5 from the clip-level metrics (needs pandas in addition to

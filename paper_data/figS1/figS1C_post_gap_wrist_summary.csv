@@ -1,7 +1,0 @@
-method,trials,n,wrist_error_rise_first_1s_mm,wrists_within_5mm_whole_3s_pct
-G-HERO,all,24000,0.0,99.4
-Pink,all,24000,0.3,97.2
-PyRoki,all,24000,0.3,96.7
-G-HERO,straight_arm,650,0.0,99.1
-Pink,straight_arm,650,0.1,97.7
-PyRoki,straight_arm,650,0.9,95.1
